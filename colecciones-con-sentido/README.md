@@ -38,6 +38,22 @@ To support building and consulting collections with care.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ The hub menu links this initiative to a Looker Studio report.
+- ● The report opened publicly without signing in on 3 Dec 2026: two pages, two text filters (title and subject, with a “Starts with” option) and two tables.
+- ◌ Both tables were empty in the observed view and no search was tested, so it is unknown whether data is missing, still loading or needs a filter first.
+- ◐ In the earlier board the related row is an interactive collections catalogue in operation, with a version 2 in testing; the exact match with this initiative is not confirmed.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The data source feeding the report and how current it is
+- ◌ Its relation to the interactive catalogue
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

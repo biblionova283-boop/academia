@@ -39,6 +39,21 @@ Orientar a la comunidad investigadora sobre dónde publicar, ciencia abierta y m
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● El servicio tiene su propia página publicada, y el hub de investigación lista 8 repositorios y plataformas de acceso abierto, 7 alternativas de publicación suscritas, 5 plataformas de métricas de impacto, 6 accesos rápidos y 5 herramientas abiertas en el navegador.
+- ◐ Se ofrece un asistente «dónde publicar», etiquetado como basado en IA; no se ejecutó.
+- ◐ El repositorio público del hub lista «CINAR · indicadores» como la ruta del proyecto.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Cómo funciona el asistente «dónde publicar» y qué modelo usa
+- ◌ Cómo se construyen y actualizan el hub y sus accesos rápidos
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

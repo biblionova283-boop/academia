@@ -39,6 +39,21 @@ To guide the research community on where to publish, open science and impact met
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● The service has its own published page, and the research hub lists 8 open-access repositories and platforms, 7 subscribed publishing alternatives, 5 impact-metrics platforms, 6 quick-access areas and 5 open browser tools.
+- ◐ A “where to publish” assistant is offered, labelled as AI-based; it was not run.
+- ◐ The public hub repository lists “CINAR · indicators” as the project's route.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ How the “where to publish” assistant works and what model it uses
+- ◌ How the hub and its quick-access areas are built and kept up to date
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

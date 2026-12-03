@@ -38,6 +38,22 @@ Apoyar la construcción y la consulta de colecciones con criterio.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ El menú del hub enlaza esta iniciativa a un informe de Looker Studio.
+- ● El informe abrió público, sin iniciar sesión, el 3 de diciembre de 2026: dos páginas, dos filtros de texto (título y asignatura, con la opción «Empieza por») y dos tablas.
+- ◌ Las dos tablas se vieron sin filas en la vista observada y no se probó ninguna búsqueda; no se sabe si faltan datos, si la carga estaba pendiente o si exige un filtro previo.
+- ◐ En el tablero anterior, la fila afín es un catálogo interactivo de colecciones en operación, con una versión 2 en pruebas; la correspondencia exacta con esta iniciativa no está confirmada.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ La fuente de datos que alimenta el informe y su vigencia
+- ◌ Su relación con el catálogo interactivo
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**
