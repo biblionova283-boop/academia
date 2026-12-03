@@ -14,8 +14,8 @@ This repository gathers the sheets of 2 initiatives from a set of 14 digital ser
 
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
-| 13 | [Thematic Collections Catalogue](thematic-collections-catalogue/README.md) | ○ To verify | open |
-| 14 | [Research Support Service](research-support-service/README.md) | ● In operation | open |
+| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ○ To verify | open |
+| 14 | [CINAR](cinar/README.md) | ● In operation | open |
 
 ## How to read the sheets
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 14 · Servicio de apoyo a la investigación
+# N.º 14 · CINAR
 
 **Estado registrado:** ● En operación · **Frente:** P3 Academia
 
@@ -33,7 +33,7 @@ Orientar a la comunidad investigadora sobre dónde publicar, ciencia abierta y m
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Alcance previo y usuarios |
-| 2 · Lo que se hizo | ● Visto | Página del servicio y hub releídos el 3 dic 2026: accesos rápidos, plataformas de acceso abierto, alternativas suscritas y plataformas de métricas; Se ofrece un asistente «dónde publicar», etiquetado como basado en IA |
+| 2 · Lo que existe hoy | ● Visto | Página del servicio y hub releídos el 3 dic 2026: accesos rápidos, plataformas de acceso abierto, alternativas suscritas y plataformas de métricas; Se ofrece un asistente «dónde publicar», etiquetado como basado en IA |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

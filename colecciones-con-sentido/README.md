@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 13 · Thematic Collections Catalogue
+# No. 13 · Colecciones con Sentido
 
 **Registered state:** ○ To verify · **Front:** P3 Academia
 
@@ -32,7 +32,7 @@ To support building and consulting collections with care.
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: How collections were consulted |
-| 2 · What was done | ● Seen | Filters by title and by subject; Two empty tables in the observed view |
+| 2 · What exists today | ● Seen | Filters by title and by subject; Two empty tables in the observed view |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

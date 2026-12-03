@@ -14,8 +14,8 @@ Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 14 servici
 
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
-| 13 | [Catálogo temático de colecciones](thematic-collections-catalogue/README.es.md) | ○ Por verificar | abierta |
-| 14 | [Servicio de apoyo a la investigación](research-support-service/README.es.md) | ● En operación | abierta |
+| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ○ Por verificar | abierta |
+| 14 | [CINAR](cinar/README.es.md) | ● En operación | abierta |
 
 ## Cómo leer las fichas
 

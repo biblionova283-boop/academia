@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 14 · Research Support Service
+# No. 14 · CINAR
 
 **Registered state:** ● In operation · **Front:** P3 Academia
 
@@ -33,7 +33,7 @@ To guide the research community on where to publish, open science and impact met
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Earlier scope and users |
-| 2 · What was done | ● Seen | Service page and hub re-read on 3 Dec 2026: quick-access areas, open-access platforms, subscribed alternatives, metrics platforms; A “where to publish” assistant is offered, labelled as AI-based |
+| 2 · What exists today | ● Seen | Service page and hub re-read on 3 Dec 2026: quick-access areas, open-access platforms, subscribed alternatives, metrics platforms; A “where to publish” assistant is offered, labelled as AI-based |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

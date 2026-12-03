@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 13 · Catálogo temático de colecciones
+# N.º 13 · Colecciones con Sentido
 
 **Estado registrado:** ○ Por verificar · **Frente:** P3 Academia
 
@@ -32,7 +32,7 @@ Apoyar la construcción y la consulta de colecciones con criterio.
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se consultaban las colecciones |
-| 2 · Lo que se hizo | ● Visto | Filtros por título y por asignatura; Dos tablas vacías en la vista observada |
+| 2 · Lo que existe hoy | ● Visto | Filtros por título y por asignatura; Dos tablas vacías en la vista observada |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 
