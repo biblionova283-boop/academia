@@ -1,3 +1,5 @@
+**English** · [Español](README.es.md)
+
 <p align="center"><img src="assets/banner.svg" alt="Academia. Support for research and for building collections with care." width="100%"></p>
 
 # P3 · Academia
