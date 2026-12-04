@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.es.svg" alt="Academia. Apoyo a la investigación y a la construcción de colecciones con criterio." width="100%"></p>
 
-# P3 · Academia
+# 3 · Academia
 
 Apoyo a la investigación y a la construcción de colecciones con criterio.
 

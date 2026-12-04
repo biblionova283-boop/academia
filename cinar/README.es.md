@@ -4,7 +4,7 @@
 
 # N.º 14 · CINAR
 
-**Estado registrado:** ● En operación · **Frente:** P3 Academia
+**Estado registrado:** ● En operación · **Pilar:** Academia
 
 > Servicio de apoyo a la investigación, con un hub de acceso abierto y métricas.
 

@@ -4,7 +4,7 @@
 
 # No. 13 · Colecciones con Sentido
 
-**Registered state:** ○ To verify · **Front:** P3 Academia
+**Registered state:** ○ To verify · **Pillar:** Academia
 
 > Searchable report of collections, with filters by title and by subject.
 

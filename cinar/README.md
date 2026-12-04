@@ -4,7 +4,7 @@
 
 # No. 14 · CINAR
 
-**Registered state:** ● In operation · **Front:** P3 Academia
+**Registered state:** ● In operation · **Pillar:** Academia
 
 > Research support service, with an open-access and metrics hub.
 

@@ -4,7 +4,7 @@
 
 # N.º 13 · Colecciones con Sentido
 
-**Estado registrado:** ○ Por verificar · **Frente:** P3 Academia
+**Estado registrado:** ○ Por verificar · **Pilar:** Academia
 
 > Informe consultable de colecciones, con filtros por título y por asignatura.
 
