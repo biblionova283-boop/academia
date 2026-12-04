@@ -6,15 +6,29 @@
 
 **Registered state:** ● In operation · **Pillar:** Academia
 
-> Research support service, with an open-access and metrics hub.
+> Information centre for research: one page where a researcher finds how to publish, how to measure impact and how to give visibility to their work.
 
 ## For whom
 
-Teachers and researchers.
+Researchers, teachers and research groups. The page speaks directly to “the researcher”.
 
 ## Why it was created (per the registry)
 
-To guide the research community on where to publish, open science and impact metrics.
+To guide the research community on where to publish, open science and impact metrics, and to bring it closer to the tools and the advisors it needs at each stage of a research process.
+
+## What it is
+
+CINAR is the library's research-support service, delivered as a single page organised around three verbs: **publish, measure and give visibility**. From the top, six quick-access areas lead to the rest: publish, data, metrics, the institutional repository, advisors and news.
+
+| Block | What the page offers |
+| --- | --- |
+| Tools | A research information system (CRIS) that gathers output, projects, researchers, groups, publications and indicators; an operating guide to run a research project; a learning experience with specialised services; transformative agreements to publish in open access at no cost through a national consortium |
+| Open science | 8 open-access repositories and platforms: DOAJ, Redalyc, SciELO, OpenAlex, Zenodo, Unpaywall, the institutional repository and OpenAIRE |
+| Where to publish | 7 publishing alternatives marked as subscribed (the institution's journals portal, SAGE Journal Recommender, JAMA Network, The BMJ, Emerald Publishing, a science portal and Papyrus) and an AI “where to publish” assistant labelled as Gemini-based |
+| Research tools | 34 tools in 7 categories: search 6, AI 7, software 4, apps 6, tools 6, browser extensions 3, reference managers 2 |
+| Metrics | 5 impact-metrics platforms: SAGE Policy Profiles, a citation and abstracts database, SCI Journal, SCImago Journal and OpenCitations |
+| People | A team of 3 research advisors, one per location, with contact on request |
+| News | An optional newsletter with a consent notice, about new databases, acquisitions and training |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
@@ -22,9 +36,9 @@ To guide the research community on where to publish, open science and impact met
 
 - **8** open-access platforms listed
 - **7** subscribed alternatives
-- **0** metrics with period (not found or not tested)
+- **34** research tools listed
 
-- Counts of items listed on the research page and hub, read on 3 December 2026: 8 open-access repositories and platforms, 7 subscribed publishing alternatives, 5 impact-metrics platforms, 6 quick-access areas and 5 open browser tools.
+- Counts of items listed on the page, read on 4 December 2026: 8 open-access repositories and platforms, 7 subscribed publishing alternatives, 5 impact-metrics platforms, 6 quick-access areas and 34 research tools in 7 categories.
 - A “where to publish” assistant is offered, labelled as AI-based; it was not run.
 - These are counts of listed items, not usage. No usage figures or periods were seen.
 
@@ -33,7 +47,7 @@ To guide the research community on where to publish, open science and impact met
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Earlier scope and users |
-| 2 · What exists today | ● Seen | Service page and hub re-read on 3 Dec 2026: quick-access areas, open-access platforms, subscribed alternatives, metrics platforms; A “where to publish” assistant is offered, labelled as AI-based |
+| 2 · What exists today | ● Seen | Service page re-read on 4 Dec 2026: 6 quick-access areas, tools, open science, metrics, newsletter and advisors; 8 open-access platforms, 7 subscribed alternatives, 34 research tools and 5 metrics platforms listed; a “where to publish” assistant offered, labelled as AI-based |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 
@@ -43,14 +57,16 @@ To guide the research community on where to publish, open science and impact met
 
 Only what the sources record; nothing is inferred.
 
-- ● The service has its own published page, and the research hub lists 8 open-access repositories and platforms, 7 subscribed publishing alternatives, 5 impact-metrics platforms, 6 quick-access areas and 5 open browser tools.
-- ◐ A “where to publish” assistant is offered, labelled as AI-based; it was not run.
+- ● The service has its own published page that works as a hub: it lists the open-access platforms, the subscribed alternatives, the research tools by category and the metrics platforms, and links to the institutional repository.
+- ◐ The page describes a research information system (CRIS) that gathers output, projects, researchers, groups, publications and indicators; it was not opened.
+- ◐ A “where to publish” assistant is offered, labelled as AI-based (Gemini); it was not run.
 - ◐ The public hub repository lists “CINAR · indicators” as the project's route.
 
 **Not documented yet, to confirm with the owner:**
 
-- ◌ How the “where to publish” assistant works and what model it uses
-- ◌ How the hub and its quick-access areas are built and kept up to date
+- ◌ How the “where to publish” assistant works and what it is trained on
+- ◌ How the hub, its tool lists and its quick-access areas are built and kept up to date
+- ◌ Who uses it, how often, and which metrics will be tracked and over what period
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
@@ -58,12 +74,18 @@ Only what the sources record; nothing is inferred.
 
 **● Seen**
 
-- Service page and hub re-read on 3 Dec 2026: quick-access areas, open-access platforms, subscribed alternatives, metrics platforms
+- Service page re-read on 4 Dec 2026: quick-access areas, tools, open science, metrics, newsletter and advisors
+- 8 open-access platforms, 7 subscribed alternatives, 34 research tools in 7 categories and 5 metrics platforms listed
 - A “where to publish” assistant is offered, labelled as AI-based
+
+**◐ Declared**
+
+- A research information system (CRIS) that gathers output, projects, researchers, groups and indicators
 
 **◌ To validate**
 
-- Scope, users and metrics with period and definition
+- Usage, and metrics with period and definition
+- Scope and users before the service existed
 
 ---
 
