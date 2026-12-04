@@ -4,7 +4,7 @@
 
 # N.º 13 · Colecciones con Sentido
 
-**Estado registrado:** ○ Por verificar · **Pilar:** Academia
+**Estado registrado:** ● En operación · **Pilar:** Academia
 
 > Informe consultable de colecciones, con filtros por título y por asignatura.
 
@@ -17,6 +17,12 @@ Estudiantes y docentes.
 Apoyar la construcción y la consulta de colecciones con criterio.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+En operación («catálogo interactivo»), con enlace publicado.
 
 ## Datos leídos
 

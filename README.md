@@ -14,8 +14,8 @@ This repository gathers the sheets of 2 initiatives from a set of 14 digital ser
 
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
-| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ○ To verify | open |
-| 14 | [CINAR](cinar/README.md) | ● In operation | open |
+| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ● In operation | open |
+| 14 | [CINAR](cinar/README.md) | ◐ In development | open |
 
 ## How to read the sheets
 
@@ -24,7 +24,7 @@ This repository gathers the sheets of 2 initiatives from a set of 14 digital ser
 - **◌ To validate:** still to be seen; the missing item is named.
 - A zero next to a count means something was not found or not tested.
 
-States: ● in operation, ◐ in development, ◇ planned, ○ to verify. Counts describe the selection, not results.
+States: ● in operation, ◐ in development, ○ to document. Counts describe the selection, not results.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

@@ -4,7 +4,7 @@
 
 # No. 14 · CINAR
 
-**Registered state:** ● In operation · **Pillar:** Academia
+**Registered state:** ◐ In development · **Pillar:** Academia
 
 > Information centre for research: one page where a researcher finds how to publish, how to measure impact and how to give visibility to their work.
 
@@ -31,6 +31,13 @@ CINAR is the library's research-support service, delivered as a single page orga
 | News | An optional newsletter with a consent notice, about new databases, acquisitions and training |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+- In development (“research cycle”), no published link.
+- The public service page already shows an active hub (see “What it is”); the panel state is the one used on the board.
 
 ## Figures read
 

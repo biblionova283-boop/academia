@@ -4,7 +4,7 @@
 
 # No. 13 · Colecciones con Sentido
 
-**Registered state:** ○ To verify · **Pillar:** Academia
+**Registered state:** ● In operation · **Pillar:** Academia
 
 > Searchable report of collections, with filters by title and by subject.
 
@@ -17,6 +17,12 @@ Students and teachers.
 To support building and consulting collections with care.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+In operation (“interactive catalogue”), with a published link.
 
 ## Figures read
 

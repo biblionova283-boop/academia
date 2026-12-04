@@ -14,8 +14,8 @@ Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 14 servici
 
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
-| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ○ Por verificar | abierta |
-| 14 | [CINAR](cinar/README.es.md) | ● En operación | abierta |
+| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ● En operación | abierta |
+| 14 | [CINAR](cinar/README.es.md) | ◐ En desarrollo | abierta |
 
 ## Cómo leer las fichas
 
@@ -24,7 +24,7 @@ Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 14 servici
 - **◌ Por validar:** falta verlo; se nombra el dato que falta.
 - Un cero junto a un conteo indica algo no encontrado o no probado.
 
-Los estados son: ● en operación, ◐ en desarrollo, ◇ en proyección, ○ por verificar. Los conteos describen la selección, no resultados.
+Los estados son: ● en operación, ◐ en desarrollo, ○ por documentar. Los conteos describen la selección, no resultados.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

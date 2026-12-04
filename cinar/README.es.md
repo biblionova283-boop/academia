@@ -4,7 +4,7 @@
 
 # N.º 14 · CINAR
 
-**Estado registrado:** ● En operación · **Pilar:** Academia
+**Estado registrado:** ◐ En desarrollo · **Pilar:** Academia
 
 > Centro de información para la investigación: una página donde la persona investigadora encuentra cómo publicar, cómo medir el impacto y cómo dar visibilidad a su trabajo.
 
@@ -31,6 +31,13 @@ CINAR es el servicio de apoyo a la investigación de la biblioteca, ofrecido en 
 | Novedades | Un boletín opcional con aviso de consentimiento, sobre bases de datos nuevas, adquisiciones y capacitaciones |
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+- En desarrollo («ciclo de investigación»), sin enlace publicado.
+- La página pública del servicio ya muestra un hub activo (ver «Qué es»); el estado del panel es el que se usa en el tablero.
 
 ## Datos leídos
 
