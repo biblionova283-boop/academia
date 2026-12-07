@@ -6,6 +6,8 @@
 
 **Status:** ◐ In development · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (service page re-read)
 
+**Data cut-off: 7 December 2026 (team statistics sheet)**
+
 > CINAR gathers on a single page how to publish, measure impact and give visibility to research, with tools, metrics, an institutional system and advisors.
 
 **Full technical sheet:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/academia/cinar/demo/?lang=en)
@@ -71,8 +73,10 @@ The person enters the page, chooses a quick link and goes through the sections: 
 | Metrics platforms | 5 | 4 December 2026. | Items listed. |
 | Quick links | 6 | 4 December 2026. | Top navigation. |
 | Status on the panel | In development | 9 October 2026. Library tracking panel. | No link published. |
+| Subscriptions | 28 | 26 Oct 2026 – 1 Dec 2026. Reported in the team statistics sheet, cut-off 7 December 2026. | Subscriptions recorded in the reported period. |
+| Users reached | 229 | No period reported. Same source. | The sheet gives no period of its own for this figure. |
 
-These are counts of items listed on the page, not of use. No usage figures or periods were seen.
+The counts of platforms, tools and quick links are of items listed on the page, not of use. Subscriptions and users reached come from the team statistics sheet; the users have no period reported.
 
 ## 6. Impact on students, teachers and management
 
@@ -97,7 +101,7 @@ The impacts are design expectations; there is not yet any measurement of use or 
 
 - The panel status ("in development") differs from the public page, which already shows an active hub.
 - The "where to publish" assistant was not run and the research information system was not opened.
-- No usage figures or periods.
+- The usage figures (28 subscriptions, 229 users) come from the team statistics sheet; the users reached have no period reported.
 
 **Continuity**
 
@@ -112,6 +116,7 @@ The impacts are design expectations; there is not yet any measurement of use or 
 | --- | --- | --- | --- |
 | E01 | Public service page, re-read on 4 December 2026. | Structure, links and listed counts. | Public. |
 |  | Tracking panel entry, 9 October 2026. | Status of the initiative. | Internal. |
+| E04 | Team statistics sheet, 7 December 2026. | 28 subscriptions (26 Oct – 1 Dec 2026) and 229 users reached. | Internal. |
 | E03 | Original CINAR technical sheet prepared by the team. | Description, scope and blocks. | Internal. |
 
 ## 9. Data pending validation
@@ -119,7 +124,7 @@ The impacts are design expectations; there is not yet any measurement of use or 
 - Scope and users before the service existed.
 - How the "where to publish" assistant works and what information feeds it.
 - How the hub, its lists and its links are built and updated.
-- Use, frequency and metrics with period and definition.
+- Use, frequency and metrics with period and definition (period of the 229 users reached, not reported in the sheet).
 - Current status: "in development" (panel) or in operation (public page).
 - Sheet code, start date, people in charge, budget and completion metrics.
 

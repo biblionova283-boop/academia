@@ -6,6 +6,8 @@
 
 **Estado:** ◐ En desarrollo · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
 
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+
 > CINAR reúne en una sola página cómo publicar, medir el impacto y dar visibilidad a la investigación, con herramientas, métricas, un sistema institucional y asesores.
 
 **Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/academia/cinar/demo/?lang=es)
@@ -71,8 +73,10 @@ La persona entra a la página, elige un acceso rápido y recorre las secciones: 
 | Plataformas de métricas | 5 | 4 de diciembre de 2026. | Elementos listados. |
 | Accesos rápidos | 6 | 4 de diciembre de 2026. | Navegación superior. |
 | Estado en el panel | En desarrollo | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Sin enlace publicado. |
+| Suscripciones | 28 | 26 oct 2026 – 1 dic 2026. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Suscripciones registradas en el periodo informado. |
+| Usuarios alcanzados | 229 | Sin periodo informado. Misma fuente. | La hoja no da periodo propio para esta cifra. |
 
-Son conteos de elementos listados en la página, no de uso. No se vieron cifras de uso ni periodos.
+Los conteos de plataformas, herramientas y accesos son de elementos listados en la página, no de uso. Las suscripciones y los usuarios alcanzados provienen de la hoja de estadística del equipo; los usuarios no tienen periodo informado.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
@@ -97,7 +101,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 
 - El estado del panel («en desarrollo») difiere de la página pública, que ya muestra un hub activo.
 - No se ejecutó el asistente «dónde publicar» ni se abrió el sistema de información de investigación.
-- Sin cifras de uso ni periodos.
+- Las cifras de uso (28 suscripciones, 229 usuarios) vienen de la hoja de estadística del equipo; los usuarios alcanzados no tienen periodo informado.
 
 **Continuidad**
 
@@ -112,6 +116,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 | --- | --- | --- | --- |
 | E01 | Página pública del servicio, releída el 4 de diciembre de 2026. | Estructura, accesos y conteos listados. | Público. |
 |  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+| E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 28 suscripciones (26 oct – 1 dic 2026) y 229 usuarios alcanzados. | Interno. |
 | E03 | Ficha técnica original de CINAR preparada por el equipo. | Descripción, alcance y bloques. | Interno. |
 
 ## 9. Datos pendientes de validación
@@ -119,7 +124,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 - Alcance y usuarios antes de que existiera el servicio.
 - Cómo funciona el asistente «dónde publicar» y con qué información se alimenta.
 - Cómo se construyen y actualizan el hub, sus listas y sus accesos.
-- Uso, frecuencia y métricas con periodo y definición.
+- Uso, frecuencia y métricas con periodo y definición (periodo de los 229 usuarios alcanzados, no informado en la hoja).
 - Estado vigente: «en desarrollo» (panel) o en operación (página pública).
 - Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
