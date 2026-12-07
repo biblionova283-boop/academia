@@ -4,7 +4,7 @@
 
 # N.º 09 · CINAR
 
-**Estado:** ◐ En desarrollo · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
+**Estado:** ● En operación · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
 
 **Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
 
@@ -21,7 +21,7 @@
 | Nombre | CINAR: centro de información para la investigación. |
 | Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
 | Pilar en BiblioNova | Academia. |
-| Estado | En desarrollo según el panel (9 de octubre de 2026); la página pública ya muestra un hub activo, releída el 4 de diciembre de 2026. |
+| Estado | En operación, confirmado por el equipo (diciembre de 2026); la página pública muestra un hub activo, releída el 4 de diciembre de 2026. El panel de seguimiento del 9 de octubre de 2026 aún lo listaba en desarrollo. |
 | Público | Investigadores, docentes y grupos de investigación. |
 | Equipo | Equipo de Bibliotecas. |
 | Contacto | biblionova283@gmail.com |
@@ -72,7 +72,7 @@ La persona entra a la página, elige un acceso rápido y recorre las secciones: 
 | Herramientas de investigación | 34 | 4 de diciembre de 2026. | En 7 categorías. |
 | Plataformas de métricas | 5 | 4 de diciembre de 2026. | Elementos listados. |
 | Accesos rápidos | 6 | 4 de diciembre de 2026. | Navegación superior. |
-| Estado en el panel | En desarrollo | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Sin enlace publicado. |
+| Estado | En operación | Diciembre de 2026. Confirmado por el equipo. | El panel de seguimiento del 9 de octubre de 2026 lo listaba en desarrollo; ese registro está desactualizado. |
 | Suscripciones | 28 | 26 oct 2026 – 1 dic 2026. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Suscripciones registradas en el periodo informado. |
 | Usuarios alcanzados | 229 | Sin periodo informado. Misma fuente. | La hoja no da periodo propio para esta cifra. |
 
@@ -94,12 +94,13 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 
 | Hito | Fecha | Estado |
 | --- | --- | --- |
-| Registro en el panel de seguimiento | 9 de octubre de 2026 | En desarrollo. |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | Listado en desarrollo. |
+| Estado confirmado por el equipo | Diciembre de 2026 | En operación. |
 | Relectura de la página del servicio | 4 de diciembre de 2026 | Hub activo con accesos, herramientas, métricas y asesores. |
 
 **Dificultades**
 
-- El estado del panel («en desarrollo») difiere de la página pública, que ya muestra un hub activo.
+- El registro del panel del 9 de octubre de 2026 («en desarrollo») está desactualizado: CINAR está en operación, como muestra la página pública con un hub activo.
 - No se ejecutó el asistente «dónde publicar» ni se abrió el sistema de información de investigación.
 - Las cifras de uso (28 suscripciones, 229 usuarios) vienen de la hoja de estadística del equipo; los usuarios alcanzados no tienen periodo informado.
 
@@ -115,7 +116,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 | Cód. | Evidencia | Qué respalda | Acceso |
 | --- | --- | --- | --- |
 | E01 | Página pública del servicio, releída el 4 de diciembre de 2026. | Estructura, accesos y conteos listados. | Público. |
-|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado anterior de la iniciativa (en desarrollo). | Interno. |
 | E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 28 suscripciones (26 oct – 1 dic 2026) y 229 usuarios alcanzados. | Interno. |
 | E03 | Ficha técnica original de CINAR preparada por el equipo. | Descripción, alcance y bloques. | Interno. |
 
@@ -125,7 +126,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 - Cómo funciona el asistente «dónde publicar» y con qué información se alimenta.
 - Cómo se construyen y actualizan el hub, sus listas y sus accesos.
 - Uso, frecuencia y métricas con periodo y definición (periodo de los 229 usuarios alcanzados, no informado en la hoja).
-- Estado vigente: «en desarrollo» (panel) o en operación (página pública).
+- Fecha de puesta en operación de CINAR (el panel del 9 de octubre de 2026 aún lo lista en desarrollo).
 - Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
@@ -136,7 +137,7 @@ Quien investiga debe decidir dónde publicar, cómo medir su impacto y cómo hac
 
 La innovación está en tratar el apoyo a la investigación como un recorrido y no como una lista de enlaces: tres verbos (publicar, medir, visibilizar), un sistema de información de investigación, acuerdos para publicar sin costo y personas que acompañan.
 
-Hoy el hub está publicado y lista 34 herramientas, 8 plataformas de acceso abierto y 5 de métricas. Lo que falta demostrar es cuánto se usa y qué producción acompaña; esa medición es el siguiente paso.
+Hoy el hub está en operación y lista 34 herramientas, 8 plataformas de acceso abierto y 5 de métricas. Lo que falta demostrar es cuánto se usa y qué producción acompaña; esa medición es el siguiente paso.
 
 ---
 
