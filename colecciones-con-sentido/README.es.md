@@ -6,6 +6,8 @@
 
 **Estado:** ● En operación · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+
 > Colecciones con Sentido permite consultar la colección de la biblioteca por título y por asignatura desde un informe abierto.
 
 > **También reúne:** *Selecciones con Sentido*, un elemento afín que ahora pertenece a esta iniciativa bajo el único nombre Colecciones con Sentido. Sus detalles están pendientes de documentar.
@@ -67,8 +69,21 @@ La persona abre el informe, escribe un título o una asignatura en los filtros y
 | Filtros | 2 | 3 de diciembre de 2026. | Título y asignatura. |
 | Tablas | 2 | 3 de diciembre de 2026. | Vacías en la vista observada. |
 | Estado en el panel | En operación | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Con enlace publicado. |
+| Personas alcanzadas (únicas), tres mesas | 215 | 31 ago 2026 – 29 oct 2026 (suma de los periodos de las tres mesas). Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Suma de las tres filas de la hoja; el total no figura en la hoja. |
+| Solicitudes realizadas, tres mesas | 816 | Mismo periodo y fuente. | Suma de las tres filas de la hoja. |
 
-Son conteos de elementos del informe, no de uso. Las tablas se vieron sin filas: no se sabe si faltan datos, si la carga estaba pendiente o si se exige un filtro previo.
+**Mesas curriculares (Colecciones con Sentido · Selecciones con Sentido)**
+
+Reportado en la hoja de estadística del equipo; corte 7 de diciembre de 2026.
+
+| Mesa | Personas alcanzadas (únicas) | Solicitudes realizadas | Periodo |
+| --- | --- | --- | --- |
+| Mesa curricular, Sede 1 | 46 | 281 | 29 sep 2026 – 29 oct 2026 |
+| Mesa curricular, Sede 2 | 100 | 322 | 22 sep 2026 – 29 sep 2026 |
+| Mesa curricular, Sede 3 | 69 | 213 | 31 ago 2026 – 6 sep 2026 |
+| **Total (suma)** | **215** | **816** | Periodos distintos por mesa |
+
+Los conteos de páginas, filtros y tablas son de elementos del informe, no de uso; las personas y solicitudes de las mesas provienen de la hoja de estadística del equipo. Las tablas se vieron sin filas: no se sabe si faltan datos, si la carga estaba pendiente o si se exige un filtro previo.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
@@ -108,6 +123,7 @@ El impacto no puede declararse hasta que una búsqueda devuelva resultados y se 
 | --- | --- | --- | --- |
 | E01 | Informe público de Looker Studio, abierto el 3 de diciembre de 2026. | Filtros y tablas. | Público. |
 |  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+| E03 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 215 personas alcanzadas y 816 solicitudes en tres mesas, con su periodo. | Interno. |
 
 ## 9. Datos pendientes de validación
 
@@ -115,6 +131,7 @@ El impacto no puede declararse hasta que una búsqueda devuelva resultados y se 
 - Fuente de datos, vigencia y relación con el catálogo interactivo anterior.
 - Línea base de cómo se consultaban las colecciones.
 - Uso del informe.
+- Fecha de corte y definición de «personas alcanzadas únicas» entre las tres mesas (los periodos son distintos y la suma puede incluir a la misma persona en más de una mesa).
 - Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
