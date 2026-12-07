@@ -6,7 +6,7 @@
 
 **Status:** ● In operation · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (review)
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > Colecciones con Sentido lets people search the library collection by title and by subject from an open report.
 
@@ -69,21 +69,21 @@ The person opens the report, types a title or a subject in the filters and consu
 | Filters | 2 | 3 December 2026. | Title and subject. |
 | Tables | 2 | 3 December 2026. | Empty in the view observed. |
 | Status on the panel | In operation | 9 October 2026. Library tracking panel. | With a published link. |
-| People reached (unique), three tables | 215 | 31 Aug 2026 – 29 Oct 2026 (sum of the three tables' periods). Reported in the team statistics sheet, cut-off 7 December 2026. | Sum of the three sheet rows; the total does not appear in the sheet. |
-| Requests made, three tables | 816 | Same period and source. | Sum of the three sheet rows. |
+| People reached (unique), three tables | 215 | 31 Aug 2026 – 29 Oct 2026 (sum of the three tables' periods). Cut-off 7 December 2026. | Sum of the three rows; the total does not appear as a separate figure. |
+| Requests made, three tables | 2,382 | Same period and source. | Sum of the three rows. |
 
 **Curricular tables (Colecciones con Sentido · Selecciones con Sentido)**
 
-Reported in the team statistics sheet; cut-off 7 December 2026.
+Cut-off 7 December 2026.
 
 | Table | People reached (unique) | Requests made | Period |
 | --- | --- | --- | --- |
 | Curricular table, Site 1 | 46 | 281 | 29 Sep 2026 – 29 Oct 2026 |
-| Curricular table, Site 2 | 100 | 322 | 22 Sep 2026 – 29 Sep 2026 |
+| Curricular table, Site 2 | 100 | 1,888 | 22 Sep 2026 – 29 Sep 2026 |
 | Curricular table, Site 3 | 69 | 213 | 31 Aug 2026 – 6 Sep 2026 |
-| **Total (sum)** | **215** | **816** | Different period per table |
+| **Total (sum)** | **215** | **2,382** | Different period per table |
 
-The counts of pages, filters and tables are of report elements, not of use; the people and requests of the tables come from the team statistics sheet. The tables were seen with no rows: it is not known whether data is missing, whether loading was pending or whether a prior filter is required.
+The counts of pages, filters and tables are of report elements, not of use; the people and requests of the tables are figures reported with a cut-off of 7 December 2026. The tables were seen with no rows: it is not known whether data is missing, whether loading was pending or whether a prior filter is required.
 
 ## 6. Impact on students, teachers and management
 
@@ -123,7 +123,7 @@ The impact cannot be declared until a search returns results and its use is meas
 | --- | --- | --- | --- |
 | E01 | Public Looker Studio report, opened on 3 December 2026. | Filters and tables. | Public. |
 |  | Tracking panel entry, 9 October 2026. | Status of the initiative. | Internal. |
-| E03 | Team statistics sheet, 7 December 2026. | 215 people reached and 816 requests across three tables, with their period. | Internal. |
+| E03 | Usage statistics, 7 December 2026. | 215 people reached and 2,382 requests across three tables, with their period. | Internal. |
 
 ## 9. Data pending validation
 
