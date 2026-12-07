@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CINAR · Réplica / Replica</title>
+<style>
+:root{--verde:#84C05A;--verde-t:#4D7A17;--verde-f:#F0F9E8;--mag:#E6007E;--mag-f:#FCE6F2;--carbon:#444;--tinta:#333;--suave:#5F6672;--sans:"Century Gothic","Avenir Next","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:#f1f3ef;line-height:1.5}
+.top{position:sticky;top:0;z-index:30;background:var(--carbon);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.55rem 1rem}
+.top a.brand{color:#fff;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}.top a.brand:hover,.top a.brand:focus-visible{border-color:var(--verde)}
+.top b{font-size:.9rem}.top b i{font-style:normal;color:var(--verde)}
+.top button,.top a.b{font:500 .8rem/1 var(--sans);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.4rem .85rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.top button:hover,.top a.b:hover{background:rgba(255,255,255,.14)}
+.top button[aria-pressed=true]{background:var(--verde);color:#1d2b0b;border-color:var(--verde);font-weight:600}
+.top svg{width:1rem;height:1rem;fill:currentColor}
+.aviso{max-width:64rem;margin:1rem auto 0;padding:.7rem 1rem;border:1px solid #DCEFC6;background:var(--verde-f);border-radius:12px;font-size:.84rem;color:var(--suave)}
+main{max-width:64rem;margin:1rem auto 7rem;padding:0 1rem}
+.gon{outline:3px solid var(--verde-t);outline-offset:4px;border-radius:10px}
+:focus-visible{outline:3px solid var(--verde-t);outline-offset:2px}
+.rep{background:#fff;border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.08);overflow:hidden}
+.rep-bar{display:flex;align-items:center;gap:.6rem;padding:.5rem .9rem;background:#fafafa;border-bottom:1px solid #e3e6e1;font-size:.82rem;color:var(--suave)}
+.rep-bar b{color:var(--tinta);font-weight:600}
+.tabs{display:flex;gap:.3rem;padding:.5rem .9rem 0;border-bottom:1px solid #e3e6e1;background:#fafafa;flex-wrap:wrap}
+.tabs button{font:600 .85rem/1 var(--sans);border:0;border-bottom:3px solid transparent;background:transparent;padding:.65rem .9rem;cursor:pointer;color:var(--suave);min-height:2.6rem}
+.tabs button[aria-selected=true]{color:var(--tinta);border-color:var(--verde)}
+.page{position:relative;padding:1rem 1.2rem 1.4rem;display:none;overflow:hidden}.page.on{display:block}
+.page>*{position:relative;z-index:1}
+.deco{position:absolute!important;z-index:0!important;pointer-events:none}
+.d-h{right:-3rem;top:7rem;width:9rem;opacity:.9}.d-s{right:-1.6rem;top:30rem;width:7rem}.d-h2{left:-3rem;bottom:2rem;width:8rem}
+h1.big{margin:.2rem 0 1rem;font-size:clamp(1.7rem,6vw,3rem);font-weight:500;color:var(--verde);line-height:1.1}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1rem}
+.fb{border:1.5px solid var(--verde);border-radius:4px;padding:.55rem .75rem;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.fb label{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.15rem}
+.fb .in{display:flex;gap:.5rem;align-items:flex-end}
+.fb select,.fb input{font:400 .85rem var(--sans);border:0;border-bottom:1px solid #aaa;padding:.35rem .2rem;background:transparent;min-height:2.1rem;color:var(--tinta)}
+.fb select{width:7.5rem}.fb input{flex:1;min-width:0}
+.fb input::placeholder{color:#999}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem;min-height:0}
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;background:var(--mag-f);border:1px solid var(--mag);border-radius:999px;padding:.25rem .3rem .25rem .7rem}
+.chip button{font:inherit;border:0;background:var(--mag);color:#fff;border-radius:50%;width:1.3rem;height:1.3rem;cursor:pointer;line-height:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1.6rem;align-items:start}
+.lt{min-width:0}
+.lh{background:var(--verde);color:#222;font:700 .74rem/1 var(--sans);text-transform:uppercase;padding:.55rem .5rem .55rem 2.4rem;letter-spacing:.02em}
+.lt ol{list-style:none;margin:0;padding:0}
+.lt li{display:flex;gap:.5rem;border-bottom:1px solid #ccc;font-size:.76rem;padding:.38rem .5rem;cursor:pointer;min-height:2rem;align-items:center}
+.lt li:hover{background:var(--verde-f)}
+.lt li.sel{background:var(--mag-f);outline:2px solid var(--mag);outline-offset:-2px}
+.lt li.dim{opacity:.4}
+.lt li .n{flex:none;width:1.8rem;color:#555}
+.lt li .v{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lt li.empty{cursor:default;color:#777}
+.lp{display:flex;justify-content:flex-end;align-items:center;gap:.5rem;font-size:.7rem;color:#555;padding:.3rem .2rem}
+.lp button{border:0;background:transparent;font-size:1.1rem;cursor:pointer;min-width:2rem;min-height:2rem;color:#333}
+.lp button:disabled{opacity:.3;cursor:default}
+.wide{grid-column:1/-1}
+.upd{font-size:.72rem;color:var(--suave);margin:1.2rem 0 0}
+.guia{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:40;width:min(46rem,calc(100% - 1.2rem));background:var(--carbon);color:#fff;border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.guia[hidden]{display:none}
+.guia .gp{height:4px;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;margin:0 0 .6rem}.guia .gp i{display:block;height:100%;width:0;background:var(--verde);transition:width .4s}
+.guia .gk{margin:0;font:600 .66rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.guia .gt{margin:.15rem 0 .3rem;font:700 1.02rem/1.25 var(--sans)}
+.guia .gx{margin:0;font-size:.9rem;line-height:1.45;color:#eef1f3}
+.guia .gb{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem;align-items:center}
+.guia button,.guia a{font:500 .82rem/1 var(--sans);border-radius:999px;padding:.5rem .95rem;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.guia button:hover:not(:disabled),.guia a:hover{background:rgba(255,255,255,.14)}
+.guia button:disabled{opacity:.4;cursor:default}.guia .pr{background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:600}
+.guia button[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
+.guia svg{width:1rem;height:1rem;fill:currentColor}
+@media (max-width:48rem){.fl,.grid{grid-template-columns:1fr}.deco{display:none}}
+@media (max-width:36rem){
+.page{padding:.7rem}
+.guia{bottom:.5rem;width:calc(100% - 1rem);padding:.65rem .8rem;border-radius:14px;max-height:40vh;overflow-y:auto}.guia .gp{margin-bottom:.4rem}.guia .gk{font-size:.6rem}.guia .gt{font-size:.92rem;margin:.1rem 0 .2rem}.guia .gx{font-size:.8rem;line-height:1.38}.guia .gb{gap:.35rem;margin-top:.5rem}.guia button,.guia a{font-size:.76rem;padding:.5rem .75rem;min-height:2.2rem}
+main{margin-bottom:14rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.guia,.aviso{display:none}}
+</style>
+<style id="cinar-css">
+main{max-width:70rem}
+.hero{padding:1.6rem 1.4rem 1.2rem;background:linear-gradient(135deg,#f0f9e8 0%,#fff 70%);border-bottom:1px solid #e3e6e1}
+.hero .eb{margin:0 0 .3rem;font:700 .72rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde-t)}
+.hero h1{margin:0 0 .5rem;font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:600;line-height:1.1;color:var(--tinta)}
+.hero h1 b{color:var(--verde-t)}
+.hero p.lead{margin:0 0 1rem;max-width:42rem;color:var(--suave);font-size:1rem}
+.verbs{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.1rem}
+.verbs span{padding:.35rem .9rem;border-radius:999px;background:var(--verde);color:#1d2b0b;font-weight:700;font-size:.85rem}
+.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+.quick a{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;min-height:3.4rem;padding:.65rem .75rem;border:1.5px solid var(--verde);border-radius:12px;background:#fff;color:var(--tinta);text-decoration:none;font-size:.84rem;font-weight:600}
+.quick a:hover,.quick a:focus-visible{background:var(--verde-f)}
+.quick a i{font-style:normal;font-size:1.15rem}
+.sec{padding:1.4rem 1.4rem .6rem;scroll-margin-top:4rem}
+.sec h2{margin:0 0 .25rem;font-size:1.3rem;color:var(--tinta)}
+.sec h2 em{font-style:normal;margin-left:.5rem;font-size:.72rem;font-weight:700;color:var(--verde-t);background:var(--verde-f);border:1px solid #DCEFC6;border-radius:999px;padding:.15rem .6rem;vertical-align:middle}
+.sec p.sub{margin:0 0 .9rem;color:var(--suave);font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.card{padding:.9rem;border:1px solid #e3e6e1;border-radius:12px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h3{margin:0 0 .25rem;font-size:.95rem}.card p{margin:0;font-size:.82rem;color:var(--suave)}
+.oa{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.oa div{padding:.6rem .75rem;border-left:4px solid var(--verde);background:#fafafa;border-radius:6px;font-size:.84rem}
+.oa b{display:block}.oa span{color:var(--suave);font-size:.78rem}
+.pub{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.alts{display:grid;gap:.45rem;margin:0;padding:0;list-style:none}
+.alts li{display:flex;justify-content:space-between;gap:.6rem;align-items:center;padding:.5rem .7rem;border:1px solid #e3e6e1;border-radius:10px;background:#fff;font-size:.85rem}
+.alts li.hit{border-color:var(--mag);background:var(--mag-f);outline:2px solid var(--mag);outline-offset:-2px}
+.alts li small{color:var(--suave);white-space:nowrap}
+.ask{padding:1rem;border:1.5px solid var(--verde);border-radius:14px;background:var(--verde-f)}
+.ask h3{margin:0 0 .5rem;font-size:1rem}
+.ask label{display:block;margin:.5rem 0 .15rem;font-size:.76rem;text-transform:uppercase;letter-spacing:.03em}
+.ask select{width:100%;font:400 .88rem var(--sans);padding:.5rem;border:1px solid #aaa;border-radius:8px;background:#fff;min-height:2.6rem}
+.ask button{margin-top:.8rem;width:100%;min-height:2.8rem;border:0;border-radius:999px;background:var(--verde-t);color:#fff;font:600 .9rem var(--sans);cursor:pointer}
+.ask .out{margin-top:.8rem;font-size:.85rem;min-height:2.5rem}
+.ask .out b{display:block;margin-bottom:.2rem}
+.ask .sim{margin:.6rem 0 0;font-size:.72rem;color:var(--suave)}
+.tf{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem}
+.tf button{font:600 .78rem/1 var(--sans);border:1.5px solid var(--verde);background:#fff;color:var(--tinta);border-radius:999px;padding:.5rem .8rem;min-height:2.4rem;cursor:pointer}
+.tf button[aria-pressed=true]{background:var(--verde);color:#1d2b0b}
+.tf button em{font-style:normal;opacity:.7;margin-left:.25rem}
+.pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.pills li{padding:.35rem .75rem;border-radius:999px;background:#fff;border:1px solid #cfd6c8;font-size:.82rem}
+.met{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem}
+.met div{padding:.8rem .6rem;text-align:center;border:1px solid #e3e6e1;border-radius:12px;background:#fff;font-size:.85rem;font-weight:600}
+.met div span{display:block;margin-top:.2rem;font-size:.72rem;font-weight:400;color:var(--suave)}
+.adv{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.adv .card{display:flex;gap:.7rem;align-items:center}
+.adv .av{flex:none;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--verde);color:#1d2b0b;display:grid;place-items:center;font-weight:700}
+.news{margin:0 1.4rem 1.4rem;padding:1rem 1.1rem;border:1.5px dashed var(--verde);border-radius:14px;background:#fafcf7}
+.news form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.news input[type=email]{flex:1;min-width:12rem;font:400 .9rem var(--sans);padding:.55rem .7rem;border:1px solid #aaa;border-radius:8px;min-height:2.6rem}
+.news button{min-height:2.6rem;padding:0 1.2rem;border:0;border-radius:999px;background:var(--verde-t);color:#fff;font:600 .88rem var(--sans);cursor:pointer}
+.news label.c{display:flex;gap:.5rem;align-items:flex-start;flex-basis:100%;font-size:.78rem;color:var(--suave)}
+.news .msg{flex-basis:100%;font-size:.82rem;color:var(--verde-t);min-height:1.2rem}
+@media (max-width:60rem){.quick{grid-template-columns:repeat(3,1fr)}.cards,.oa{grid-template-columns:repeat(2,1fr)}.met{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:48rem){.pub{grid-template-columns:1fr}.adv{grid-template-columns:1fr}}
+@media (max-width:36rem){.quick{grid-template-columns:repeat(2,1fr)}.cards,.oa{grid-template-columns:1fr}.met{grid-template-columns:repeat(2,1fr)}.hero,.sec{padding-left:.9rem;padding-right:.9rem}.news{margin:0 .9rem 1rem}}
+</style>
+<style id="guia-unif">
+.guia{padding-top:.85rem}
+.guia #gs,.guia .gs{position:absolute;top:.6rem;right:.7rem;margin:0;min-height:2rem;padding:.35rem .8rem;font-size:.74rem}
+.guia .gk{padding-right:5.5rem}
+.guia .gnav{display:flex;gap:.5rem;margin-top:.7rem}
+.guia .gnav button{flex:1 1 0;justify-content:center;min-height:2.6rem;font-size:.88rem}
+.guia .gtools{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.5rem}
+.guia .gtools>*{display:inline-flex;align-items:center;justify-content:center;min-height:2.4rem;padding:.45rem .95rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:transparent;color:#fff;text-decoration:none;font:500 .82rem/1 var(--sans,system-ui,sans-serif);cursor:pointer;white-space:nowrap}
+.guia .gtools>*:hover{background:rgba(255,255,255,.14)}
+.guia .gtools>[hidden]{display:none}
+.guia .gtools>[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
+.guia .gtools>.rep{background:var(--verde,#7FB536);border-color:var(--verde,#7FB536);color:#1d2b0b;font-weight:600}
+@media (max-width:36rem){.guia .gnav button{min-height:46px;font-size:.9rem}.guia .gtools{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.guia .gtools>*{min-height:44px;padding:.4rem .5rem;font-size:.78rem}.guia .gk{padding-right:5rem}}
+.guia .gtools{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))!important;gap:.45rem!important}
+.guia .gtools>.rep{order:2}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" id="brand" href="https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio" title="Volver al tablero"><b>CINAR <i>· <span data-t="rep">Réplica</span></i></b></a>
+  <span style="flex:1"></span>
+  <button type="button" id="bg" aria-pressed="false"><span data-t="guide">Guía</span></button>
+  <button type="button" id="l-es" aria-pressed="true" lang="es">ES</button>
+  <button type="button" id="l-en" aria-pressed="false" lang="en">EN</button>
+  <a class="b" href="https://github.com/biblionova283-boop/academia/tree/main/cinar" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="gh">Ver en GitHub</span></a>
+</header>
+<p class="aviso" data-t="note"></p>
+<main>
+<div class="rep" id="rep">
+  <div class="rep-bar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#84C05A" d="M12 2 2 7l10 5 10-5-10-5zm-7 9v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5l-7 3.5L5 11z"/></svg><b data-t="rtitle"></b></div>
+  <section class="hero" id="s-hero">
+    <p class="eb" data-t="eb"></p>
+    <h1 id="g-h1"><b>CINAR</b> <span data-t="h1"></span></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="verbs" id="g-verbs"></div>
+    <nav class="quick" id="g-quick" aria-label="Accesos rápidos"></nav>
+  </section>
+  <section class="sec" id="s-tools"><h2><span data-t="tools"></span><em>4</em></h2><p class="sub" data-t="toolsS"></p><div class="cards" id="g-tools"></div></section>
+  <section class="sec" id="s-oa"><h2><span data-t="oa"></span><em>8</em></h2><p class="sub" data-t="oaS"></p><div class="oa" id="g-oa"></div></section>
+  <section class="sec" id="s-pub"><h2><span data-t="pub"></span><em>7</em></h2><p class="sub" data-t="pubS"></p>
+    <div class="pub"><ul class="alts" id="g-alts"></ul>
+      <div class="ask" id="g-ask"><h3 data-t="askT"></h3>
+        <label for="a-d" data-t="askD"></label><select id="a-d"></select>
+        <label for="a-g" data-t="askG"></label><select id="a-g"></select>
+        <button type="button" id="a-b" data-t="askB"></button>
+        <div class="out" id="a-o" aria-live="polite"></div>
+        <p class="sim" data-t="askN"></p></div></div></section>
+  <section class="sec" id="s-rt"><h2><span data-t="rt"></span><em>34</em></h2><p class="sub" data-t="rtS"></p><div class="tf" id="g-tf" role="group"></div><ul class="pills" id="g-pills"></ul></section>
+  <section class="sec" id="s-met"><h2><span data-t="met"></span><em>5</em></h2><p class="sub" data-t="metS"></p><div class="met" id="g-met"></div></section>
+  <section class="sec" id="s-adv"><h2><span data-t="adv"></span><em>3</em></h2><p class="sub" data-t="advS"></p><div class="adv" id="g-adv"></div></section>
+  <section class="sec" id="s-news"><h2 data-t="news"></h2></section>
+  <div class="news" id="g-news"><form id="nf"><input id="ne" type="email" autocomplete="off" aria-label="Correo"><button type="submit" data-t="nb"></button><label class="c"><input id="nc" type="checkbox"><span data-t="nc"></span></label><div class="msg" id="nm" aria-live="polite"></div></form></div>
+  <p class="upd" style="padding:0 1.4rem 1.2rem" data-t="upd"></p>
+</div>
+</main>
+
+<div class="guia" id="guia" role="region" aria-label="Guía" hidden>
+  <button type="button" id="gs"></button>
+  <div class="gp" aria-hidden="true"><i></i></div>
+  <p class="gk"></p><p class="gt"></p><p class="gx" aria-live="polite"></p>
+  <div class="gnav"><button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button></div>
+  <div class="gtools"><button type="button" id="gv" aria-pressed="false"><span id="gvt"></span></button></div>
+</div>
+
+<script>
+(function () {
+  /* ---------- datos (genéricos y ficticios) ---------- */
+  var QUICK = [["✎", "Publicar", "Publish", "s-pub"], ["▦", "Datos", "Data", "s-oa"], ["↗", "Métricas", "Metrics", "s-met"], ["⌂", "Repositorio institucional", "Institutional repository", "s-oa"], ["☺", "Asesores", "Advisors", "s-adv"], ["✉", "Novedades", "News", "s-news"]];
+  var TOOLS = [
+    ["Sistema de información de investigación", "Research information system", "Reúne producción, proyectos, investigadores, grupos, publicaciones e indicadores.", "Gathers output, projects, researchers, groups, publications and indicators."],
+    ["Guía operativa", "Operating guide", "Pasos para registrar y reportar la producción.", "Steps to register and report output."],
+    ["Experiencia de aprendizaje", "Learning experience", "Curso breve sobre publicación y acceso abierto.", "Short course on publishing and open access."],
+    ["Acuerdos transformativos", "Transformative agreements", "Publicar en acceso abierto sin costo con editoriales aliadas.", "Publish open access at no cost with partner publishers."]
+  ];
+  var OA = [["DOAJ", "Revistas de acceso abierto", "Open access journals"], ["Redalyc", "Revistas iberoamericanas", "Ibero-American journals"], ["SciELO", "Colección regional", "Regional collection"], ["OpenAlex", "Catálogo abierto de ciencia", "Open catalog of science"], ["Zenodo", "Depósito de datos y artículos", "Data and paper deposit"], ["Unpaywall", "Versiones abiertas de artículos", "Open versions of papers"], ["Repositorio institucional", "Producción de la universidad", "The university’s output"], ["OpenAIRE", "Infraestructura europea abierta", "Open European infrastructure"]];
+  var ALTS = [["Editorial A", "Acuerdo transformativo", "Transformative agreement", ["ing", "sal", "soc", "edu"], ["oa", "imp"]], ["Editorial B", "Suscripción con OA parcial", "Subscription with partial OA", ["ing", "soc", "adm"], ["imp"]], ["Editorial C", "Acuerdo transformativo", "Transformative agreement", ["sal", "ing"], ["oa", "ver"]], ["Editorial D", "Suscripción", "Subscription", ["adm", "soc", "edu"], ["imp", "ver"]], ["Editorial E", "Acuerdo transformativo", "Transformative agreement", ["edu", "soc", "sal"], ["oa", "ver"]], ["Editorial F", "Suscripción con OA parcial", "Subscription with partial OA", ["ing", "adm"], ["ver", "imp"]], ["Editorial G", "Acuerdo transformativo", "Transformative agreement", ["sal", "edu", "adm", "ing"], ["oa"]]];
+  var DISC = [["ing", "Ingeniería", "Engineering"], ["sal", "Salud", "Health"], ["soc", "Ciencias sociales y derecho", "Social sciences and law"], ["adm", "Administración y economía", "Management and economics"], ["edu", "Educación y humanidades", "Education and humanities"]];
+  var GOAL = [["oa", "Publicar en acceso abierto sin costo", "Publish open access at no cost"], ["imp", "Mayor impacto posible", "Highest possible impact"], ["ver", "Respuesta rápida", "Fast turnaround"]];
+  var CATS = [
+    ["Buscadores", "Search engines", ["Google Scholar", "Semantic Scholar", "CORE", "BASE", "Dimensions", "Lens"]],
+    ["Inteligencia artificial", "Artificial intelligence", ["Elicit", "Consensus", "ResearchRabbit", "Scite", "Connected Papers"]],
+    ["Software", "Software", ["R", "Python", "Jamovi", "QGIS", "VOSviewer"]],
+    ["Aplicaciones", "Apps", ["Notion", "Obsidian", "Overleaf", "Mentimeter"]],
+    ["Herramientas", "Tools", ["Canva", "Zotero Bib", "Sherpa Romeo", "ORCID", "Think Check Submit"]],
+    ["Extensiones", "Extensions", ["Unpaywall extension", "Zotero Connector", "Open Access Button", "Hypothesis"]],
+    ["Gestores bibliográficos", "Reference managers", ["Zotero", "Mendeley", "EndNote", "JabRef", "Paperpile"]]
+  ];
+  var MET = [["Scopus", "Citas y h-index", "Citations and h-index"], ["Web of Science", "Índices de impacto", "Impact indices"], ["Google Scholar Metrics", "Revistas y autores", "Journals and authors"], ["SCImago", "Cuartiles por área", "Quartiles by area"], ["Dimensions", "Citas y políticas", "Citations and policy"]];
+  var ADV = [["S1", "Asesor/a de investigación", "Research advisor", "Sede 1"], ["S2", "Asesor/a de investigación", "Research advisor", "Sede 2"], ["S3", "Asesor/a de investigación", "Research advisor", "Sede 3"]];
+
+  var T = {
+    es: {
+      rep: "Réplica", guide: "Guía", gh: "Ver en GitHub",
+      note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones; las editoriales, asesores y correos son ficticios. Reproduce la estructura de la página del servicio: accesos rápidos, herramientas, ciencia abierta, dónde publicar, herramientas de investigación, métricas, asesores y novedades.",
+      rtitle: "CINAR · Centro de información para la investigación", eb: "Centro de información para la investigación", h1: "reúne cómo publicar, medir y dar visibilidad",
+      lead: "Un solo lugar para saber dónde publicar, cómo medir el impacto de tu trabajo y cómo darle visibilidad, con asesores de la biblioteca en cada etapa.",
+      tools: "Herramientas", toolsS: "Cuatro recursos propios del servicio.", oa: "Ciencia abierta", oaS: "Repositorios y plataformas de acceso abierto.",
+      pub: "Dónde publicar", pubS: "Alternativas suscritas y un asistente para orientarte.", askT: "¿Dónde publicar?", askD: "Tu área", askG: "Lo que más te importa", askB: "Recomendar", askN: "Simulación: la réplica usa una regla fija, no inteligencia artificial.",
+      pick: "Elige tu área y lo que más te importa.", recT: "Te sugerimos", none: "Sin coincidencias; consulta con un asesor.",
+      rt: "Herramientas de investigación", rtS: "34 recursos en 7 categorías. Filtra por categoría.", all: "Todas",
+      met: "Métricas", metS: "Plataformas para medir el impacto.", adv: "Asesores de investigación", advS: "Uno por sede.", news: "Novedades",
+      nb: "Suscribirme", nc: "Acepto recibir el boletín y el tratamiento de mis datos (aviso de consentimiento).", ph: "tucorreo@ejemplo.com",
+      okn: "Demostración: no se envió ni guardó nada.", needc: "Marca el consentimiento para continuar.", needm: "Escribe un correo válido.",
+      upd: "Datos ficticios para la réplica. Los conteos son los de elementos listados en la página del servicio, no de uso."
+    },
+    en: {
+      rep: "Replica", guide: "Guide", gh: "View on GitHub",
+      note: "Demo replica for blind review: logos, names and locations were removed; publishers, advisors and emails are fictitious. It reproduces the service page’s structure: quick access, tools, open science, where to publish, research tools, metrics, advisors and news.",
+      rtitle: "CINAR · Research information center", eb: "Research information center", h1: "brings together how to publish, measure and gain visibility",
+      lead: "One place to learn where to publish, how to measure the impact of your work and how to give it visibility, with library advisors at every stage.",
+      tools: "Tools", toolsS: "Four resources of the service itself.", oa: "Open science", oaS: "Open access repositories and platforms.",
+      pub: "Where to publish", pubS: "Subscribed alternatives and an assistant to guide you.", askT: "Where to publish?", askD: "Your field", askG: "What matters most to you", askB: "Recommend", askN: "Simulation: the replica uses a fixed rule, not artificial intelligence.",
+      pick: "Choose your field and what matters most.", recT: "We suggest", none: "No matches; ask an advisor.",
+      rt: "Research tools", rtS: "34 resources in 7 categories. Filter by category.", all: "All",
+      met: "Metrics", metS: "Platforms to measure impact.", adv: "Research advisors", advS: "One per campus.", news: "News",
+      nb: "Subscribe", nc: "I agree to receive the newsletter and to the processing of my data (consent notice).", ph: "youremail@example.com",
+      okn: "Demo: nothing was sent or stored.", needc: "Tick the consent box to continue.", needm: "Enter a valid email.",
+      upd: "Fictitious data for the replica. Counts are those of items listed on the service page, not of use."
+    }
+  };
+  var lang = "es", cat = -1, rec = null;
+  function t(k) { return T[lang][k]; }
+  function L(a, i) { return lang === "es" ? a[i] : a[i + 1]; }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+  function $(id) { return document.getElementById(id); }
+
+  function render() {
+    document.documentElement.lang = lang;
+    [].forEach.call(document.querySelectorAll("[data-t]"), function (e) { var k = e.getAttribute("data-t"); if (T[lang][k] != null) e.textContent = T[lang][k]; });
+    $("g-verbs").innerHTML = (lang === "es" ? ["Publicar", "Medir", "Dar visibilidad"] : ["Publish", "Measure", "Gain visibility"]).map(function (v) { return "<span>" + v + "</span>"; }).join("");
+    $("g-quick").innerHTML = QUICK.map(function (q) { return "<a href='#" + q[3] + "' data-go='" + q[3] + "'><i aria-hidden='true'>" + q[0] + "</i>" + L(q, 1) + "</a>"; }).join("");
+    $("g-tools").innerHTML = TOOLS.map(function (x) { return "<div class='card'><h3>" + L(x, 0) + "</h3><p>" + L(x, 2) + "</p></div>"; }).join("");
+    $("g-oa").innerHTML = OA.map(function (x) { return "<div><b>" + x[0] + "</b><span>" + (lang === "es" ? x[1] : x[2]) + "</span></div>"; }).join("");
+    $("g-alts").innerHTML = ALTS.map(function (x, i) { return "<li data-i='" + i + "' class='" + (rec && rec.indexOf(i) >= 0 ? "hit" : "") + "'><b>" + x[0] + "</b><small>" + (lang === "es" ? x[1] : x[2]) + "</small></li>"; }).join("");
+    var d = $("a-d"), g = $("a-g"), dv = d.value, gv = g.value;
+    d.innerHTML = "<option value=''>—</option>" + DISC.map(function (x) { return "<option value='" + x[0] + "'>" + L(x, 1) + "</option>"; }).join("");
+    g.innerHTML = "<option value=''>—</option>" + GOAL.map(function (x) { return "<option value='" + x[0] + "'>" + L(x, 1) + "</option>"; }).join("");
+    d.value = dv; g.value = gv; showRec();
+    var h = "<button type='button' data-c='-1' aria-pressed='" + (cat < 0) + "'>" + t("all") + "<em>34</em></button>";
+    CATS.forEach(function (c, i) { h += "<button type='button' data-c='" + i + "' aria-pressed='" + (cat === i) + "'>" + L(c, 0) + "<em>" + c[2].length + "</em></button>"; });
+    $("g-tf").innerHTML = h;
+    var p = ""; CATS.forEach(function (c, i) { if (cat < 0 || cat === i) c[2].forEach(function (n) { p += "<li>" + esc(n) + "</li>"; }); }); $("g-pills").innerHTML = p;
+    $("g-met").innerHTML = MET.map(function (x) { return "<div>" + x[0] + "<span>" + (lang === "es" ? x[1] : x[2]) + "</span></div>"; }).join("");
+    $("g-adv").innerHTML = ADV.map(function (x) { return "<div class='card'><div class='av' aria-hidden='true'>" + x[0] + "</div><div><h3>" + L(x, 1) + "</h3><p>" + x[3] + "</p></div></div>"; }).join("");
+    $("ne").placeholder = t("ph");
+    $("brand").title = lang === "es" ? "Volver al tablero" : "Back to the board";
+    $("brand").href = "https://biblionova283-boop.github.io/ecosystem-dashboard/" + (lang === "es" ? "es.html" : "index.html") + "#inicio";
+    $("l-es").setAttribute("aria-pressed", lang === "es"); $("l-en").setAttribute("aria-pressed", lang === "en");
+    try { history.replaceState(null, "", "?lang=" + lang); } catch (e) {}
+    if (!panel.hidden) show(paso);
+  }
+  function recommend() {
+    var d = $("a-d").value, g = $("a-g").value; if (!d || !g) { rec = null; showRec(); return; }
+    var sc = ALTS.map(function (x, i) { return [i, (x[3].indexOf(d) >= 0 ? 2 : 0) + (x[4].indexOf(g) >= 0 ? 1 : 0)]; }).filter(function (z) { return z[1] >= 2; }).sort(function (a, b) { return b[1] - a[1] || a[0] - b[0]; }).slice(0, 3);
+    rec = sc.map(function (z) { return z[0]; }); showRec();
+  }
+  function showRec() {
+    var o = $("a-o"); if (rec === null) { o.textContent = t("pick"); } else if (!rec.length) { o.textContent = t("none"); } else { o.innerHTML = "<b>" + t("recT") + "</b>" + rec.map(function (i) { return ALTS[i][0]; }).join(" · "); }
+    [].forEach.call(document.querySelectorAll("#g-alts li"), function (li) { li.classList.toggle("hit", !!rec && rec.indexOf(+li.getAttribute("data-i")) >= 0); });
+  }
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest("[data-c]"); if (c) { cat = +c.getAttribute("data-c"); render(); return; }
+    var a = e.target.closest && e.target.closest("[data-go]"); if (a) { e.preventDefault(); var el = $(a.getAttribute("data-go")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+  $("a-b").addEventListener("click", recommend);
+  $("a-d").addEventListener("change", recommend); $("a-g").addEventListener("change", recommend);
+  $("nf").addEventListener("submit", function (e) {
+    e.preventDefault(); var m = $("nm");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("ne").value)) { m.textContent = t("needm"); return; }
+    if (!$("nc").checked) { m.textContent = t("needc"); return; }
+    m.textContent = t("okn"); $("ne").value = ""; $("nc").checked = false;
+  });
+  $("l-es").addEventListener("click", function () { lang = "es"; render(); });
+  $("l-en").addEventListener("click", function () { lang = "en"; render(); });
+
+  /* ---------- guía ---------- */
+  var UI = { es: { step: "Paso", of: "de", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", voz: "Narrar" }, en: { step: "Step", of: "of", prev: "Back", next: "Next", fin: "Finish", close: "Close", voz: "Narrate" } };
+  var G = [
+    { sel: "#g-h1", es: ["CINAR", "Es el servicio de apoyo a la investigación de la biblioteca, en una sola página organizada en tres verbos: publicar, medir y dar visibilidad. En esta réplica los datos son ficticios; la estructura es la de la página."], en: ["CINAR", "It is the library’s research support service, on a single page organized around three verbs: publish, measure and gain visibility. In this replica the data are fictitious; the structure is the page’s."] },
+    { sel: "#g-quick", es: ["Seis accesos rápidos", "Llevan directo a publicar, datos, métricas, el repositorio institucional, asesores y novedades. Pulsa uno y la página baja a esa sección."], en: ["Six quick-access links", "They go straight to publish, data, metrics, the institutional repository, advisors and news. Click one and the page scrolls to that section."] },
+    { sel: "#g-tools", es: ["Cuatro herramientas", "El sistema de información de investigación, una guía operativa, una experiencia de aprendizaje y los acuerdos transformativos para publicar en acceso abierto sin costo."], en: ["Four tools", "The research information system, an operating guide, a learning experience and the transformative agreements to publish open access at no cost."] },
+    { sel: "#g-oa", es: ["Ciencia abierta", "Ocho repositorios y plataformas de acceso abierto, entre ellos el repositorio institucional. Son los lugares donde dejar y encontrar producción sin barreras."], en: ["Open science", "Eight open access repositories and platforms, including the institutional repository. They are the places to deposit and find output without barriers."] },
+    { sel: "#g-ask", set: function () { $("a-d").value = "ing"; $("a-g").value = "oa"; recommend(); }, es: ["Dónde publicar y el asistente", "Siete alternativas suscritas y un asistente que orienta. Aquí se eligió Ingeniería y publicar en acceso abierto sin costo, y se resaltan tres editoriales. En la réplica es una regla fija; en el servicio real usa inteligencia artificial."], en: ["Where to publish and the assistant", "Seven subscribed alternatives and an assistant that guides you. Here Engineering and open access at no cost were chosen, and three publishers are highlighted. In the replica it is a fixed rule; in the real service it uses artificial intelligence."] },
+    { sel: "#s-rt", set: function () { cat = 6; }, es: ["Herramientas de investigación", "Treinta y cuatro recursos en siete categorías: buscadores, inteligencia artificial, software, aplicaciones, herramientas, extensiones y gestores bibliográficos. Aquí se filtró por gestores."], en: ["Research tools", "Thirty-four resources in seven categories: search engines, artificial intelligence, software, apps, tools, extensions and reference managers. Here it is filtered by reference managers."] },
+    { sel: "#g-met", es: ["Métricas", "Cinco plataformas para medir el impacto de una publicación: citas, cuartiles y alcance."], en: ["Metrics", "Five platforms to measure the impact of a publication: citations, quartiles and reach."] },
+    { sel: "#g-adv", es: ["Asesores de investigación", "Tres asesores, uno por sede, acompañan a quien investiga en cada etapa."], en: ["Research advisors", "Three advisors, one per campus, accompany researchers at every stage."] },
+    { sel: "#g-news", es: ["Novedades y lo que falta documentar", "Un boletín opcional, con aviso de consentimiento. Según la ficha, falta medir el uso con periodo, documentar cómo se actualiza el hub y cómo funciona el asistente; la ficha técnica lo declara abiertamente."], en: ["News and what is still to document", "An optional newsletter, with a consent notice. According to the sheet, use still has to be measured over a period, and how the hub is updated and how the assistant works still has to be documented; the technical sheet states it openly."] }
+  ];
+  var panel = $("guia"), paso = 0, marked = null;
+  function reset() { cat = -1; rec = null; $("a-d").value = ""; $("a-g").value = ""; }
+  function show(i) {
+    paso = Math.max(0, Math.min(G.length - 1, i)); var g = G[paso], U = UI[lang];
+    if (marked) marked.classList.remove("gon");
+    reset(); if (g.set) g.set(); render2();
+    var el = document.querySelector(g.sel); marked = el;
+    if (el) { el.classList.add("gon"); el.scrollIntoView({ behavior: "instant", block: "center" }); }
+    panel.querySelector(".gk").textContent = U.step + " " + (paso + 1) + " " + U.of + " " + G.length;
+    panel.querySelector(".gt").textContent = g[lang][0]; panel.querySelector(".gx").textContent = g[lang][1];
+    panel.querySelector(".gp i").style.width = ((paso + 1) / G.length * 100) + "%";
+    var a = $("ga"), s = $("gn");
+    a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === G.length - 1 ? U.fin : U.next; $("gs").textContent = U.close;
+    $("gvt").textContent = U.voz;
+    say();
+  }
+  function render2() { var keep = panel.hidden; var p = panel; var saved = { paso: paso }; renderBody(); }
+  function renderBody() {
+    var h = "<button type='button' data-c='-1' aria-pressed='" + (cat < 0) + "'>" + t("all") + "<em>34</em></button>";
+    CATS.forEach(function (c, i) { h += "<button type='button' data-c='" + i + "' aria-pressed='" + (cat === i) + "'>" + L(c, 0) + "<em>" + c[2].length + "</em></button>"; });
+    $("g-tf").innerHTML = h;
+    var p = ""; CATS.forEach(function (c, i) { if (cat < 0 || cat === i) c[2].forEach(function (n) { p += "<li>" + esc(n) + "</li>"; }); }); $("g-pills").innerHTML = p;
+    showRec();
+  }
+  var BNV = (function () {
+    var syn = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voices = [], tok = 0;
+    function load() { try { voices = syn.getVoices() || []; } catch (e) {} }
+    if (syn) { load(); if (syn.addEventListener) syn.addEventListener("voiceschanged", load); }
+    function pick(l) {
+      var p = l.slice(0, 2).toLowerCase(), best = null;
+      voices.forEach(function (v) { var vl = String(v.lang || "").replace("_", "-").toLowerCase(); if (vl.indexOf(p) !== 0) return; if (vl === l.toLowerCase()) { if (!best || String(best.lang).replace("_", "-").toLowerCase() !== l.toLowerCase()) best = v; } else if (!best) best = v; });
+      return best;
+    }
+    function chunks(t) {
+      var parts = t.match(/[^.!?;:]+[.!?;:]*s*/g) || [t], out = [], cur = "";
+      parts.forEach(function (s) { if (cur && (cur + s).length > 150) { out.push(cur); cur = s; } else cur += s; });
+      if (cur) out.push(cur);
+      return out.map(function (s) { return s.trim(); }).filter(Boolean);
+    }
+    return {
+      ok: !!syn,
+      cancel: function () { tok++; if (syn) syn.cancel(); },
+      speak: function (text, l, end, fail) {
+        if (!syn) { if (fail) fail("no-synth"); return; }
+        var my = ++tok; syn.cancel(); load();
+        if (voices.length && !pick(l)) { if (fail) setTimeout(function () { if (my === tok) fail("no-voice"); }, 0); return; }
+        var q = chunks(text), i = 0;
+        function next() {
+          if (my !== tok) return;
+          if (i >= q.length) { if (end) end(); return; }
+          var u = new SpeechSynthesisUtterance(q[i++]), v = pick(l), fired = false, wd;
+          u.lang = v && v.lang ? v.lang : l; if (v) u.voice = v;
+          function adv() { if (fired || my !== tok) return; fired = true; clearTimeout(wd); next(); }
+          u.onend = adv;
+          u.onerror = function (e) { if (fired || my !== tok) return; var er = e && e.error; if (er === "interrupted" || er === "canceled") return; fired = true; clearTimeout(wd); tok++; if (fail) fail(er || "error"); };
+          wd = setTimeout(function () { if (fired || my !== tok) return; fired = true; try { syn.cancel(); } catch (x) {} setTimeout(next, 60); }, q[i - 1].length * 110 + 5000);
+          syn.speak(u);
+        }
+        setTimeout(next, 120);
+      }
+    };
+  })();
+
+  function noVoz(gv) {
+    var lab = $("gvt") || gv; if (!lab) return; var old = lab.textContent;
+    lab.textContent = document.documentElement.lang === "en" ? "No voice available" : "Sin voz disponible";
+    setTimeout(function () { if (lab.textContent !== old) lab.textContent = old; }, 4500);
+  }
+  var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voz = false, tm = null, gv = $("gv");
+  if (!synth) gv.hidden = true;
+  function stopVoz() { BNV.cancel(); clearTimeout(tm); }
+  function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
+  var sayId = 0;
+  function say() {
+    stopVoz(); var my = ++sayId; if (!voz || !synth || panel.hidden) return;
+    var g = G[paso], txt = (g[lang][0] + ". " + g[lang][1]).replace(/[←→✕✓✦]/g, ""), done = false;
+    function nx() { if (done || my !== sayId) return; done = true; if (!voz || panel.hidden) return; if (paso >= G.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
+    BNV.speak(txt, lang === "es" ? "es-ES" : "en-US", nx, function () { if (my !== sayId) return; offVoz(); noVoz(gv); });
+  }
+  gv.addEventListener("click", function () { voz = !voz; gv.setAttribute("aria-pressed", voz ? "true" : "false"); if (voz) say(); else stopVoz(); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) offVoz(); });
+  window.addEventListener("pagehide", offVoz);
+  function open() { panel.hidden = false; $("bg").setAttribute("aria-pressed", "true"); show(0); $("gn").focus({ preventScroll: true }); }
+  function close() { offVoz(); panel.hidden = true; $("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); reset(); render(); }
+  $("bg").addEventListener("click", function () { panel.hidden ? open() : close(); });
+  $("ga").addEventListener("click", function () { show(paso - 1); });
+  $("gn").addEventListener("click", function () { paso >= G.length - 1 ? close() : show(paso + 1); });
+  $("gs").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+
+  if (/[?&]lang=en/.test(location.search)) lang = "en";
+  render();
+})();
+</script>
+</body>
+</html>
