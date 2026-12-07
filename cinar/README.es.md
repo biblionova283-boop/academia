@@ -6,7 +6,7 @@
 
 **Estado:** ● En operación · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > CINAR reúne en una sola página cómo publicar, medir el impacto y dar visibilidad a la investigación, con herramientas, métricas, un sistema institucional y asesores.
 
@@ -73,10 +73,10 @@ La persona entra a la página, elige un acceso rápido y recorre las secciones: 
 | Plataformas de métricas | 5 | 4 de diciembre de 2026. | Elementos listados. |
 | Accesos rápidos | 6 | 4 de diciembre de 2026. | Navegación superior. |
 | Estado | En operación | Diciembre de 2026. Confirmado por el equipo. | El panel de seguimiento del 9 de octubre de 2026 lo listaba en desarrollo; ese registro está desactualizado. |
-| Suscripciones | 28 | 26 oct 2026 – 1 dic 2026. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Suscripciones registradas en el periodo informado. |
+| Suscripciones | 28 | 26 oct 2026 – 1 dic 2026. Corte 7 de diciembre de 2026. | Suscripciones registradas en el periodo informado. |
 | Usuarios alcanzados | 229 | Sin periodo informado. Misma fuente. | La hoja no da periodo propio para esta cifra. |
 
-Los conteos de plataformas, herramientas y accesos son de elementos listados en la página, no de uso. Las suscripciones y los usuarios alcanzados provienen de la hoja de estadística del equipo; los usuarios no tienen periodo informado.
+Los conteos de plataformas, herramientas y accesos son de elementos listados en la página, no de uso. Las suscripciones y los usuarios alcanzados son cifras reportadas con corte al 7 de diciembre de 2026; los usuarios no tienen periodo informado.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
@@ -102,7 +102,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 
 - El registro del panel del 9 de octubre de 2026 («en desarrollo») está desactualizado: CINAR está en operación, como muestra la página pública con un hub activo.
 - No se ejecutó el asistente «dónde publicar» ni se abrió el sistema de información de investigación.
-- Las cifras de uso (28 suscripciones, 229 usuarios) vienen de la hoja de estadística del equipo; los usuarios alcanzados no tienen periodo informado.
+- Las cifras de uso (28 suscripciones, 229 usuarios) son cifras reportadas con corte al 7 de diciembre de 2026; los usuarios alcanzados no tienen periodo informado.
 
 **Continuidad**
 
@@ -117,7 +117,7 @@ Los impactos son expectativas de diseño; aún no hay medición de uso ni de pro
 | --- | --- | --- | --- |
 | E01 | Página pública del servicio, releída el 4 de diciembre de 2026. | Estructura, accesos y conteos listados. | Público. |
 |  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado anterior de la iniciativa (en desarrollo). | Interno. |
-| E04 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 28 suscripciones (26 oct – 1 dic 2026) y 229 usuarios alcanzados. | Interno. |
+| E04 | Registro de cifras, 7 de diciembre de 2026. | 28 suscripciones (26 oct – 1 dic 2026) y 229 usuarios alcanzados. | Interno. |
 | E03 | Ficha técnica original de CINAR preparada por el equipo. | Descripción, alcance y bloques. | Interno. |
 
 ## 9. Datos pendientes de validación

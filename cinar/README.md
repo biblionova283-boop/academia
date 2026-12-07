@@ -6,7 +6,7 @@
 
 **Status:** ● In operation · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (service page re-read)
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > CINAR gathers on a single page how to publish, measure impact and give visibility to research, with tools, metrics, an institutional system and advisors.
 
@@ -73,10 +73,10 @@ The person enters the page, chooses a quick link and goes through the sections: 
 | Metrics platforms | 5 | 4 December 2026. | Items listed. |
 | Quick links | 6 | 4 December 2026. | Top navigation. |
 | Status | In operation | December 2026. Confirmed by the team. | The tracking panel of 9 October 2026 listed it as in development; that entry is out of date. |
-| Subscriptions | 28 | 26 Oct 2026 – 1 Dec 2026. Reported in the team statistics sheet, cut-off 7 December 2026. | Subscriptions recorded in the reported period. |
+| Subscriptions | 28 | 26 Oct 2026 – 1 Dec 2026. Cut-off 7 December 2026. | Subscriptions recorded in the reported period. |
 | Users reached | 229 | No period reported. Same source. | The sheet gives no period of its own for this figure. |
 
-The counts of platforms, tools and quick links are of items listed on the page, not of use. Subscriptions and users reached come from the team statistics sheet; the users have no period reported.
+The counts of platforms, tools and quick links are of items listed on the page, not of use. Subscriptions and users reached are figures reported with cut-off 7 December 2026; the users have no period reported.
 
 ## 6. Impact on students, teachers and management
 
@@ -102,7 +102,7 @@ The impacts are design expectations; there is not yet any measurement of use or 
 
 - The panel entry of 9 October 2026 ("in development") is out of date: CINAR is in operation, as the public page shows with an active hub.
 - The "where to publish" assistant was not run and the research information system was not opened.
-- The usage figures (28 subscriptions, 229 users) come from the team statistics sheet; the users reached have no period reported.
+- The usage figures (28 subscriptions, 229 users) are figures reported with cut-off 7 December 2026; the users reached have no period reported.
 
 **Continuity**
 
@@ -117,7 +117,7 @@ The impacts are design expectations; there is not yet any measurement of use or 
 | --- | --- | --- | --- |
 | E01 | Public service page, re-read on 4 December 2026. | Structure, links and listed counts. | Public. |
 |  | Tracking panel entry, 9 October 2026. | Earlier status of the initiative (in development). | Internal. |
-| E04 | Team statistics sheet, 7 December 2026. | 28 subscriptions (26 Oct – 1 Dec 2026) and 229 users reached. | Internal. |
+| E04 | Figures record, 7 December 2026. | 28 subscriptions (26 Oct – 1 Dec 2026) and 229 users reached. | Internal. |
 | E03 | Original CINAR technical sheet prepared by the team. | Description, scope and blocks. | Internal. |
 
 ## 9. Data pending validation
