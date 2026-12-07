@@ -78,62 +78,144 @@ main{margin-bottom:14rem}}
 @media print{.top,.guia,.aviso{display:none}}
 </style>
 <style id="cinar-css">
-main{max-width:70rem}
-.hero{padding:1.6rem 1.4rem 1.2rem;background:linear-gradient(135deg,#f0f9e8 0%,#fff 70%);border-bottom:1px solid #e3e6e1}
-.hero .eb{margin:0 0 .3rem;font:700 .72rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde-t)}
-.hero h1{margin:0 0 .5rem;font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:600;line-height:1.1;color:var(--tinta)}
-.hero h1 b{color:var(--verde-t)}
-.hero p.lead{margin:0 0 1rem;max-width:42rem;color:var(--suave);font-size:1rem}
-.verbs{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.1rem}
-.verbs span{padding:.35rem .9rem;border-radius:999px;background:var(--verde);color:#1d2b0b;font-weight:700;font-size:.85rem}
-.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
-.quick a{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;min-height:3.4rem;padding:.65rem .75rem;border:1.5px solid var(--verde);border-radius:12px;background:#fff;color:var(--tinta);text-decoration:none;font-size:.84rem;font-weight:600}
-.quick a:hover,.quick a:focus-visible{background:var(--verde-f)}
-.quick a i{font-style:normal;font-size:1.15rem}
-.sec{padding:1.4rem 1.4rem .6rem;scroll-margin-top:4rem}
-.sec h2{margin:0 0 .25rem;font-size:1.3rem;color:var(--tinta)}
-.sec h2 em{font-style:normal;margin-left:.5rem;font-size:.72rem;font-weight:700;color:var(--verde-t);background:var(--verde-f);border:1px solid #DCEFC6;border-radius:999px;padding:.15rem .6rem;vertical-align:middle}
-.sec p.sub{margin:0 0 .9rem;color:var(--suave);font-size:.9rem}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
-.card{padding:.9rem;border:1px solid #e3e6e1;border-radius:12px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.card h3{margin:0 0 .25rem;font-size:.95rem}.card p{margin:0;font-size:.82rem;color:var(--suave)}
+:root{--vd:#406808;--vo:#2c4f0e;--vl:#7fb536;--lim:#8dc63f;--or:#f59c2f;--mg:#d6007f;--ink:#1f2421;--gris:#5b6560}
+body{background:#fff;font-family:"Century Gothic","Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--ink)}
+main{max-width:none;margin:0 0 7rem;padding:0}
+.aviso{max-width:70rem}
+.rep{border-radius:0;box-shadow:none;background:#fff;overflow:visible}
+.rep-bar{display:none}
+.site{background:#3d3d3d;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:.9rem clamp(1rem,6vw,5rem)}
+.site b{font:700 1.5rem/1 var(--sans);letter-spacing:.02em}.site b i{font-style:normal;color:var(--lim)}
+.site small{display:block;font:400 .6rem/1.2 var(--sans);opacity:.85;margin-top:.15rem}
+.site .bg{display:grid;gap:4px;width:1.5rem}.site .bg i{display:block;height:3px;border-radius:2px;background:var(--lim)}
+.w{max-width:70rem;margin:0 auto;padding:0 1.2rem}
+.pill{display:inline-flex;align-items:center;gap:.4rem;font:700 .62rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:.4rem .7rem;border-radius:999px;background:#eef6e2;color:var(--vd)}
+.pill:before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:var(--or)}
+.eyebrow{display:flex;align-items:center;gap:.4rem;font:700 .68rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--vd);margin:0 0 .5rem}
+.eyebrow:before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:var(--vl)}
+h2.t{margin:0 0 .4rem;font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.1;font-weight:700}
+h2.t em{font-style:normal;color:var(--vd)}h2.t em.o{color:var(--or)}
+p.sb{margin:0 0 1.4rem;color:var(--gris);font-size:.95rem}
+section.blk{padding:2.6rem 0 .6rem;scroll-margin-top:1rem;background-image:linear-gradient(rgba(141,198,63,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(141,198,63,.07) 1px,transparent 1px);background-size:34px 34px}
+/* hero */
+.cx{position:relative;text-align:center;padding:3.4rem 0 2.6rem;background-image:radial-gradient(circle,rgba(31,36,33,.08) 1px,transparent 1.4px);background-size:22px 22px;overflow:hidden}
+.cx .fl{position:absolute;font:600 .62rem/1 var(--sans);color:var(--vd);background:#fff;border:1px solid #dfe8d2;border-radius:999px;padding:.35rem .6rem;box-shadow:0 2px 8px rgba(0,0,0,.06);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.cx h1{position:relative;margin:.9rem auto .5rem;font-size:clamp(1.8rem,5.4vw,3.1rem);line-height:1.1;font-weight:700;color:#000;max-width:46rem}
+.cx h1 em{font-style:normal;color:var(--vd)}
+.cx p.lead{position:relative;margin:0 0 1.5rem;color:var(--gris)}
+.q6{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:.7rem;max-width:44rem;margin:0 auto;padding:0 1rem}
+.q6 a{display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:.8rem .3rem;border:1.5px solid #e3e8dc;border-radius:14px;background:#fff;color:var(--ink);text-decoration:none;font:600 .78rem/1.1 var(--sans);box-shadow:0 2px 8px rgba(0,0,0,.05);min-height:5rem}
+.q6 a:hover,.q6 a:focus-visible{border-color:var(--vl);box-shadow:0 4px 14px rgba(64,104,8,.2)}
+.q6 a i{font-style:normal;width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;font-size:1.05rem}
+/* herramientas CINAR */
+.cris{position:relative;display:grid;grid-template-columns:1.6fr 1fr;gap:1rem;align-items:center;padding:2rem;border-radius:22px;color:#fff;background:linear-gradient(135deg,#2c4f0e 0%,#406808 55%,#7fb536 100%);overflow:hidden}
+.cris .pill{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.cris h3{margin:.8rem 0 .5rem;font-size:clamp(1.5rem,4vw,2.1rem)}
+.cris p{margin:0 0 1.2rem;max-width:36rem;color:#eaf3dc;font-size:.92rem;line-height:1.55}
+.cris .bt{display:flex;flex-wrap:wrap;gap:.6rem}
+.cris .bt a{display:inline-flex;align-items:center;gap:.4rem;min-height:2.8rem;padding:.6rem 1.1rem;border-radius:10px;text-decoration:none;font:700 .85rem/1 var(--sans);border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.cris .bt a.w1{background:#fff;color:#1f2421;border-color:#fff}
+.cris svg.net{width:100%;max-width:12rem;justify-self:center}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.tc{position:relative;display:block;padding:1.1rem;border-radius:16px;background:#fff;border:1px solid #e6eadf;border-top:3px solid var(--or);box-shadow:0 2px 10px rgba(0,0,0,.06);color:var(--ink);text-decoration:none;min-height:9rem}
+.tc .ic{width:2rem;height:2rem;border-radius:8px;display:grid;place-items:center;background:#e8f5d4;color:var(--vd);margin-bottom:.9rem}
+.tc .ar{position:absolute;right:.9rem;top:.9rem;font-size:.8rem;color:var(--gris)}
+.tc small{display:inline-block;font:700 .6rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .55rem;border-radius:999px;background:#eef6e2;color:var(--vd);margin-bottom:.45rem}
+.tc h4{margin:0 0 .3rem;font-size:1.08rem}.tc p{margin:0;font-size:.82rem;color:var(--gris)}
+.tc.mg{background:linear-gradient(135deg,#d6007f,#a50062);border-color:transparent;color:#fff}
+.tc.mg .ic{background:rgba(255,255,255,.2);color:#fff}.tc.mg small{background:rgba(255,255,255,.2);color:#fff}.tc.mg p,.tc.mg .ar{color:#ffe3f2}
+/* ciencia abierta */
+.card-l{background:#fff;border-radius:20px;border:1px solid #e6eadf;border-top:3px solid var(--vl);box-shadow:0 2px 12px rgba(0,0,0,.06);padding:1.6rem}
+.lab{display:flex;align-items:center;gap:.5rem;margin:1.4rem 0 .7rem;font:700 .68rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.lab:before{content:"";width:3px;height:.9rem;background:var(--or);border-radius:2px}
 .oa{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
-.oa div{padding:.6rem .75rem;border-left:4px solid var(--verde);background:#fafafa;border-radius:6px;font-size:.84rem}
-.oa b{display:block}.oa span{color:var(--suave);font-size:.78rem}
-.pub{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
-.alts{display:grid;gap:.45rem;margin:0;padding:0;list-style:none}
-.alts li{display:flex;justify-content:space-between;gap:.6rem;align-items:center;padding:.5rem .7rem;border:1px solid #e3e6e1;border-radius:10px;background:#fff;font-size:.85rem}
-.alts li.hit{border-color:var(--mag);background:var(--mag-f);outline:2px solid var(--mag);outline-offset:-2px}
-.alts li small{color:var(--suave);white-space:nowrap}
-.ask{padding:1rem;border:1.5px solid var(--verde);border-radius:14px;background:var(--verde-f)}
-.ask h3{margin:0 0 .5rem;font-size:1rem}
-.ask label{display:block;margin:.5rem 0 .15rem;font-size:.76rem;text-transform:uppercase;letter-spacing:.03em}
-.ask select{width:100%;font:400 .88rem var(--sans);padding:.5rem;border:1px solid #aaa;border-radius:8px;background:#fff;min-height:2.6rem}
-.ask button{margin-top:.8rem;width:100%;min-height:2.8rem;border:0;border-radius:999px;background:var(--verde-t);color:#fff;font:600 .9rem var(--sans);cursor:pointer}
-.ask .out{margin-top:.8rem;font-size:.85rem;min-height:2.5rem}
-.ask .out b{display:block;margin-bottom:.2rem}
-.ask .sim{margin:.6rem 0 0;font-size:.72rem;color:var(--suave)}
-.tf{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem}
-.tf button{font:600 .78rem/1 var(--sans);border:1.5px solid var(--verde);background:#fff;color:var(--tinta);border-radius:999px;padding:.5rem .8rem;min-height:2.4rem;cursor:pointer}
-.tf button[aria-pressed=true]{background:var(--verde);color:#1d2b0b}
-.tf button em{font-style:normal;opacity:.7;margin-left:.25rem}
-.pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
-.pills li{padding:.35rem .75rem;border-radius:999px;background:#fff;border:1px solid #cfd6c8;font-size:.82rem}
-.met{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem}
-.met div{padding:.8rem .6rem;text-align:center;border:1px solid #e3e6e1;border-radius:12px;background:#fff;font-size:.85rem;font-weight:600}
-.met div span{display:block;margin-top:.2rem;font-size:.72rem;font-weight:400;color:var(--suave)}
-.adv{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
-.adv .card{display:flex;gap:.7rem;align-items:center}
-.adv .av{flex:none;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--verde);color:#1d2b0b;display:grid;place-items:center;font-weight:700}
-.news{margin:0 1.4rem 1.4rem;padding:1rem 1.1rem;border:1.5px dashed var(--verde);border-radius:14px;background:#fafcf7}
-.news form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
-.news input[type=email]{flex:1;min-width:12rem;font:400 .9rem var(--sans);padding:.55rem .7rem;border:1px solid #aaa;border-radius:8px;min-height:2.6rem}
-.news button{min-height:2.6rem;padding:0 1.2rem;border:0;border-radius:999px;background:var(--verde-t);color:#fff;font:600 .88rem var(--sans);cursor:pointer}
-.news label.c{display:flex;gap:.5rem;align-items:flex-start;flex-basis:100%;font-size:.78rem;color:var(--suave)}
-.news .msg{flex-basis:100%;font-size:.82rem;color:var(--verde-t);min-height:1.2rem}
-@media (max-width:60rem){.quick{grid-template-columns:repeat(3,1fr)}.cards,.oa{grid-template-columns:repeat(2,1fr)}.met{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:48rem){.pub{grid-template-columns:1fr}.adv{grid-template-columns:1fr}}
-@media (max-width:36rem){.quick{grid-template-columns:repeat(2,1fr)}.cards,.oa{grid-template-columns:1fr}.met{grid-template-columns:repeat(2,1fr)}.hero,.sec{padding-left:.9rem;padding-right:.9rem}.news{margin:0 .9rem 1rem}}
+.oa a{display:flex;align-items:center;gap:.6rem;padding:.65rem .75rem;border:1px solid #e6eadf;border-radius:12px;background:#fafcf6;color:var(--ink);text-decoration:none;min-height:3.2rem;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.oa a i{flex:none;width:1.6rem;height:1.6rem;border-radius:8px;border:1px solid #f1c48b;color:var(--or);display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.oa a b{display:block;font-size:.88rem}.oa a span{font-size:.68rem;color:var(--gris);line-height:1.2}
+.alts{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:0;padding:0;list-style:none}
+.alts li{display:flex;align-items:center;gap:.6rem;padding:.7rem;border:1px solid #e6eadf;border-radius:12px;background:#fff;min-height:3.6rem;font-size:.84rem}
+.alts li i{flex:none;width:1.9rem;height:1.9rem;border-radius:8px;background:#eef6e2;color:var(--vd);display:grid;place-items:center;font:700 .85rem var(--sans)}
+.alts li b{display:block;line-height:1.15}.alts li small{color:#2f8a1f;font-size:.68rem}
+.alts li.hit{border-color:var(--mg);background:#fde8f3;outline:2px solid var(--mg);outline-offset:-2px}
+.btn-d{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;min-height:2.8rem;padding:.65rem 1.1rem;border-radius:10px;background:#000;color:#fff;text-decoration:none;font:700 .85rem/1 var(--sans)}
+/* asistente */
+.ia{margin-top:1.2rem;border-radius:20px;color:#fff;background:linear-gradient(135deg,#406808,#7fb536);padding:1.2rem 1.4rem}
+.ia .row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.ia .ib{flex:none;width:3rem;height:3rem;border-radius:12px;background:#fff;color:var(--vd);display:grid;place-items:center;font-size:1.4rem}
+.ia .tx{flex:1;min-width:12rem}.ia .tx h3{margin:.35rem 0 .2rem;font-size:1.15rem}.ia .tx p{margin:0;font-size:.78rem;color:#eaf3dc}
+.ia .pill{background:rgba(255,255,255,.2);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.ia .go{min-height:2.8rem;padding:.6rem 1.3rem;border:0;border-radius:10px;background:var(--or);color:#2a1700;font:700 .9rem/1 var(--sans);cursor:pointer}
+.ia .chat{margin-top:1rem;padding:1rem;border-radius:14px;background:#fff;color:var(--ink)}
+.ia .chat[hidden]{display:none}
+.ia label{display:block;margin:.5rem 0 .15rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gris)}
+.ia select{width:100%;font:400 .88rem var(--sans);padding:.5rem;border:1px solid #b9c2b0;border-radius:8px;background:#fff;min-height:2.6rem}
+.ia .ask{margin-top:.8rem;width:100%;min-height:2.7rem;border:0;border-radius:999px;background:var(--vd);color:#fff;font:700 .88rem var(--sans);cursor:pointer}
+.ia .out{margin-top:.8rem;font-size:.86rem;min-height:2.2rem}.ia .out b{display:block;margin-bottom:.2rem}
+.ia .sim{margin:.6rem 0 0;font-size:.7rem;color:var(--gris)}
+/* herramientas de investigación */
+.hi{display:grid;grid-template-columns:11.5rem 1fr;gap:1rem;align-items:start}
+.hi-s{display:grid;gap:.4rem;background:#fff;border:1px solid #e6eadf;border-radius:14px;padding:.5rem}
+.hi-s button{font:600 .85rem/1 var(--sans);text-align:left;border:0;border-left:3px solid transparent;border-radius:8px;background:transparent;padding:.8rem .8rem;min-height:2.6rem;cursor:pointer;color:var(--ink)}
+.hi-s button[aria-pressed=true]{background:#eef6e2;border-left-color:var(--vl);color:var(--vo)}
+.hi-l{display:grid;gap:.7rem}
+.hi-i{display:flex;align-items:center;gap:.8rem;padding:.8rem .9rem;border-radius:12px;background:#fff;border:1px solid #e6eadf;border-left:3px solid var(--vl);box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.hi-i i{flex:none;width:2.2rem;height:2.2rem;border-radius:9px;display:grid;place-items:center;background:#eef6e2;color:var(--vd);font:700 .95rem var(--sans);font-style:normal}
+.hi-i div{flex:1;min-width:0}.hi-i b{display:block;color:var(--or);font-size:.95rem}.hi-i span{font-size:.8rem;color:var(--gris)}
+.hi-i a{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:2.4rem;padding:.5rem 1rem;border-radius:9px;background:var(--or);color:#2a1700;text-decoration:none;font:700 .8rem/1 var(--sans)}
+/* métricas */
+.mx{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.mc{padding:1.1rem;border-radius:16px;background:#fff;border:1px solid #e6eadf;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.mc .lg{height:5.2rem;border-radius:10px;background:#eef6e2;display:grid;place-items:center;font:700 1.3rem/1 var(--sans);color:#5b6560;margin-bottom:.9rem}
+.mc h4{margin:0 0 .4rem;font-size:1rem}.mc p{margin:0 0 .9rem;font-size:.82rem;color:var(--gris);line-height:1.45}
+.mc a{display:inline-flex;align-items:center;gap:.35rem;min-height:2.3rem;padding:.4rem .9rem;border-radius:999px;border:1.5px solid var(--vd);color:var(--vd);text-decoration:none;font:700 .78rem/1 var(--sans)}
+/* boletín */
+.bl{display:grid;grid-template-columns:1fr 1fr;border-radius:24px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.12)}
+.bl .l{padding:2rem;color:#fff;background:linear-gradient(135deg,#2c4f0e,#406808 60%,#7fb536)}
+.bl .l .pill{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.bl .l h2{margin:1.2rem 0 .6rem;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.1}.bl .l h2 em{font-style:normal;color:var(--or)}
+.bl .l p{margin:0 0 1rem;color:#eaf3dc;font-size:.9rem}
+.bl .l ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;font-size:.85rem}.bl .l li b{display:block}
+.bl .r{padding:2rem;background:#fff}
+.bl .r h3{margin:0 0 .4rem;font-size:1.2rem;line-height:1.2}.bl .r p.m{margin:0 0 1rem;font-size:.8rem;color:var(--gris)}
+.bl label.k{display:block;font:700 .75rem/1 var(--sans);margin:0 0 .35rem}
+.sub-f{display:flex;gap:.4rem;align-items:center;border:1.5px solid #b9c2b0;border-radius:999px;padding:.25rem .25rem .25rem 1rem}
+.sub-f input{flex:1;min-width:0;border:0;outline:0;font:400 .88rem var(--sans);min-height:2.4rem;background:transparent}
+.sub-f button,.mod button.go{min-height:2.5rem;padding:0 1.1rem;border:0;border-radius:999px;background:var(--vl);color:#16260a;font:700 .85rem var(--sans);cursor:pointer}
+.bl label.c,.mod label.c{display:flex;gap:.5rem;align-items:flex-start;margin:1rem 0 .7rem;font-size:.74rem;color:var(--gris)}
+.bl .msg,.mod .msg{font-size:.8rem;color:var(--vd);min-height:1.1rem}
+.tg{display:flex;flex-wrap:wrap;gap:.4rem}.tg span{font:700 .7rem/1 var(--sans);padding:.4rem .7rem;border-radius:999px;background:#eef6e2;color:var(--vo)}
+/* equipo */
+.eq{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.fc{perspective:900px;min-height:13rem}
+.fc>button{display:block;position:relative;width:100%;height:13rem;border:0;background:transparent;padding:0;cursor:pointer;transform-style:preserve-3d;transition:transform .6s;font-family:inherit}
+.fc>button[aria-pressed=true],.fc:hover>button{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:1.2rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;text-align:center}
+.fc .f{background:#fff;border:1px solid #e6eadf;box-shadow:0 2px 12px rgba(0,0,0,.07)}
+.fc .f .av{width:4.2rem;height:4.2rem;border-radius:50%;background:linear-gradient(135deg,#7fb536,#406808);color:#fff;display:grid;place-items:center;font:700 1.3rem var(--sans)}
+.fc .f b{font-size:.95rem}.fc .f small{color:var(--gris)}
+.fc .f em{font:700 .66rem/1 var(--sans);font-style:normal;letter-spacing:.1em;color:var(--vd);margin-top:.4rem}
+.fc .b{background:linear-gradient(135deg,#2c4f0e,#406808);color:#fff;transform:rotateY(180deg);align-items:stretch;justify-content:flex-start;text-align:left;gap:.3rem;font-size:.78rem}
+.fc .b b{font-size:.82rem;margin-bottom:.2rem}
+.fc .b span{display:flex;justify-content:space-between;gap:.5rem;padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.fc .b span i{font-style:normal;font-size:.6rem;font-weight:700;letter-spacing:.06em;color:var(--or)}
+/* pie */
+.ft{margin-top:3rem;background:#3d3d3d;color:#eee;padding:2rem 0;font-size:.85rem}
+.ft .w{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.ft h5{margin:0 0 .6rem;font:700 .68rem/1 var(--sans);letter-spacing:.14em;color:var(--lim)}
+.ft p{margin:0 0 .4rem}.ft .soc{display:flex;flex-wrap:wrap;gap:.4rem}.ft .soc span{padding:.35rem .7rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:.78rem}
+.ft .cp{grid-column:1/-1;margin-top:.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.15);font-size:.75rem;color:#bbb}
+/* ventana boletín */
+.mod{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:rgba(20,28,16,.55);padding:1rem}
+.mod[hidden]{display:none}
+.mod .bx{position:relative;width:min(23rem,100%);background:#fff;border-radius:20px;border:2px solid var(--vl);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.mod .hd{display:flex;align-items:center;gap:.7rem;padding:.9rem 3.4rem .9rem 1rem;background:linear-gradient(135deg,#406808,#7fb536);color:#fff;font-size:.78rem}.mod .hd b{display:block;font-size:.9rem}
+.mod .x{position:absolute;right:.7rem;top:.7rem;width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:1.1rem;cursor:pointer}
+.mod .bd{padding:1.1rem}.mod h3{margin:0 0 .5rem;font-size:1.2rem}.mod h3 em{font-style:normal;color:var(--vd)}.mod p.m{font-size:.82rem;color:var(--gris);margin:0 0 .9rem}
+.mod .nt{display:block;margin:.4rem auto 0;border:0;background:transparent;text-decoration:underline;font:600 .78rem var(--sans);cursor:pointer;color:var(--ink)}
+@media (max-width:60rem){.alts,.oa{grid-template-columns:repeat(2,1fr)}.trio,.mx{grid-template-columns:repeat(2,1fr)}.cris{grid-template-columns:1fr}.cris svg.net{display:none}}
+@media (max-width:48rem){.bl,.hi,.eq,.ft .w{grid-template-columns:1fr}.q6{grid-template-columns:repeat(3,1fr)}.cx .fl:nth-child(n+5){display:none}.hi-s{grid-template-columns:repeat(2,1fr)}.fc,.fc>button{min-height:12rem;height:12rem}}
+@media (max-width:36rem){.alts,.oa,.trio,.mx{grid-template-columns:1fr}.w{padding:0 .8rem}.cris{padding:1.2rem}.bl .l,.bl .r{padding:1.3rem}.hi-i{flex-wrap:wrap}.hi-i a{width:100%}.cx .fl{display:none}}
 </style>
 <style id="guia-unif">
 .guia{padding-top:.85rem}
@@ -164,32 +246,92 @@ main{max-width:70rem}
 <p class="aviso" data-t="note"></p>
 <main>
 <div class="rep" id="rep">
-  <div class="rep-bar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#84C05A" d="M12 2 2 7l10 5 10-5-10-5zm-7 9v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5l-7 3.5L5 11z"/></svg><b data-t="rtitle"></b></div>
-  <section class="hero" id="s-hero">
-    <p class="eb" data-t="eb"></p>
-    <h1 id="g-h1"><b>CINAR</b> <span data-t="h1"></span></h1>
-    <p class="lead" data-t="lead"></p>
-    <div class="verbs" id="g-verbs"></div>
-    <nav class="quick" id="g-quick" aria-label="Accesos rápidos"></nav>
+  <div class="site"><b>Biblio<i>Nova</i><small data-t="siteSub"></small></b><span class="bg" aria-hidden="true"><i></i><i></i><i></i></span></div>
+
+  <section class="cx" id="s-hero">
+    <span class="fl" style="left:8%;top:14%">ORCID</span><span class="fl" style="left:38%;top:7%;animation-delay:-1s">DOI</span><span class="fl" style="right:12%;top:12%;animation-delay:-2s">ISSN</span>
+    <span class="fl" style="left:4%;top:48%;animation-delay:-3s">h-index</span><span class="fl" style="right:5%;top:46%;animation-delay:-4s">Q1</span>
+    <span class="fl" style="left:15%;bottom:12%;animation-delay:-1.5s">Scopus</span><span class="fl" style="right:18%;bottom:10%;animation-delay:-2.5s">CRIS</span><span class="fl" style="left:44%;bottom:5%;animation-delay:-3.5s">OA</span><span class="fl" style="right:30%;top:30%;animation-delay:-.5s" data-t="chRev"></span>
+    <span class="pill" data-t="hEyebrow"></span>
+    <h1 id="g-h1"></h1>
+    <p class="lead" data-t="hLead"></p>
+    <nav class="q6" id="g-quick"></nav>
   </section>
-  <section class="sec" id="s-tools"><h2><span data-t="tools"></span><em>4</em></h2><p class="sub" data-t="toolsS"></p><div class="cards" id="g-tools"></div></section>
-  <section class="sec" id="s-oa"><h2><span data-t="oa"></span><em>8</em></h2><p class="sub" data-t="oaS"></p><div class="oa" id="g-oa"></div></section>
-  <section class="sec" id="s-pub"><h2><span data-t="pub"></span><em>7</em></h2><p class="sub" data-t="pubS"></p>
-    <div class="pub"><ul class="alts" id="g-alts"></ul>
-      <div class="ask" id="g-ask"><h3 data-t="askT"></h3>
-        <label for="a-d" data-t="askD"></label><select id="a-d"></select>
-        <label for="a-g" data-t="askG"></label><select id="a-g"></select>
-        <button type="button" id="a-b" data-t="askB"></button>
-        <div class="out" id="a-o" aria-live="polite"></div>
-        <p class="sim" data-t="askN"></p></div></div></section>
-  <section class="sec" id="s-rt"><h2><span data-t="rt"></span><em>34</em></h2><p class="sub" data-t="rtS"></p><div class="tf" id="g-tf" role="group"></div><ul class="pills" id="g-pills"></ul></section>
-  <section class="sec" id="s-met"><h2><span data-t="met"></span><em>5</em></h2><p class="sub" data-t="metS"></p><div class="met" id="g-met"></div></section>
-  <section class="sec" id="s-adv"><h2><span data-t="adv"></span><em>3</em></h2><p class="sub" data-t="advS"></p><div class="adv" id="g-adv"></div></section>
-  <section class="sec" id="s-news"><h2 data-t="news"></h2></section>
-  <div class="news" id="g-news"><form id="nf"><input id="ne" type="email" autocomplete="off" aria-label="Correo"><button type="submit" data-t="nb"></button><label class="c"><input id="nc" type="checkbox"><span data-t="nc"></span></label><div class="msg" id="nm" aria-live="polite"></div></form></div>
-  <p class="upd" style="padding:0 1.4rem 1.2rem" data-t="upd"></p>
+
+  <section class="blk" id="s-tools"><div class="w">
+    <p class="eyebrow" data-t="tEye"></p>
+    <h2 class="t" id="g-tt"></h2><p class="sb" data-t="tSub"></p>
+    <div class="cris" id="g-cris">
+      <div><span class="pill" data-t="crisPill"></span><h3 data-t="crisH"></h3><p data-t="crisP"></p>
+        <div class="bt"><a class="w1" href="#s-tools" data-noop><span data-t="crisB1"></span> →</a><a href="#s-oa" data-go="s-oa"><span data-t="crisB2"></span> ↗</a></div></div>
+      <svg class="net" viewBox="0 0 160 160" aria-hidden="true"><g stroke="rgba(255,255,255,.45)" stroke-width="1.5" fill="none"><circle cx="80" cy="80" r="34"/><path d="M80 80 30 40M80 80l52-34M80 80l-48 46M80 80l50 44"/></g><circle cx="80" cy="80" r="14" fill="#fff"/><path d="m74 80 5 5 8-10" stroke="#406808" stroke-width="3" fill="none"/><circle cx="30" cy="40" r="5" fill="#fff"/><circle cx="132" cy="46" r="5" fill="#fff"/><circle cx="32" cy="126" r="5" fill="#fff"/><circle cx="130" cy="124" r="6" fill="#ff3d9a"/><circle cx="82" cy="16" r="5" fill="#f59c2f"/></svg>
+    </div>
+    <div class="trio" id="g-trio"></div>
+  </div></section>
+
+  <section class="blk" id="s-oa"><div class="w"><div class="card-l" id="g-oa-c">
+    <span class="pill" data-t="oaPill"></span>
+    <h2 class="t" style="margin-top:.8rem" id="g-oat"></h2><p class="sb" data-t="oaSub"></p>
+    <p class="lab" data-t="oaLab"></p><div class="oa" id="g-oa"></div>
+    <p class="lab" data-t="altLab"></p><ul class="alts" id="g-alts"></ul>
+    <a class="btn-d" href="#s-oa" data-noop>↗ <span data-t="altBtn"></span></a>
+  </div>
+  <div class="ia" id="g-ia">
+    <div class="row"><span class="ib" aria-hidden="true">☺</span>
+      <div class="tx"><span class="pill" data-t="iaPill"></span><h3 data-t="iaH"></h3><p data-t="iaP"></p></div>
+      <button type="button" class="go" id="ia-go" aria-expanded="false" data-t="iaGo"></button></div>
+    <div class="chat" id="ia-chat" hidden>
+      <label for="a-d" data-t="askD"></label><select id="a-d"></select>
+      <label for="a-g" data-t="askG"></label><select id="a-g"></select>
+      <button type="button" class="ask" id="a-b" data-t="askB"></button>
+      <div class="out" id="a-o" aria-live="polite"></div>
+      <p class="sim" data-t="askN"></p></div>
+  </div></div></section>
+
+  <section class="blk" id="s-hi"><div class="w">
+    <p class="eyebrow" data-t="hiEye"></p><h2 class="t" id="g-hit"></h2><p class="sb" data-t="hiSub"></p>
+    <div class="hi"><div class="hi-s" id="g-hs" role="group"></div><div class="hi-l" id="g-hl"></div></div>
+  </div></section>
+
+  <section class="blk" id="s-met"><div class="w">
+    <p class="eyebrow" data-t="mEye"></p><h2 class="t" id="g-mt"></h2><p class="sb" data-t="mSub"></p>
+    <div class="mx" id="g-met"></div>
+  </div></section>
+
+  <section class="blk" id="s-news"><div class="w">
+    <div class="bl" id="g-bl">
+      <div class="l"><span class="pill" data-t="bPill"></span><h2 id="g-bh"></h2><p data-t="bP"></p>
+        <ul><li><b data-t="b1"></b><span data-t="b1s"></span></li><li><b data-t="b2"></b><span data-t="b2s"></span></li><li><b data-t="b3"></b><span data-t="b3s"></span></li></ul></div>
+      <div class="r"><h3 data-t="bR"></h3><p class="m" data-t="bM"></p>
+        <form id="nf" novalidate><label class="k" for="ne" data-t="bLab"></label>
+          <div class="sub-f"><input id="ne" type="email" autocomplete="off"><button type="submit" data-t="bBtn"></button></div>
+          <label class="c"><input id="nc" type="checkbox"><span data-t="bC"></span></label><div class="msg" id="nm" aria-live="polite"></div></form>
+        <div class="tg"><span data-t="b1t"></span><span data-t="b2t"></span><span data-t="b3t"></span></div></div>
+    </div>
+  </div></section>
+
+  <section class="blk" id="s-adv"><div class="w">
+    <p class="eyebrow" data-t="eEye"></p><h2 class="t" data-t="eH"></h2><p class="sb" data-t="eSub"></p>
+    <div class="eq" id="g-eq"></div>
+  </div></section>
+
+  <footer class="ft"><div class="w">
+    <div><h5 data-t="fSoc"></h5><div class="soc"><span>Facebook</span><span>Instagram</span><span>YouTube</span><span>TikTok</span></div></div>
+    <div><h5 data-t="fCon"></h5><p>WhatsApp</p></div>
+    <div><h5 data-t="fSed"></h5><p><b data-t="fA"></b></p><p><b data-t="fB"></b></p><p><b data-t="fC"></b></p></div>
+    <p class="cp" data-t="fCp"></p>
+  </div></footer>
 </div>
 </main>
+
+<div class="mod" id="mod" hidden role="dialog" aria-modal="true" aria-labelledby="mod-h">
+  <div class="bx"><div class="hd"><span aria-hidden="true">✉</span><div><b data-t="bPill2"></b><span data-t="mOpt"></span></div></div>
+    <button type="button" class="x" id="mod-x" aria-label="Cerrar / Close">×</button>
+    <div class="bd"><h3 id="mod-h"></h3><p class="m" data-t="bM2"></p>
+      <button type="button" class="go" id="mod-go" data-t="bBtn" style="width:100%;min-height:2.7rem"></button>
+      <label class="c"><input type="checkbox" id="mod-c"><span data-t="mC"></span></label><div class="msg" id="mod-m" aria-live="polite"></div>
+      <button type="button" class="nt" id="mod-n" data-t="mNo"></button></div></div>
+</div>
 
 <div class="guia" id="guia" role="region" aria-label="Guía" hidden>
   <button type="button" id="gs"></button>
@@ -201,61 +343,102 @@ main{max-width:70rem}
 
 <script>
 (function () {
-  /* ---------- datos (genéricos y ficticios) ---------- */
-  var QUICK = [["✎", "Publicar", "Publish", "s-pub"], ["▦", "Datos", "Data", "s-oa"], ["↗", "Métricas", "Metrics", "s-met"], ["⌂", "Repositorio institucional", "Institutional repository", "s-oa"], ["☺", "Asesores", "Advisors", "s-adv"], ["✉", "Novedades", "News", "s-news"]];
-  var TOOLS = [
-    ["Sistema de información de investigación", "Research information system", "Reúne producción, proyectos, investigadores, grupos, publicaciones e indicadores.", "Gathers output, projects, researchers, groups, publications and indicators."],
-    ["Guía operativa", "Operating guide", "Pasos para registrar y reportar la producción.", "Steps to register and report output."],
-    ["Experiencia de aprendizaje", "Learning experience", "Curso breve sobre publicación y acceso abierto.", "Short course on publishing and open access."],
-    ["Acuerdos transformativos", "Transformative agreements", "Publicar en acceso abierto sin costo con editoriales aliadas.", "Publish open access at no cost with partner publishers."]
+  var QUICK = [["✎", "#fdeacc", "Publicar", "Publish", "s-oa"], ["▦", "#dcecf9", "Datos", "Data", "s-hi"], ["▮", "#e6f5d0", "Métricas", "Metrics", "s-met"], ["⌂", "#e4f3dc", "DigITK", "DigITK", "s-oa"], ["☺", "#d8f0e8", "Asesores", "Advisors", "s-adv"], ["✉", "#fde0ee", "Novedades", "News", "s-news"]];
+  var TRIO = [
+    ["CADI", "◧", "GUÍA OPERATIVA", "OPERATING GUIDE", "Cómo operar tu proyecto de investigación", "How to run your research project", ""],
+    ["Experiencia de Aprendizaje", "⌂", "E-LEARNING", "E-LEARNING", "Servicios especializados CINAR · Odilo", "Specialized CINAR services · Odilo", ""],
+    ["Acuerdos Transformativos", "⚿", "ACCESO ABIERTO", "OPEN ACCESS", "Publica en acceso abierto sin costo · Consorcio Colombia", "Publish open access at no cost · Consortium", "mg"]
   ];
-  var OA = [["DOAJ", "Revistas de acceso abierto", "Open access journals"], ["Redalyc", "Revistas iberoamericanas", "Ibero-American journals"], ["SciELO", "Colección regional", "Regional collection"], ["OpenAlex", "Catálogo abierto de ciencia", "Open catalog of science"], ["Zenodo", "Depósito de datos y artículos", "Data and paper deposit"], ["Unpaywall", "Versiones abiertas de artículos", "Open versions of papers"], ["Repositorio institucional", "Producción de la universidad", "The university’s output"], ["OpenAIRE", "Infraestructura europea abierta", "Open European infrastructure"]];
-  var ALTS = [["Editorial A", "Acuerdo transformativo", "Transformative agreement", ["ing", "sal", "soc", "edu"], ["oa", "imp"]], ["Editorial B", "Suscripción con OA parcial", "Subscription with partial OA", ["ing", "soc", "adm"], ["imp"]], ["Editorial C", "Acuerdo transformativo", "Transformative agreement", ["sal", "ing"], ["oa", "ver"]], ["Editorial D", "Suscripción", "Subscription", ["adm", "soc", "edu"], ["imp", "ver"]], ["Editorial E", "Acuerdo transformativo", "Transformative agreement", ["edu", "soc", "sal"], ["oa", "ver"]], ["Editorial F", "Suscripción con OA parcial", "Subscription with partial OA", ["ing", "adm"], ["ver", "imp"]], ["Editorial G", "Acuerdo transformativo", "Transformative agreement", ["sal", "edu", "adm", "ing"], ["oa"]]];
+  TRIO[0][0] = ["CADI", "CADI"]; TRIO[1][0] = ["Experiencia de Aprendizaje", "Learning Experience"]; TRIO[2][0] = ["Acuerdos Transformativos", "Transformative Agreements"];
+  var OA = [["DOAJ", "Revistas OA revisadas", "Reviewed OA journals", "▢"], ["Redalyc", "Red Iberoamericana", "Ibero-American network", "⊕"], ["SciELO", "Literatura científica LA", "Latin American science", "✺"], ["OpenAlex", "Grafo del conocimiento", "Knowledge graph", "⌕"], ["Zenodo", "Repositorio CERN · FAIR", "CERN repository · FAIR", "▤"], ["Unpaywall", "Acceso legal a artículos", "Legal access to papers", "⚿"], ["DIGITK", "Repositorio institucional", "Institutional repository", "⌂"], ["OpenAIRE", "Infraestructura europea OA", "European OA infrastructure", "⇄"]];
+  var ALTS = [
+    ["Portal de Revistas institucional", "Institutional Journals Portal", "P", ["ing", "sal", "soc", "adm", "edu"], ["oa"]],
+    ["SAGE Journal Recommender", "SAGE Journal Recommender", "S", ["soc", "adm", "edu", "ing"], ["imp"]],
+    ["JAMA Network", "JAMA Network", "J", ["sal"], ["imp"]],
+    ["The BMJ", "The BMJ", "B", ["sal"], ["imp"]],
+    ["Emerald Publishing", "Emerald Publishing", "E", ["adm", "soc"], ["imp", "oa"]],
+    ["Portal de la Ciencia", "Science Portal", "C", ["ing", "sal", "soc", "adm", "edu"], ["oa"]],
+    ["Papyrus", "Papyrus", "P", ["edu", "soc", "adm"], ["oa", "imp"]]
+  ];
   var DISC = [["ing", "Ingeniería", "Engineering"], ["sal", "Salud", "Health"], ["soc", "Ciencias sociales y derecho", "Social sciences and law"], ["adm", "Administración y economía", "Management and economics"], ["edu", "Educación y humanidades", "Education and humanities"]];
-  var GOAL = [["oa", "Publicar en acceso abierto sin costo", "Publish open access at no cost"], ["imp", "Mayor impacto posible", "Highest possible impact"], ["ver", "Respuesta rápida", "Fast turnaround"]];
-  var CATS = [
-    ["Buscadores", "Search engines", ["Google Scholar", "Semantic Scholar", "CORE", "BASE", "Dimensions", "Lens"]],
-    ["Inteligencia artificial", "Artificial intelligence", ["Elicit", "Consensus", "ResearchRabbit", "Scite", "Connected Papers"]],
-    ["Software", "Software", ["R", "Python", "Jamovi", "QGIS", "VOSviewer"]],
-    ["Aplicaciones", "Apps", ["Notion", "Obsidian", "Overleaf", "Mentimeter"]],
-    ["Herramientas", "Tools", ["Canva", "Zotero Bib", "Sherpa Romeo", "ORCID", "Think Check Submit"]],
-    ["Extensiones", "Extensions", ["Unpaywall extension", "Zotero Connector", "Open Access Button", "Hypothesis"]],
-    ["Gestores bibliográficos", "Reference managers", ["Zotero", "Mendeley", "EndNote", "JabRef", "Paperpile"]]
+  var GOAL = [["oa", "Publicar en acceso abierto sin costo", "Publish open access at no cost"], ["imp", "Mayor impacto posible", "Highest possible impact"]];
+  var HI = [
+    ["Buscadores", "Search engines", [
+      ["Portal de Revistas", "Journals Portal", "Revistas científicas institucionales.", "Institutional scientific journals."], ["Repositorio Institucional", "Institutional Repository", "Trabajos de grado e investigaciones de la institución.", "Theses and research of the institution."],
+      ["Semantic Scholar", "Semantic Scholar", "Motor académico con IA para artículos científicos.", "AI academic engine for scientific papers."], ["Zenodo", "Zenodo", "Repositorio abierto para depositar artículos e investigaciones.", "Open repository to deposit articles and research."],
+      ["BASE", "BASE", "Motor de búsqueda académico con millones de recursos.", "Academic search engine with millions of resources."], ["OpenAIRE Explore", "OpenAIRE Explore", "Búsqueda de resultados de investigación en acceso abierto.", "Search open access research results."]]],
+    ["IA", "AI", [
+      ["NotebookLM", "NotebookLM", "Cuaderno de notas virtual e inteligente que funciona como un asistente de investigación personalizado.", "Smart virtual notebook that works as a personal research assistant."],
+      ["Consensus", "Consensus", "IA para encontrar respuestas basadas en evidencia científica.", "AI to find answers based on scientific evidence."], ["Elicit", "Elicit", "IA para búsqueda, resumen y análisis de literatura científica.", "AI to search, summarize and analyze scientific literature."],
+      ["Connected Papers", "Connected Papers", "Visualiza conexiones entre artículos académicos relacionados.", "Visualize connections between related academic papers."], ["Unriddle", "Unriddle", "IA para explicar información compleja de forma clara.", "AI to explain complex information clearly."],
+      ["Perplexity", "Perplexity", "Buscador conversacional con IA y respuestas precisas.", "Conversational AI search with precise answers."], ["ChatGPT", "ChatGPT", "IA avanzada para generar texto, investigar y crear contenido.", "Advanced AI to write, research and create content."]]],
+    ["Software", "Software", [
+      ["ATLAS.ti", "ATLAS.ti", "Análisis cualitativo de entrevistas, textos e imágenes.", "Qualitative analysis of interviews, texts and images."], ["QField", "QField", "Recopilación de datos geoespaciales en campo con QGIS.", "Field geospatial data collection with QGIS."],
+      ["R", "R", "Software estadístico para análisis y generación de gráficos.", "Statistical software for analysis and charts."], ["GanttProject", "GanttProject", "Gestión de proyectos mediante diagramas de Gantt.", "Project management with Gantt charts."]]],
+    ["Aplicaciones", "Apps", [
+      ["Mosquito Alert", "Mosquito Alert", "Ciencia ciudadana para seguimiento de mosquitos vectores.", "Citizen science to track vector mosquitoes."], ["Epicollect", "Epicollect", "Formularios y recopilación de datos para investigación.", "Forms and data collection for research."],
+      ["RealCalc Scientific", "RealCalc Scientific", "Calculadora científica avanzada con conversiones y constantes.", "Advanced scientific calculator with conversions and constants."], ["Mathway", "Mathway", "Resuelve problemas matemáticos paso a paso.", "Solves math problems step by step."],
+      ["Arduino Science Journal", "Arduino Science Journal", "Experimentos científicos usando sensores del móvil.", "Science experiments using phone sensors."], ["Phyphox", "Phyphox", "Experimentos físicos con sensores del teléfono móvil.", "Physics experiments with phone sensors."]]],
+    ["Herramientas", "Tools", [
+      ["Trello", "Trello", "Gestión de proyectos y tareas con tableros colaborativos.", "Project and task management with shared boards."], ["Wolfram Alpha", "Wolfram Alpha", "Motor computacional para matemáticas, física y estadística.", "Computational engine for math, physics and statistics."],
+      ["DeepL", "DeepL", "Traductor con IA de alta precisión y naturalidad.", "High-accuracy, natural AI translator."], ["Microsoft Translator", "Microsoft Translator", "Traduce texto, voz e imágenes en más de 100 idiomas.", "Translates text, voice and images in 100+ languages."],
+      ["Reverso", "Reverso", "Traducción con ejemplos, correcciones y aprendizaje de idiomas.", "Translation with examples, corrections and language learning."], ["Google Traductor", "Google Translate", "Traduce texto, documentos y páginas web en más de 100 idiomas.", "Translates text, documents and web pages in 100+ languages."]]],
+    ["Extensiones", "Extensions", [
+      ["Open Science Lens", "Open Science Lens", "Identifica artículos y recursos académicos desde el navegador.", "Identifies papers and academic resources from the browser."], ["Unpaywall", "Unpaywall", "Accede gratis a artículos científicos restringidos por pago.", "Free access to paywalled scientific articles."],
+      ["Hypothesis", "Hypothesis", "Anota y colabora sobre páginas web y PDFs.", "Annotate and collaborate on web pages and PDFs."]]],
+    ["Gestores", "Managers", [
+      ["Mendeley", "Mendeley", "Organiza referencias, genera citas y colabora en investigaciones.", "Organizes references, builds citations and supports collaboration."], ["Zotero", "Zotero", "Recopila, organiza, cita y comparte fuentes de investigación.", "Collects, organizes, cites and shares research sources."]]]
   ];
-  var MET = [["Scopus", "Citas y h-index", "Citations and h-index"], ["Web of Science", "Índices de impacto", "Impact indices"], ["Google Scholar Metrics", "Revistas y autores", "Journals and authors"], ["SCImago", "Cuartiles por área", "Quartiles by area"], ["Dimensions", "Citas y políticas", "Citations and policy"]];
-  var ADV = [["S1", "Asesor/a de investigación", "Research advisor", "Sede 1"], ["S2", "Asesor/a de investigación", "Research advisor", "Sede 2"], ["S3", "Asesor/a de investigación", "Research advisor", "Sede 3"]];
+  var MET = [
+    ["SAGE Policy Profiles", "Análisis basados en evidencia sobre políticas públicas combinando investigación académica con aplicaciones prácticas.", "Evidence-based analysis of public policy combining academic research with practical applications."],
+    ["Scopus", "Base de métricas, resúmenes y citas de literatura científica revisada por pares, patrones y fuentes web de calidad.", "Database of metrics, abstracts and citations of peer-reviewed literature, patents and quality web sources."],
+    ["SCI Journal", "Plataforma dedicada a simplificar la búsqueda y el uso de factores de impacto para las revistas científicas.", "Platform dedicated to simplifying the search and use of impact factors for scientific journals."],
+    ["SCImago Journal", "Plataforma de indicadores de calidad e impacto de publicaciones científicas de revistas internacionales.", "Platform of quality and impact indicators of international scientific journals."],
+    ["OpenCitations", "Recurso de investigación abierta para publicar bibliografías y datos de citas web de forma gratuita.", "Open research resource to publish bibliographies and citation data on the web for free."]
+  ];
+  var ADV = [["A1", "Asesor/a 1", "Advisor 1", "Sede A", "Campus A", true], ["A2", "Asesor/a 2", "Advisor 2", "Sede B", "Campus B", false], ["A3", "Asesor/a 3", "Advisor 3", "Sede C", "Campus C", false]];
 
   var T = {
     es: {
       rep: "Réplica", guide: "Guía", gh: "Ver en GitHub",
-      note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones; las editoriales, asesores y correos son ficticios. Reproduce la estructura de la página del servicio: accesos rápidos, herramientas, ciencia abierta, dónde publicar, herramientas de investigación, métricas, asesores y novedades.",
-      rtitle: "CINAR · Centro de información para la investigación", eb: "Centro de información para la investigación", h1: "reúne cómo publicar, medir y dar visibilidad",
-      lead: "Un solo lugar para saber dónde publicar, cómo medir el impacto de tu trabajo y cómo darle visibilidad, con asesores de la biblioteca en cada etapa.",
-      tools: "Herramientas", toolsS: "Cuatro recursos propios del servicio.", oa: "Ciencia abierta", oaS: "Repositorios y plataformas de acceso abierto.",
-      pub: "Dónde publicar", pubS: "Alternativas suscritas y un asistente para orientarte.", askT: "¿Dónde publicar?", askD: "Tu área", askG: "Lo que más te importa", askB: "Recomendar", askN: "Simulación: la réplica usa una regla fija, no inteligencia artificial.",
-      pick: "Elige tu área y lo que más te importa.", recT: "Te sugerimos", none: "Sin coincidencias; consulta con un asesor.",
-      rt: "Herramientas de investigación", rtS: "34 recursos en 7 categorías. Filtra por categoría.", all: "Todas",
-      met: "Métricas", metS: "Plataformas para medir el impacto.", adv: "Asesores de investigación", advS: "Uno por sede.", news: "Novedades",
-      nb: "Suscribirme", nc: "Acepto recibir el boletín y el tratamiento de mis datos (aviso de consentimiento).", ph: "tucorreo@ejemplo.com",
-      okn: "Demostración: no se envió ni guardó nada.", needc: "Marca el consentimiento para continuar.", needm: "Escribe un correo válido.",
-      upd: "Datos ficticios para la réplica. Los conteos son los de elementos listados en la página del servicio, no de uso."
+      note: "Réplica de demostración para revisión ciega, fiel a la estructura y el orden de la página del servicio: se retiraron logos, nombre de la institución, personas, sedes y enlaces propios. Los enlaces son inertes y el asistente es una simulación con regla fija.",
+      siteSub: "Biblioteca universitaria", chRev: "Revistas", hEyebrow: "CINAR · Investigación",
+      hLead: "Publica, mide y da visibilidad a tu investigación.",
+      tEye: "Recursos para investigadores", tSub: "Accede a los sistemas, guías y plataformas de apoyo a la investigación institucional",
+      crisPill: "Repositorio institucional", crisH: "CRIS institucional", crisP: "Sistema institucional que reúne, organiza y visibiliza la producción científica, proyectos, investigadores, grupos de investigación, publicaciones e indicadores de investigación de la institución.", crisB1: "Acceder al CRIS", crisB2: "Conocer el repositorio",
+      oaPill: "Acceso abierto", oaSub: "Repositorios OA globales y alternativas de publicación suscritas por la institución para difundir tu investigación sin barreras.", oaLab: "Repositorios y plataformas OA", altLab: "Alternativas de publicación — suscritas por la institución", sub: "✓ Suscrito", altBtn: "Ver repositorio institucional DigITK",
+      iaPill: "IA simulada", iaH: "Asistente IA — ¿Dónde Publicar?", iaP: "Te orienta sobre revistas, acuerdos transformativos y opciones según tu área", iaGo: "Consultar",
+      askD: "Tu área", askG: "Lo que más te importa", askB: "Recomendar", askN: "Simulación: la réplica usa una regla fija, no inteligencia artificial.", pick: "Elige tu área y lo que más te importa.", recT: "Te sugerimos", none: "Sin coincidencias; consulta con un asesor.",
+      hiEye: "Recursos digitales", hiSub: "Explora el ecosistema digital para potenciar cada etapa de tu proceso investigativo", visit: "Visitar",
+      mEye: "Bibliometría e impacto", mSub: "Plataformas para medir el impacto y visibilidad de tu producción científica", more: "Conoce más",
+      bPill: "Boletín CINAR", bP: "Bases de datos nuevas, adquisiciones y capacitaciones, en tu correo institucional.", b1: "Bases de datos suscritas", b1s: "Nuevas suscripciones y cambios de acceso.", b2: "Nuevas adquisiciones", b2s: "Recursos y herramientas disponibles para ti.", b3: "Capacitaciones", b3s: "Talleres y sesiones sobre publicación y visibilidad.",
+      bR: "Suscríbete con tu correo institucional", bM: "Solo tu correo institucional. Sin costo, con baja cuando quieras.", bLab: "Correo institucional", bBtn: "Suscribirme", bC: "Acepto recibir comunicaciones de la biblioteca (aviso de consentimiento).", b1t: "Bases de datos", b2t: "Adquisiciones", b3t: "Capacitaciones", ph: "nombre@institucion.edu",
+      eEye: "Equipo especializado", eH: "Conoce nuestros asesores CINAR", eSub: "Toca o pasa el cursor sobre cada tarjeta para ver los medios de contacto", ver: "VER CONTACTO", soon: "PRÓXIMO", mail: "Correo",
+      fSoc: "REDES SOCIALES", fCon: "CONTACTO", fSed: "SEDES", fA: "Sede A", fB: "Sede B", fC: "Sede C", fCp: "Réplica de demostración · datos y sedes omitidos para la revisión ciega.",
+      bPill2: "Boletín CINAR", mOpt: "Opcional · Biblioteca", mC: "Acepto recibir comunicaciones de la biblioteca. Puedo darme de baja cuando quiera.", mNo: "Ahora no, gracias", mH: "Entérate de lo <em>nuevo</em> en investigación", bM2: "Bases de datos, adquisiciones y capacitaciones, en tu correo institucional.",
+      okn: "Demostración: no se envió ni guardó nada.", needc: "Marca el consentimiento para continuar.", needm: "Escribe un correo válido."
     },
     en: {
       rep: "Replica", guide: "Guide", gh: "View on GitHub",
-      note: "Demo replica for blind review: logos, names and locations were removed; publishers, advisors and emails are fictitious. It reproduces the service page’s structure: quick access, tools, open science, where to publish, research tools, metrics, advisors and news.",
-      rtitle: "CINAR · Research information center", eb: "Research information center", h1: "brings together how to publish, measure and gain visibility",
-      lead: "One place to learn where to publish, how to measure the impact of your work and how to give it visibility, with library advisors at every stage.",
-      tools: "Tools", toolsS: "Four resources of the service itself.", oa: "Open science", oaS: "Open access repositories and platforms.",
-      pub: "Where to publish", pubS: "Subscribed alternatives and an assistant to guide you.", askT: "Where to publish?", askD: "Your field", askG: "What matters most to you", askB: "Recommend", askN: "Simulation: the replica uses a fixed rule, not artificial intelligence.",
-      pick: "Choose your field and what matters most.", recT: "We suggest", none: "No matches; ask an advisor.",
-      rt: "Research tools", rtS: "34 resources in 7 categories. Filter by category.", all: "All",
-      met: "Metrics", metS: "Platforms to measure impact.", adv: "Research advisors", advS: "One per campus.", news: "News",
-      nb: "Subscribe", nc: "I agree to receive the newsletter and to the processing of my data (consent notice).", ph: "youremail@example.com",
-      okn: "Demo: nothing was sent or stored.", needc: "Tick the consent box to continue.", needm: "Enter a valid email.",
-      upd: "Fictitious data for the replica. Counts are those of items listed on the service page, not of use."
+      note: "Demo replica for blind review, faithful to the structure and order of the service page: logos, institution name, people, campuses and own links were removed. Links are inert and the assistant is a fixed-rule simulation.",
+      siteSub: "University library", chRev: "Journals", hEyebrow: "CINAR · Research",
+      hLead: "Publish, measure and give visibility to your research.",
+      tEye: "Resources for researchers", tSub: "Access the systems, guides and platforms that support institutional research",
+      crisPill: "Institutional repository", crisH: "Institutional CRIS", crisP: "Institutional system that gathers, organizes and gives visibility to the scientific output, projects, researchers, research groups, publications and research indicators of the institution.", crisB1: "Open the CRIS", crisB2: "Learn about the repository",
+      oaPill: "Open access", oaSub: "Global OA repositories and publishing alternatives subscribed by the institution to share your research without barriers.", oaLab: "OA repositories and platforms", altLab: "Publishing alternatives — subscribed by the institution", sub: "✓ Subscribed", altBtn: "See the DigITK institutional repository",
+      iaPill: "Simulated AI", iaH: "AI Assistant — Where to Publish?", iaP: "Guides you on journals, transformative agreements and options for your field", iaGo: "Ask",
+      askD: "Your field", askG: "What matters most to you", askB: "Recommend", askN: "Simulation: the replica uses a fixed rule, not artificial intelligence.", pick: "Choose your field and what matters most.", recT: "We suggest", none: "No matches; ask an advisor.",
+      hiEye: "Digital resources", hiSub: "Explore the digital ecosystem to boost every stage of your research process", visit: "Visit",
+      mEye: "Bibliometrics and impact", mSub: "Platforms to measure the impact and visibility of your scientific output", more: "Learn more",
+      bPill: "CINAR Newsletter", bP: "New databases, acquisitions and training, in your institutional email.", b1: "Subscribed databases", b1s: "New subscriptions and access changes.", b2: "New acquisitions", b2s: "Resources and tools available to you.", b3: "Training", b3s: "Workshops and sessions on publishing and visibility.",
+      bR: "Subscribe with your institutional email", bM: "Institutional email only. Free, unsubscribe any time.", bLab: "Institutional email", bBtn: "Subscribe", bC: "I agree to receive communications from the library (consent notice).", b1t: "Databases", b2t: "Acquisitions", b3t: "Training", ph: "name@institution.edu",
+      eEye: "Specialized team", eH: "Meet our CINAR advisors", eSub: "Tap or hover over each card to see the contact options", ver: "VIEW CONTACT", soon: "COMING SOON", mail: "Email",
+      fSoc: "SOCIAL MEDIA", fCon: "CONTACT", fSed: "CAMPUSES", fA: "Campus A", fB: "Campus B", fC: "Campus C", fCp: "Demo replica · data and campuses omitted for blind review.",
+      bPill2: "CINAR Newsletter", mOpt: "Optional · Library", mC: "I agree to receive communications from the library. I can unsubscribe any time.", mNo: "Not now, thanks", mH: "Catch up on what’s <em>new</em> in research", bM2: "Databases, acquisitions and training, in your institutional email.",
+      okn: "Demo: nothing was sent or stored.", needc: "Tick the consent box to continue.", needm: "Enter a valid email."
     }
   };
-  var lang = "es", cat = -1, rec = null;
+  var lang = "es", tab = 0, rec = null, flip = -1;
   function t(k) { return T[lang][k]; }
   function L(a, i) { return lang === "es" ? a[i] : a[i + 1]; }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
@@ -264,21 +447,25 @@ main{max-width:70rem}
   function render() {
     document.documentElement.lang = lang;
     [].forEach.call(document.querySelectorAll("[data-t]"), function (e) { var k = e.getAttribute("data-t"); if (T[lang][k] != null) e.textContent = T[lang][k]; });
-    $("g-verbs").innerHTML = (lang === "es" ? ["Publicar", "Medir", "Dar visibilidad"] : ["Publish", "Measure", "Gain visibility"]).map(function (v) { return "<span>" + v + "</span>"; }).join("");
-    $("g-quick").innerHTML = QUICK.map(function (q) { return "<a href='#" + q[3] + "' data-go='" + q[3] + "'><i aria-hidden='true'>" + q[0] + "</i>" + L(q, 1) + "</a>"; }).join("");
-    $("g-tools").innerHTML = TOOLS.map(function (x) { return "<div class='card'><h3>" + L(x, 0) + "</h3><p>" + L(x, 2) + "</p></div>"; }).join("");
-    $("g-oa").innerHTML = OA.map(function (x) { return "<div><b>" + x[0] + "</b><span>" + (lang === "es" ? x[1] : x[2]) + "</span></div>"; }).join("");
-    $("g-alts").innerHTML = ALTS.map(function (x, i) { return "<li data-i='" + i + "' class='" + (rec && rec.indexOf(i) >= 0 ? "hit" : "") + "'><b>" + x[0] + "</b><small>" + (lang === "es" ? x[1] : x[2]) + "</small></li>"; }).join("");
+    $("g-h1").innerHTML = lang === "es" ? "¿Qué necesitas hoy, <em>investigador</em>?" : "What do you need today, <em>researcher</em>?";
+    $("g-tt").innerHTML = lang === "es" ? "Herramientas <em>CINAR</em>" : "<em>CINAR</em> Tools";
+    $("g-oat").innerHTML = lang === "es" ? "Ciencia <em class='o'>Abierta</em>" : "<em class='o'>Open</em> Science";
+    $("g-hit").innerHTML = lang === "es" ? "Herramientas de <em>Investigación</em>" : "<em>Research</em> Tools";
+    $("g-mt").innerHTML = lang === "es" ? "Análisis de <em>Métricas</em>" : "<em>Metrics</em> Analysis";
+    $("g-bh").innerHTML = lang === "es" ? "Mantente al día con <em>CINAR</em>" : "Stay up to date with <em>CINAR</em>";
+    $("mod-h").innerHTML = t("mH");
+    $("g-quick").innerHTML = QUICK.map(function (q) { return "<a href='#" + q[4] + "' data-go='" + q[4] + "'><i aria-hidden='true' style='background:" + q[1] + "'>" + q[0] + "</i>" + L(q, 2) + "</a>"; }).join("");
+    $("g-trio").innerHTML = TRIO.map(function (x) { return "<a class='tc " + x[6] + "' href='#s-tools' data-noop><span class='ic' aria-hidden='true'>" + x[1] + "</span><span class='ar' aria-hidden='true'>↗</span><small>" + L(x, 2) + "</small><h4>" + L(x[0], 0) + "</h4><p>" + L(x, 4) + "</p></a>"; }).join("");
+    $("g-oa").innerHTML = OA.map(function (x) { return "<a href='#s-oa' data-noop><i aria-hidden='true'>" + x[3] + "</i><div><b>" + x[0] + "</b><span>" + L(x, 1) + "</span></div></a>"; }).join("");
+    $("g-alts").innerHTML = ALTS.map(function (x, i) { return "<li data-i='" + i + "' class='" + (rec && rec.indexOf(i) >= 0 ? "hit" : "") + "'><i aria-hidden='true'>" + x[2] + "</i><div><b>" + L(x, 0) + "</b><small>" + t("sub") + "</small></div></li>"; }).join("");
     var d = $("a-d"), g = $("a-g"), dv = d.value, gv = g.value;
     d.innerHTML = "<option value=''>—</option>" + DISC.map(function (x) { return "<option value='" + x[0] + "'>" + L(x, 1) + "</option>"; }).join("");
     g.innerHTML = "<option value=''>—</option>" + GOAL.map(function (x) { return "<option value='" + x[0] + "'>" + L(x, 1) + "</option>"; }).join("");
     d.value = dv; g.value = gv; showRec();
-    var h = "<button type='button' data-c='-1' aria-pressed='" + (cat < 0) + "'>" + t("all") + "<em>34</em></button>";
-    CATS.forEach(function (c, i) { h += "<button type='button' data-c='" + i + "' aria-pressed='" + (cat === i) + "'>" + L(c, 0) + "<em>" + c[2].length + "</em></button>"; });
-    $("g-tf").innerHTML = h;
-    var p = ""; CATS.forEach(function (c, i) { if (cat < 0 || cat === i) c[2].forEach(function (n) { p += "<li>" + esc(n) + "</li>"; }); }); $("g-pills").innerHTML = p;
-    $("g-met").innerHTML = MET.map(function (x) { return "<div>" + x[0] + "<span>" + (lang === "es" ? x[1] : x[2]) + "</span></div>"; }).join("");
-    $("g-adv").innerHTML = ADV.map(function (x) { return "<div class='card'><div class='av' aria-hidden='true'>" + x[0] + "</div><div><h3>" + L(x, 1) + "</h3><p>" + x[3] + "</p></div></div>"; }).join("");
+    $("g-hs").innerHTML = HI.map(function (c, i) { return "<button type='button' data-tab='" + i + "' aria-pressed='" + (tab === i) + "'>" + L(c, 0) + "</button>"; }).join("");
+    $("g-hl").innerHTML = HI[tab][2].map(function (x) { return "<div class='hi-i'><i aria-hidden='true'>" + esc(x[0].charAt(0)) + "</i><div><b>" + esc(L(x, 0)) + "</b><span>" + esc(L(x, 2)) + "</span></div><a href='#s-hi' data-noop>" + t("visit") + "</a></div>"; }).join("");
+    $("g-met").innerHTML = MET.map(function (x) { return "<div class='mc'><div class='lg' aria-hidden='true'>" + esc(x[0].split(" ")[0]) + "</div><h4>" + x[0] + "</h4><p>" + L(x, 1) + "</p><a href='#s-met' data-noop>" + t("more") + " →</a></div>"; }).join("");
+    $("g-eq").innerHTML = ADV.map(function (x, i) { return "<div class='fc'><button type='button' data-flip='" + i + "' aria-pressed='" + (flip === i) + "'><span class='f'><span class='av' aria-hidden='true'>" + x[0] + "</span><b>" + L(x, 1) + "</b><small>" + L(x, 3) + "</small><em>" + t("ver") + "</em></span><span class='b'><b>" + L(x, 1) + " · " + L(x, 3) + "</b><span>" + t("mail") + "<i>✓</i></span><span>ORCID<i>" + (i === 1 ? "✓" : t("soon")) + "</i></span><span>Google Scholar<i>" + t("soon") + "</i></span><span>GrupLAC<i>" + t("soon") + "</i></span><span>CvLAC<i>" + t("soon") + "</i></span></span></button></div>"; }).join("");
     $("ne").placeholder = t("ph"); $("g-quick").setAttribute("aria-label", lang === "es" ? "Accesos rápidos" : "Quick access");
     $("brand").title = lang === "es" ? "Volver al tablero" : "Back to the board";
     $("brand").href = "https://biblionova283-boop.github.io/ecosystem-dashboard/" + (lang === "es" ? "es.html" : "index.html") + "#inicio";
@@ -292,43 +479,59 @@ main{max-width:70rem}
     rec = sc.map(function (z) { return z[0]; }); showRec();
   }
   function showRec() {
-    var o = $("a-o"); if (rec === null) { o.textContent = t("pick"); } else if (!rec.length) { o.textContent = t("none"); } else { o.innerHTML = "<b>" + t("recT") + "</b>" + rec.map(function (i) { return ALTS[i][0]; }).join(" · "); }
+    var o = $("a-o"); if (rec === null) { o.textContent = t("pick"); } else if (!rec.length) { o.textContent = t("none"); } else { o.innerHTML = "<b>" + t("recT") + "</b>" + rec.map(function (i) { return esc(L(ALTS[i], 0)); }).join(" · "); }
     [].forEach.call(document.querySelectorAll("#g-alts li"), function (li) { li.classList.toggle("hit", !!rec && rec.indexOf(+li.getAttribute("data-i")) >= 0); });
   }
+  function chat(open) { $("ia-chat").hidden = !open; $("ia-go").setAttribute("aria-expanded", open ? "true" : "false"); }
   document.addEventListener("click", function (e) {
-    var c = e.target.closest && e.target.closest("[data-c]"); if (c) { cat = +c.getAttribute("data-c"); render(); return; }
-    var a = e.target.closest && e.target.closest("[data-go]"); if (a) { e.preventDefault(); var el = $(a.getAttribute("data-go")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    var tg = e.target.closest ? e.target : e.target.parentNode, c;
+    if ((c = tg.closest("[data-tab]"))) { tab = +c.getAttribute("data-tab"); render(); return; }
+    if ((c = tg.closest("[data-flip]"))) { var i = +c.getAttribute("data-flip"); flip = flip === i ? -1 : i; render(); return; }
+    if ((c = tg.closest("[data-go]"))) { e.preventDefault(); var el = $(c.getAttribute("data-go")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    if (tg.closest("[data-noop]")) e.preventDefault();
   });
+  $("ia-go").addEventListener("click", function () { chat($("ia-chat").hidden); });
   $("a-b").addEventListener("click", recommend);
   $("a-d").addEventListener("change", recommend); $("a-g").addEventListener("change", recommend);
-  $("nf").addEventListener("submit", function (e) {
-    e.preventDefault(); var m = $("nm");
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("ne").value)) { m.textContent = t("needm"); return; }
-    if (!$("nc").checked) { m.textContent = t("needc"); return; }
-    m.textContent = t("okn"); $("ne").value = ""; $("nc").checked = false;
+  function sub(email, check, msg) {
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)) { msg.textContent = t("needm"); return false; }
+    if (!check.checked) { msg.textContent = t("needc"); return false; }
+    msg.textContent = t("okn"); email.value = ""; check.checked = false; return true;
+  }
+  $("nf").addEventListener("submit", function (e) { e.preventDefault(); sub($("ne"), $("nc"), $("nm")); });
+  var modShown = false;
+  function modOpen() { if (modShown || !$("guia").hidden) return; modShown = true; $("mod").hidden = false; $("mod-m").textContent = ""; }
+  function modClose() { $("mod").hidden = true; }
+  $("mod-x").addEventListener("click", modClose); $("mod-n").addEventListener("click", modClose);
+  $("mod").addEventListener("click", function (e) { if (e.target === $("mod")) modClose(); });
+  $("mod-go").addEventListener("click", function () {
+    var tmp = $("ne"), v = tmp.value; if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { $("mod-m").textContent = t("needm") + " (" + t("bLab") + ")"; return; }
+    if (!$("mod-c").checked) { $("mod-m").textContent = t("needc"); return; }
+    $("mod-m").textContent = t("okn");
   });
+  setTimeout(modOpen, 20000);
   $("l-es").addEventListener("click", function () { lang = "es"; render(); });
   $("l-en").addEventListener("click", function () { lang = "en"; render(); });
 
   /* ---------- guía ---------- */
   var UI = { es: { step: "Paso", of: "de", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", voz: "Narrar" }, en: { step: "Step", of: "of", prev: "Back", next: "Next", fin: "Finish", close: "Close", voz: "Narrate" } };
   var G = [
-    { sel: "#g-h1", es: ["CINAR", "Es el servicio de apoyo a la investigación de la biblioteca, en una sola página organizada en tres verbos: publicar, medir y dar visibilidad. En esta réplica los datos son ficticios; la estructura es la de la página."], en: ["CINAR", "It is the library’s research support service, on a single page organized around three verbs: publish, measure and gain visibility. In this replica the data are fictitious; the structure is the page’s."] },
-    { sel: "#g-quick", es: ["Seis accesos rápidos", "Llevan directo a publicar, datos, métricas, el repositorio institucional, asesores y novedades. Pulsa uno y la página baja a esa sección."], en: ["Six quick-access links", "They go straight to publish, data, metrics, the institutional repository, advisors and news. Click one and the page scrolls to that section."] },
-    { sel: "#g-tools", es: ["Cuatro herramientas", "El sistema de información de investigación, una guía operativa, una experiencia de aprendizaje y los acuerdos transformativos para publicar en acceso abierto sin costo."], en: ["Four tools", "The research information system, an operating guide, a learning experience and the transformative agreements to publish open access at no cost."] },
-    { sel: "#g-oa", es: ["Ciencia abierta", "Ocho repositorios y plataformas de acceso abierto, entre ellos el repositorio institucional. Son los lugares donde dejar y encontrar producción sin barreras."], en: ["Open science", "Eight open access repositories and platforms, including the institutional repository. They are the places to deposit and find output without barriers."] },
-    { sel: "#g-ask", set: function () { $("a-d").value = "ing"; $("a-g").value = "oa"; recommend(); }, es: ["Dónde publicar y el asistente", "Siete alternativas suscritas y un asistente que orienta. Aquí se eligió Ingeniería y publicar en acceso abierto sin costo, y se resaltan tres editoriales. En la réplica es una regla fija; en el servicio real usa inteligencia artificial."], en: ["Where to publish and the assistant", "Seven subscribed alternatives and an assistant that guides you. Here Engineering and open access at no cost were chosen, and three publishers are highlighted. In the replica it is a fixed rule; in the real service it uses artificial intelligence."] },
-    { sel: "#s-rt", set: function () { cat = 6; }, es: ["Herramientas de investigación", "Treinta y cuatro recursos en siete categorías: buscadores, inteligencia artificial, software, aplicaciones, herramientas, extensiones y gestores bibliográficos. Aquí se filtró por gestores."], en: ["Research tools", "Thirty-four resources in seven categories: search engines, artificial intelligence, software, apps, tools, extensions and reference managers. Here it is filtered by reference managers."] },
-    { sel: "#g-met", es: ["Métricas", "Cinco plataformas para medir el impacto de una publicación: citas, cuartiles y alcance."], en: ["Metrics", "Five platforms to measure the impact of a publication: citations, quartiles and reach."] },
-    { sel: "#g-adv", es: ["Asesores de investigación", "Tres asesores, uno por sede, acompañan a quien investiga en cada etapa."], en: ["Research advisors", "Three advisors, one per campus, accompany researchers at every stage."] },
-    { sel: "#g-news", es: ["Novedades y lo que falta documentar", "Un boletín opcional, con aviso de consentimiento. Según la ficha, falta medir el uso con periodo, documentar cómo se actualiza el hub y cómo funciona el asistente; la ficha técnica lo declara abiertamente."], en: ["News and what is still to document", "An optional newsletter, with a consent notice. According to the sheet, use still has to be measured over a period, and how the hub is updated and how the assistant works still has to be documented; the technical sheet states it openly."] }
+    { sel: "#g-h1", es: ["CINAR", "La página abre con una pregunta directa al investigador y una frase que resume el servicio: publicar, medir y dar visibilidad. Alrededor flotan siglas del oficio: ORCID, DOI, ISSN, h-index, Q1, Scopus."], en: ["CINAR", "The page opens with a direct question to the researcher and a line that sums up the service: publish, measure and give visibility. Around it float the field’s acronyms: ORCID, DOI, ISSN, h-index, Q1, Scopus."] },
+    { sel: "#g-quick", es: ["Seis accesos rápidos", "Publicar, Datos, Métricas, DigITK, Asesores y Novedades. Cada tarjeta baja a su sección; así se llega en un toque a lo que se busca."], en: ["Six quick-access cards", "Publish, Data, Metrics, DigITK, Advisors and News. Each card scrolls to its section, so what you need is one tap away."] },
+    { sel: "#s-tools .cris", es: ["Herramientas CINAR", "Una tarjeta destacada para el sistema de información de investigación, CRIS, que reúne producción, proyectos, investigadores, grupos e indicadores. Debajo, tres tarjetas: una guía operativa, la experiencia de aprendizaje y los acuerdos transformativos."], en: ["CINAR tools", "A featured card for the research information system, CRIS, which gathers output, projects, researchers, groups and indicators. Below, three cards: an operating guide, the learning experience and the transformative agreements."] },
+    { sel: "#g-oa", es: ["Ciencia abierta", "Ocho repositorios y plataformas de acceso abierto, y siete alternativas de publicación suscritas por la institución, cada una marcada como suscrita."], en: ["Open science", "Eight open access repositories and platforms, and seven publishing alternatives subscribed by the institution, each marked as subscribed."] },
+    { sel: "#g-ia", set: function () { chat(true); $("a-d").value = "sal"; $("a-g").value = "imp"; recommend(); }, es: ["Asistente: dónde publicar", "En el servicio real, un asistente de inteligencia artificial orienta sobre revistas y acuerdos. Aquí es una simulación con regla fija: se eligió Salud e impacto, y se resaltan las alternativas que encajan."], en: ["Assistant: where to publish", "In the real service, an artificial intelligence assistant advises on journals and agreements. Here it is a fixed-rule simulation: Health and impact were chosen, and the matching alternatives are highlighted."] },
+    { sel: "#g-hs", set: function () { tab = 1; }, es: ["Herramientas de investigación", "Siete pestañas: buscadores, inteligencia artificial, software, aplicaciones, herramientas, extensiones y gestores. Cada recurso tiene un botón Visitar. Aquí se muestra la pestaña de inteligencia artificial."], en: ["Research tools", "Seven tabs: search engines, artificial intelligence, software, apps, tools, extensions and managers. Each resource has a Visit button. Here the artificial intelligence tab is shown."] },
+    { sel: "#g-met .mc", es: ["Análisis de métricas", "Cinco plataformas para medir el impacto y la visibilidad de la producción científica, cada una con su descripción y un botón Conoce más."], en: ["Metrics analysis", "Five platforms to measure the impact and visibility of scientific output, each with a description and a Learn more button."] },
+    { sel: "#g-bl .r", es: ["Boletín", "Un boletín opcional sobre bases de datos, adquisiciones y capacitaciones. Pide solo el correo institucional y un consentimiento. La página real además lo ofrece en una ventana emergente; aquí aparece pasados unos segundos."], en: ["Newsletter", "An optional newsletter about databases, acquisitions and training. It asks only for the institutional email and a consent. The real page also offers it in a pop-up; here it appears after a few seconds."] },
+    { sel: "#g-eq", set: function () { flip = 0; }, es: ["Equipo especializado", "Tres asesores, uno por sede. Cada tarjeta se voltea al tocarla o pasar el cursor y muestra los medios de contacto: correo, ORCID, Google Scholar, GrupLAC y CvLAC; los que aún no están se marcan como próximos. En la réplica se omiten nombres y sedes."], en: ["Specialized team", "Three advisors, one per campus. Each card flips on tap or hover and shows the contact options: email, ORCID, Google Scholar, GrupLAC and CvLAC; those not yet available are marked as coming soon. The replica omits names and campuses."] }
   ];
   var panel = $("guia"), paso = 0, marked = null;
-  function reset() { cat = -1; rec = null; $("a-d").value = ""; $("a-g").value = ""; }
+  function reset() { tab = 0; rec = null; flip = -1; $("a-d").value = ""; $("a-g").value = ""; chat(false); }
   function show(i) {
     paso = Math.max(0, Math.min(G.length - 1, i)); var g = G[paso], U = UI[lang];
     if (marked) marked.classList.remove("gon");
-    reset(); if (g.set) g.set(); render2();
+    reset(); if (g.set) g.set(); renderBody();
     var el = document.querySelector(g.sel); marked = el;
     if (el) { el.classList.add("gon"); el.scrollIntoView({ behavior: "instant", block: "center" }); }
     panel.querySelector(".gk").textContent = U.step + " " + (paso + 1) + " " + U.of + " " + G.length;
@@ -339,13 +542,14 @@ main{max-width:70rem}
     $("gvt").textContent = U.voz;
     say();
   }
-  function render2() { var keep = panel.hidden; var p = panel; var saved = { paso: paso }; renderBody(); }
   function renderBody() {
-    var h = "<button type='button' data-c='-1' aria-pressed='" + (cat < 0) + "'>" + t("all") + "<em>34</em></button>";
-    CATS.forEach(function (c, i) { h += "<button type='button' data-c='" + i + "' aria-pressed='" + (cat === i) + "'>" + L(c, 0) + "<em>" + c[2].length + "</em></button>"; });
-    $("g-tf").innerHTML = h;
-    var p = ""; CATS.forEach(function (c, i) { if (cat < 0 || cat === i) c[2].forEach(function (n) { p += "<li>" + esc(n) + "</li>"; }); }); $("g-pills").innerHTML = p;
-    showRec();
+    var keep = !$("ia-chat").hidden; var d = $("a-d").value, g = $("a-g").value;
+    var st = rec; render0(); showRec();
+  }
+  function render0() {
+    $("g-hs").innerHTML = HI.map(function (c, i) { return "<button type='button' data-tab='" + i + "' aria-pressed='" + (tab === i) + "'>" + L(c, 0) + "</button>"; }).join("");
+    $("g-hl").innerHTML = HI[tab][2].map(function (x) { return "<div class='hi-i'><i aria-hidden='true'>" + esc(x[0].charAt(0)) + "</i><div><b>" + esc(L(x, 0)) + "</b><span>" + esc(L(x, 2)) + "</span></div><a href='#s-hi' data-noop>" + t("visit") + "</a></div>"; }).join("");
+    [].forEach.call(document.querySelectorAll("#g-eq [data-flip]"), function (b) { b.setAttribute("aria-pressed", flip === +b.getAttribute("data-flip") ? "true" : "false"); });
   }
   var BNV = (function () {
     var syn = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voices = [], tok = 0;
