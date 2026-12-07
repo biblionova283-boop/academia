@@ -6,7 +6,7 @@
 
 Support for research and for building collections with care.
 
-This repository gathers the sheets of 2 initiatives from a set of 14 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
+This repository gathers the sheets of 2 initiatives from a set of 13 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -14,8 +14,8 @@ This repository gathers the sheets of 2 initiatives from a set of 14 digital ser
 
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
-| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ● In operation | open |
-| 14 | [CINAR](cinar/README.md) | ◐ In development | open |
+| 12 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ● In operation | open |
+| 13 | [CINAR](cinar/README.md) | ◐ In development | open |
 
 ## How to read the sheets
 

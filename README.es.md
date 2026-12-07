@@ -6,7 +6,7 @@
 
 Apoyo a la investigación y a la construcción de colecciones con criterio.
 
-Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 14 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
+Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 13 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -14,8 +14,8 @@ Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 14 servici
 
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
-| 13 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ● En operación | abierta |
-| 14 | [CINAR](cinar/README.es.md) | ◐ En desarrollo | abierta |
+| 12 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ● En operación | abierta |
+| 13 | [CINAR](cinar/README.es.md) | ◐ En desarrollo | abierta |
 
 ## Cómo leer las fichas
 
