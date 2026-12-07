@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 13 · CINAR
+# No. 09 · CINAR
 
 **Status:** ◐ In development · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (service page re-read)
 

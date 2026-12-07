@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 13 · CINAR
+# N.º 09 · CINAR
 
 **Estado:** ◐ En desarrollo · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
 
