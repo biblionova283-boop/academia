@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Colecciones con Sentido · Réplica / Replica</title>
+<style>
+:root{--verde:#84C05A;--verde-t:#4D7A17;--verde-f:#F0F9E8;--mag:#E6007E;--mag-f:#FCE6F2;--carbon:#444;--tinta:#333;--suave:#5F6672;--sans:"Century Gothic","Avenir Next","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:#f1f3ef;line-height:1.5}
+.top{position:sticky;top:0;z-index:30;background:var(--carbon);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.55rem 1rem}
+.top a.brand{color:#fff;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}.top a.brand:hover,.top a.brand:focus-visible{border-color:var(--verde)}
+.top b{font-size:.9rem}.top b i{font-style:normal;color:var(--verde)}
+.top button,.top a.b{font:500 .8rem/1 var(--sans);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.4rem .85rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.top button:hover,.top a.b:hover{background:rgba(255,255,255,.14)}
+.top button[aria-pressed=true]{background:var(--verde);color:#1d2b0b;border-color:var(--verde);font-weight:600}
+.top svg{width:1rem;height:1rem;fill:currentColor}
+.aviso{max-width:64rem;margin:1rem auto 0;padding:.7rem 1rem;border:1px solid #DCEFC6;background:var(--verde-f);border-radius:12px;font-size:.84rem;color:var(--suave)}
+main{max-width:64rem;margin:1rem auto 7rem;padding:0 1rem}
+.gon{outline:3px solid var(--verde-t);outline-offset:4px;border-radius:10px}
+:focus-visible{outline:3px solid var(--verde-t);outline-offset:2px}
+.rep{background:#fff;border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.08);overflow:hidden}
+.rep-bar{display:flex;align-items:center;gap:.6rem;padding:.5rem .9rem;background:#fafafa;border-bottom:1px solid #e3e6e1;font-size:.82rem;color:var(--suave)}
+.rep-bar b{color:var(--tinta);font-weight:600}
+.tabs{display:flex;gap:.3rem;padding:.5rem .9rem 0;border-bottom:1px solid #e3e6e1;background:#fafafa;flex-wrap:wrap}
+.tabs button{font:600 .85rem/1 var(--sans);border:0;border-bottom:3px solid transparent;background:transparent;padding:.65rem .9rem;cursor:pointer;color:var(--suave);min-height:2.6rem}
+.tabs button[aria-selected=true]{color:var(--tinta);border-color:var(--verde)}
+.page{position:relative;padding:1rem 1.2rem 1.4rem;display:none;overflow:hidden}.page.on{display:block}
+.page>*{position:relative;z-index:1}
+.deco{position:absolute!important;z-index:0!important;pointer-events:none}
+.d-h{right:-3rem;top:7rem;width:9rem;opacity:.9}.d-s{right:-1.6rem;top:30rem;width:7rem}.d-h2{left:-3rem;bottom:2rem;width:8rem}
+h1.big{margin:.2rem 0 1rem;font-size:clamp(1.7rem,6vw,3rem);font-weight:500;color:var(--verde);line-height:1.1}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1rem}
+.fb{border:1.5px solid var(--verde);border-radius:4px;padding:.55rem .75rem;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.fb label{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.15rem}
+.fb .in{display:flex;gap:.5rem;align-items:flex-end}
+.fb select,.fb input{font:400 .85rem var(--sans);border:0;border-bottom:1px solid #aaa;padding:.35rem .2rem;background:transparent;min-height:2.1rem;color:var(--tinta)}
+.fb select{width:7.5rem}.fb input{flex:1;min-width:0}
+.fb input::placeholder{color:#999}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem;min-height:0}
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;background:var(--mag-f);border:1px solid var(--mag);border-radius:999px;padding:.25rem .3rem .25rem .7rem}
+.chip button{font:inherit;border:0;background:var(--mag);color:#fff;border-radius:50%;width:1.3rem;height:1.3rem;cursor:pointer;line-height:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1.6rem;align-items:start}
+.lt{min-width:0}
+.lh{background:var(--verde);color:#222;font:700 .74rem/1 var(--sans);text-transform:uppercase;padding:.55rem .5rem .55rem 2.4rem;letter-spacing:.02em}
+.lt ol{list-style:none;margin:0;padding:0}
+.lt li{display:flex;gap:.5rem;border-bottom:1px solid #ccc;font-size:.76rem;padding:.38rem .5rem;cursor:pointer;min-height:2rem;align-items:center}
+.lt li:hover{background:var(--verde-f)}
+.lt li.sel{background:var(--mag-f);outline:2px solid var(--mag);outline-offset:-2px}
+.lt li.dim{opacity:.4}
+.lt li .n{flex:none;width:1.8rem;color:#555}
+.lt li .v{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lt li.empty{cursor:default;color:#777}
+.lp{display:flex;justify-content:flex-end;align-items:center;gap:.5rem;font-size:.7rem;color:#555;padding:.3rem .2rem}
+.lp button{border:0;background:transparent;font-size:1.1rem;cursor:pointer;min-width:2rem;min-height:2rem;color:#333}
+.lp button:disabled{opacity:.3;cursor:default}
+.wide{grid-column:1/-1}
+.upd{font-size:.72rem;color:var(--suave);margin:1.2rem 0 0}
+.guia{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:40;width:min(46rem,calc(100% - 1.2rem));background:var(--carbon);color:#fff;border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.guia[hidden]{display:none}
+.guia .gp{height:4px;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;margin:0 0 .6rem}.guia .gp i{display:block;height:100%;width:0;background:var(--verde);transition:width .4s}
+.guia .gk{margin:0;font:600 .66rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.guia .gt{margin:.15rem 0 .3rem;font:700 1.02rem/1.25 var(--sans)}
+.guia .gx{margin:0;font-size:.9rem;line-height:1.45;color:#eef1f3}
+.guia .gb{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem;align-items:center}
+.guia button,.guia a{font:500 .82rem/1 var(--sans);border-radius:999px;padding:.5rem .95rem;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.guia button:hover:not(:disabled),.guia a:hover{background:rgba(255,255,255,.14)}
+.guia button:disabled{opacity:.4;cursor:default}.guia .pr{background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:600}
+.guia button[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
+.guia svg{width:1rem;height:1rem;fill:currentColor}
+@media (max-width:48rem){.fl,.grid{grid-template-columns:1fr}.deco{display:none}}
+@media (max-width:36rem){
+.page{padding:.7rem}
+.guia{bottom:.5rem;width:calc(100% - 1rem);padding:.65rem .8rem;border-radius:14px;max-height:40vh;overflow-y:auto}.guia .gp{margin-bottom:.4rem}.guia .gk{font-size:.6rem}.guia .gt{font-size:.92rem;margin:.1rem 0 .2rem}.guia .gx{font-size:.8rem;line-height:1.38}.guia .gb{gap:.35rem;margin-top:.5rem}.guia button,.guia a{font-size:.76rem;padding:.5rem .75rem;min-height:2.2rem}
+main{margin-bottom:14rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.guia,.aviso{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" id="brand" href="https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio" title="Volver al tablero"><b>Colecciones con Sentido <i>· <span data-t="rep">Réplica</span></i></b></a>
+  <span style="flex:1"></span>
+  <button type="button" id="bg" aria-pressed="false"><span data-t="guide">Guía</span></button>
+  <button type="button" id="l-es" aria-pressed="true" lang="es">ES</button>
+  <button type="button" id="l-en" aria-pressed="false" lang="en">EN</button>
+  <a class="b" href="https://github.com/biblionova283-boop/academia/tree/main/colecciones-con-sentido" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="gh">Ver en GitHub</span></a>
+</header>
+<p class="aviso" data-t="note"></p>
+<main>
+<div class="rep" id="rep">
+  <div class="rep-bar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#84C05A" d="M3 3h4v18H3zM10 9h4v12h-4zM17 14h4v7h-4z"/></svg><b data-t="rtitle">Colecciones Con Sentido</b></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-p1" aria-selected="true" data-tab="p1"><span data-t="t1">1 · Colecciones Con Sentido</span></button>
+    <button role="tab" id="tab-p2" aria-selected="false" data-tab="p2"><span data-t="t2">2 · Contenidos Con Sentido</span></button>
+  </div>
+
+  <section class="page on" id="pg-p1" role="tabpanel" aria-labelledby="tab-p1">
+    <svg class="deco d-h" viewBox="0 0 100 90" aria-hidden="true"><path fill="#E6007E" d="M50 88C20 62 2 44 2 26 2 12 13 2 26 2c10 0 19 6 24 15C55 8 64 2 74 2c13 0 24 10 24 24 0 18-18 36-48 62z"/></svg>
+    <svg class="deco d-s" viewBox="0 0 100 100" aria-hidden="true"><path fill="#F58A3B" d="M50 2l14 32 34 3-26 22 8 34-30-18-30 18 8-34L2 37l34-3z"/></svg>
+    <h1 class="big" id="g-ttl" data-t="h1">Colecciones Con Sentido</h1>
+    <div class="fl" id="g-fl">
+      <div class="fb" id="g-ft"><label for="f-t" data-t="lt">Título</label><div class="in"><select id="o-t" aria-label="Operador"></select><input id="f-t" type="search" autocomplete="off"></div></div>
+      <div class="fb" id="g-fa"><label for="f-s" data-t="ls">Asignatura</label><div class="in"><select id="o-s" aria-label="Operador"></select><input id="f-s" type="search" autocomplete="off"></div></div>
+    </div>
+    <div class="chips" id="chips" aria-live="polite"></div>
+    <div class="grid" id="g-p1">
+      <div class="lt" data-k="t" id="g-tt"></div><div class="lt" data-k="a"></div>
+      <div class="lt" data-k="s" id="g-ta"></div><div class="lt" data-k="l"></div>
+      <div class="lt" data-k="p"></div><div class="lt" data-k="f" id="g-tf"></div>
+      <div class="lt" data-k="sem"></div><div class="lt" data-k="c" id="g-tc"></div>
+    </div>
+    <p class="upd" data-t="upd"></p>
+  </section>
+
+  <section class="page" id="pg-p2" role="tabpanel" aria-labelledby="tab-p2">
+    <h1 class="big" id="g-ttl2" data-t="h2">Contenidos Con Sentido</h1>
+    <div class="fl">
+      <div class="fb" id="g-fa2"><label for="f-s2" data-t="ls">Asignatura</label><div class="in"><select id="o-s2" aria-label="Operador"></select><input id="f-s2" type="search" autocomplete="off"></div></div>
+      <div class="chips" id="chips2" aria-live="polite" style="align-self:center"></div>
+    </div>
+    <div class="grid" id="g-p2">
+      <div class="lt" data-k="c" data-b="2" id="g-c2"></div><div class="lt" data-k="p" data-b="2"></div>
+      <div class="lt" data-k="T0" id="g-tm"></div><div class="lt" data-k="T1"></div>
+      <div class="lt" data-k="T2"></div><div class="lt" data-k="T3"></div>
+      <div class="lt" data-k="T4"></div><div class="lt" data-k="x" id="g-tx"></div>
+    </div>
+    <p class="upd" data-t="upd"></p>
+  </section>
+</div>
+</main>
+
+<div class="guia" id="guia" role="region" aria-label="Guía" hidden>
+  <div class="gp"><i></i></div>
+  <p class="gk"></p><p class="gt"></p><p class="gx"></p>
+  <div class="gb">
+    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button>
+    <button type="button" id="gv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg><span id="gvt"></span></button>
+    <a id="gh" href="https://docs.google.com/document/d/1Vg6ZRHJYpOdvmFikcLXv-hi6vbOSxyaF2pPLeUyFhKc/preview" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.6H8V12zm0 3.4h8V17H8v-1.6z"/></svg><span></span></a>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* ---------- datos ficticios ---------- */
+  /* [asignatura, programa, facultad, semestre, [5 temas], [[título, autor, editorial, ubicación] x4]] */
+  var S = [
+    ["Procesal penal", "Derecho", "F-01", 6, ["Principios del proceso penal", "Medidas de aseguramiento", "Audiencias preliminares", "Pruebas y cadena de custodia", "Recursos y sentencia"],
+      [["Manual del proceso penal acusatorio", "Rivera Salas, Lucía", "Editorial Norte", "345.05 R622m"], ["Pruebas en el juicio oral", "Cardona Peña, Julián", "Ediciones del Foro", "345.06 C268p"], ["Garantías y proceso", "Montes Lara, Elena", "Editorial Norte", "342.08 M7685g"], ["Audiencias penales paso a paso", "Duarte Vela, Marcos", "Ediciones del Foro", "345.05 D812a"]]],
+    ["Contratos", "Derecho", "F-01", 4, ["Teoría general del contrato", "Formación y perfeccionamiento", "Contratos típicos", "Incumplimiento y remedios", "Contratación electrónica"],
+      [["Contratos: parte general", "Salazar Ortiz, Camila", "Editorial Norte", "346.02 S4256c"], ["Derecho de obligaciones", "Peralta Ruiz, Andrés", "Ediciones del Foro", "346.02 P3217d"], ["Contratos mercantiles", "Giraldo Mora, Teresa", "Ediciones del Foro", "346.07 G4916c"], ["Contratación en línea", "Vargas Leal, Iván", "Recurso electrónico", "Recurso electrónico (enlace)"]]],
+    ["Enfermería del adulto", "Enfermería", "F-02", 5, ["Valoración de enfermería", "Cuidado en patologías crónicas", "Administración de medicamentos", "Cuidado perioperatorio", "Seguridad del paciente"],
+      [["Fundamentos del cuidado del adulto", "Herrera Díaz, Paula", "Editorial Salud", "610.73 H5367f"], ["Valoración clínica en enfermería", "Londoño Cruz, Rosa", "Editorial Salud", "616.075 L8421v"], ["Seguridad del paciente en la práctica", "Quintero Gil, Sofía", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Procesos de enfermería", "Mejía Arce, Daniela", "Ediciones Vida", "610.73 M5128p"]]],
+    ["Anatomía humana", "Fisioterapia", "F-02", 2, ["Sistema osteomuscular", "Sistema nervioso", "Sistema cardiovascular", "Anatomía de superficie", "Localización muscular"],
+      [["Atlas de anatomía humana", "Beltrán Rojas, Ricardo", "Editorial Salud", "611 B4137a"], ["Manual de localización muscular", "Cano Pineda, Laura", "Ediciones Vida", "612.74 C2976m"], ["Anatomía funcional", "Osorio Nieto, Pablo", "Editorial Salud", "611.7 O7621a"], ["Neuroanatomía esencial", "Zapata Mora, Inés", "Recurso electrónico", "Recurso electrónico (enlace)"]]],
+    ["Fundamentos de administración", "Administración de Empresas", "F-03", 1, ["Evolución del pensamiento administrativo", "Planeación", "Organización", "Dirección", "Control"],
+      [["Introducción a la administración", "Mendoza Rey, Gabriel", "Editorial Andes", "658 M5381i"], ["Principios de gestión", "Arango Soto, Marta", "Editorial Andes", "658.4 A7241p"], ["Administración: una visión integral", "Fajardo Lugo, Sergio", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Teoría de las organizaciones", "Bernal Ochoa, Carla", "Ediciones del Sur", "658.001 B5428t"]]],
+    ["Mercadeo estratégico", "Mercadeo", "F-03", 5, ["Análisis del mercado", "Segmentación y posicionamiento", "Estrategias de producto", "Comunicación integrada", "Medición de resultados"],
+      [["Dirección de mercadeo", "Navarro Paz, Alicia", "Editorial Andes", "658.8 N3715d"], ["Comportamiento del consumidor", "Prieto Mena, Hugo", "Ediciones del Sur", "658.834 P9426c"], ["Estrategias de marca", "Castaño Ríos, Valeria", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Mercadeo digital aplicado", "Olarte Sanz, Felipe", "Editorial Andes", "658.872 O4137m"]]],
+    ["Cálculo diferencial", "Ingeniería Civil", "F-04", 2, ["Límites y continuidad", "La derivada", "Reglas de derivación", "Aplicaciones de la derivada", "Optimización"],
+      [["Cálculo de una variable", "Echeverri Luna, Diego", "Ediciones Técnicas", "515 E2438c"], ["Fundamentos de cálculo", "Moreno Vidal, Sara", "Ediciones Técnicas", "515.33 M8672f"], ["Problemas de cálculo diferencial", "Ibarra Cote, Raúl", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Matemáticas para ingeniería", "Tobar Acosta, Nora", "Ediciones del Sur", "510 T5428m"]]],
+    ["Mecánica de suelos", "Ingeniería Civil", "F-04", 6, ["Propiedades índice del suelo", "Clasificación de suelos", "Compactación", "Resistencia al corte", "Capacidad portante"],
+      [["Mecánica de suelos aplicada", "Quiroga Neira, Hernán", "Ediciones Técnicas", "624.151 Q5437m"], ["Ensayos de laboratorio de suelos", "Franco Duque, Liliana", "Ediciones Técnicas", "624.15 F8721e"], ["Cimentaciones: diseño y análisis", "Lozano Pardo, Nicolás", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Materiales y construcción", "Rincón Vega, Adriana", "Ediciones del Sur", "620.1 R5642m"]]],
+    ["Psicología organizacional", "Psicología", "F-05", 7, ["Cultura y clima organizacional", "Selección de personal", "Motivación y liderazgo", "Gestión del cambio", "Riesgo psicosocial"],
+      [["Comportamiento organizacional", "Cuesta Tamayo, Beatriz", "Editorial Andes", "158.7 C9356c"], ["Liderazgo y equipos", "Rey Barrera, Oscar", "Editorial Andes", "658.4 R4217l"], ["Selección y evaluación del talento", "Escobar Duque, Martha", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Riesgo psicosocial en el trabajo", "Pinzón Roa, Ana", "Ediciones Vida", "363.11 P6428r"]]],
+    ["Diseño tipográfico", "Diseño Gráfico", "F-06", 3, ["Anatomía de la letra", "Clasificación tipográfica", "Jerarquía y legibilidad", "Retícula y composición", "Tipografía en pantalla"],
+      [["La forma de la letra", "Santos Aguirre, Pilar", "Ediciones Gráficas", "686.22 S2751f"], ["Manual de tipografía", "Reyes Cano, Esteban", "Ediciones Gráficas", "686.22 R3417m"], ["Composición y retícula", "Bravo Lemus, Julia", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Producto gráfico y comunicación", "Díaz Forero, Mateo", "Ediciones del Sur", "741.6 D5632p"]]],
+    ["Entrenamiento deportivo", "Entrenamiento Deportivo", "F-02", 4, ["Principios del entrenamiento", "Capacidades físicas", "Planificación y periodización", "Evaluación del rendimiento", "Prevención de lesiones"],
+      [["Teoría del entrenamiento", "Gutiérrez Bohórquez, Leonel", "Editorial Salud", "796.077 G8421t"], ["Planificación deportiva", "Murillo Cano, Ximena", "Editorial Salud", "796.07 M9137p"], ["Fisiología del ejercicio", "Támara Ruiz, Camilo", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Prevención de lesiones deportivas", "Arias Pulido, Verónica", "Ediciones Vida", "617.1 A7216p"]]],
+    ["Literatura", "Licenciatura en Educación", "F-07", 1, ["Géneros literarios", "Narrativa latinoamericana", "Poesía", "Teatro", "Didáctica de la lectura"],
+      [["Enseñar gramática", "Sandoval Pérez, Olga", "Ediciones del Sur", "372.6 S2754e"], ["Antología de cuento latinoamericano", "Varios autores", "Ediciones del Sur", "863 A6428a"], ["Leer y escribir en la escuela", "Camacho Ruiz, Lina", "Recurso electrónico", "Recurso electrónico (enlace)"], ["Didáctica de la literatura", "Rueda Vélez, Álvaro", "Ediciones del Sur", "807 R8137d"]]]
+  ];
+  var ROWS = [], n = 0;
+  S.forEach(function (s, si) {
+    s[5].forEach(function (b, bi) {
+      var camp = [(n % 4), ((n * 3 + 1) % 4)]; if (camp[0] === camp[1]) camp.pop();
+      camp.forEach(function (c) {
+        ROWS.push({ t: b[0], a: b[1], s: s[0], l: b[3], p: s[1], f: s[2], sem: String(s[3]), c: "Sede " + (c + 1), T0: s[4][0], T1: s[4][1], T2: s[4][2], T3: s[4][3], T4: s[4][4], x: b[0] + ", " + b[1] + ", " + b[2] });
+      });
+      n++;
+    });
+  });
+
+  /* ---------- textos ---------- */
+  var T = {
+    es: {
+      rep: "Réplica", guide: "Guía", gh: "Ver en GitHub",
+      note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones, y los títulos, autores, asignaturas y sedes son ficticios. La estructura es la del informe: dos páginas, filtros por título y asignatura (Empieza por) y tablas de valores que se filtran entre sí al hacer clic.",
+      rtitle: "Colecciones Con Sentido", t1: "1 · Colecciones Con Sentido", t2: "2 · Contenidos Con Sentido", h1: "Colecciones Con Sentido", h2: "Contenidos Con Sentido",
+      lt: "Título", ls: "Asignatura", sw: "Empieza por", ct: "Contiene", ph: "Introduzca un valor",
+      t: "Título", a: "Autor", s: "Asignatura", l: "Ubicación", p: "Programa", f: "Facultad", sem: "Semestre", c: "Campus",
+      T0: "Tema / Unidad / Contenido - 1", T1: "Tema / Unidad / Contenido - 2", T2: "Tema / Unidad / Contenido - 3", T3: "Tema / Unidad / Contenido - 4", T4: "Tema / Unidad / Contenido - 5", x: "Textos recomendados (incluir título, autor, editorial)",
+      of: "de", prev: "Anterior", next: "Siguiente", rm: "Quitar filtro", none: "Sin resultados",
+      upd: "Datos ficticios para la réplica. El informe real reúne decenas de miles de títulos y no se publican aquí."
+    },
+    en: {
+      rep: "Replica", guide: "Guide", gh: "View on GitHub",
+      note: "Demo replica for blind review: logos, names and locations were removed, and the titles, authors, subjects and campuses are fictitious. The structure is the report’s: two pages, filters by title and subject (Starts with) and value tables that filter each other when you click.",
+      rtitle: "Collections With Meaning", t1: "1 · Collections With Meaning", t2: "2 · Contents With Meaning", h1: "Collections With Meaning", h2: "Contents With Meaning",
+      lt: "Title", ls: "Subject", sw: "Starts with", ct: "Contains", ph: "Enter a value",
+      t: "Title", a: "Author", s: "Subject", l: "Location", p: "Program", f: "Faculty", sem: "Semester", c: "Campus",
+      T0: "Topic / Unit / Content - 1", T1: "Topic / Unit / Content - 2", T2: "Topic / Unit / Content - 3", T3: "Topic / Unit / Content - 4", T4: "Topic / Unit / Content - 5", x: "Recommended texts (title, author, publisher)",
+      of: "of", prev: "Previous", next: "Next", rm: "Remove filter", none: "No results",
+      upd: "Fictitious data for the replica. The real report gathers tens of thousands of titles and they are not published here."
+    }
+  };
+  var lang = "es", tab = "p1", F = { t: "", to: "sw", s: "", so: "sw" }, D = {}, PG = {}, SIZE = 8;
+  function t(k) { return T[lang][k]; }
+  function norm(s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function test(op, v, q) { v = norm(v); q = norm(q); return op === "sw" ? v.indexOf(q) === 0 : v.indexOf(q) >= 0; }
+  function ok(r, skip) {
+    if (F.t && !test(F.to, r.t, F.t)) return false;
+    if (F.s && !test(F.so, r.s, F.s)) return false;
+    for (var k in D) if (k !== skip && r[k] !== D[k]) return false;
+    return true;
+  }
+  function distinct(k) {
+    var seen = {}, out = [];
+    ROWS.forEach(function (r) { if (ok(r, k) && !seen[r[k]]) { seen[r[k]] = 1; out.push(r[k]); } });
+    out.sort(function (a, b) { return k === "sem" ? a - b : a.localeCompare(b, lang); });
+    return out;
+  }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+
+  /* ---------- pintar ---------- */
+  function table(el) {
+    var k = el.getAttribute("data-k"), vals = distinct(k), id = el.id || k + (el.getAttribute("data-b") || ""), pages = Math.max(1, Math.ceil(vals.length / SIZE));
+    var p = Math.min(PG[id] || 0, pages - 1); PG[id] = p;
+    var sl = vals.slice(p * SIZE, p * SIZE + SIZE), h = "<div class='lh'>" + t(k) + "</div><ol>";
+    sl.forEach(function (v, i) { h += "<li tabindex='0' role='button' data-v=\"" + esc(v) + "\" class='" + (D[k] === undefined ? "" : (D[k] === v ? "sel" : "dim")) + "' aria-pressed='" + (D[k] === v) + "'><span class='n'>" + (p * SIZE + i + 1) + ".</span><span class='v' title=\"" + esc(v) + "\">" + esc(v) + "</span></li>"; });
+    if (!sl.length) h += "<li class='empty'><span class='n'>–</span><span class='v'>" + t("none") + "</span></li>";
+    h += "</ol><div class='lp'><span>" + (vals.length ? p * SIZE + 1 : 0) + " - " + Math.min(vals.length, p * SIZE + SIZE) + " / " + vals.length + "</span><button type='button' data-pg='-1' aria-label='" + t("prev") + "'" + (p ? "" : " disabled") + ">‹</button><button type='button' data-pg='1' aria-label='" + t("next") + "'" + (p < pages - 1 ? "" : " disabled") + ">›</button></div>";
+    el.id = id; el.innerHTML = h;
+  }
+  function chips() {
+    var h = "";
+    Object.keys(D).forEach(function (k) { h += "<span class='chip'>" + t(k) + ": " + esc(D[k].length > 28 ? D[k].slice(0, 27) + "…" : D[k]) + "<button type='button' data-x='" + k + "' aria-label='" + t("rm") + " " + t(k) + "'>✕</button></span>"; });
+    document.getElementById("chips").innerHTML = h; document.getElementById("chips2").innerHTML = h;
+  }
+  function fill(sel) { sel.innerHTML = "<option value='sw'>" + t("sw") + "</option><option value='ct'>" + t("ct") + "</option>"; }
+  function paint() {
+    document.documentElement.lang = lang;
+    [].forEach.call(document.querySelectorAll("[data-t]"), function (e) { var k = e.getAttribute("data-t"); if (T[lang][k] != null) e.textContent = T[lang][k]; });
+    ["o-t", "o-s", "o-s2"].forEach(function (id) { var s = document.getElementById(id); fill(s); s.value = id === "o-t" ? F.to : F.so; });
+    ["f-t", "f-s", "f-s2"].forEach(function (id) { var i = document.getElementById(id); i.placeholder = t("ph"); });
+    document.getElementById("f-t").value = F.t; document.getElementById("f-s").value = F.s; document.getElementById("f-s2").value = F.s;
+    document.getElementById("brand").title = lang === "es" ? "Volver al tablero" : "Back to the board";
+    document.getElementById("brand").href = "https://biblionova283-boop.github.io/ecosystem-dashboard/" + (lang === "es" ? "es.html" : "index.html") + "#inicio";
+    document.getElementById("l-es").setAttribute("aria-pressed", lang === "es"); document.getElementById("l-en").setAttribute("aria-pressed", lang === "en");
+    redo();
+    try { history.replaceState(null, "", "?lang=" + lang); } catch (e) {}
+    if (!panel.hidden) show(paso);
+  }
+  function redo() { chips(); [].forEach.call(document.querySelectorAll(".lt"), table); }
+  function setTab(k) { tab = k; ["p1", "p2"].forEach(function (x) { document.getElementById("pg-" + x).classList.toggle("on", x === k); document.getElementById("tab-" + x).setAttribute("aria-selected", x === k); }); }
+
+  /* ---------- eventos ---------- */
+  function pickV(k, v) { if (D[k] === v) delete D[k]; else D[k] = v; PG = {}; redo(); }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-pg]"); if (b) { var lt = b.closest(".lt"); PG[lt.id] = (PG[lt.id] || 0) + (+b.getAttribute("data-pg")); table(lt); return; }
+    var x = e.target.closest && e.target.closest("[data-x]"); if (x) { delete D[x.getAttribute("data-x")]; PG = {}; redo(); return; }
+    var li = e.target.closest && e.target.closest(".lt li[data-v]"); if (li) { pickV(li.closest(".lt").getAttribute("data-k"), li.getAttribute("data-v")); return; }
+    var tb = e.target.closest && e.target.closest("[data-tab]"); if (tb) setTab(tb.getAttribute("data-tab"));
+  });
+  document.addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".lt li[data-v]")) { e.preventDefault(); pickV(e.target.closest(".lt").getAttribute("data-k"), e.target.getAttribute("data-v")); } });
+  function txt(id, key) { document.getElementById(id).addEventListener("input", function (e) { F[key] = e.target.value; document.getElementById("f-s").value = F.s; document.getElementById("f-s2").value = F.s; PG = {}; redo(); }); }
+  txt("f-t", "t"); txt("f-s", "s"); txt("f-s2", "s");
+  document.getElementById("o-t").addEventListener("change", function (e) { F.to = e.target.value; PG = {}; redo(); });
+  ["o-s", "o-s2"].forEach(function (id) { document.getElementById(id).addEventListener("change", function (e) { F.so = e.target.value; document.getElementById("o-s").value = F.so; document.getElementById("o-s2").value = F.so; PG = {}; redo(); }); });
+  document.getElementById("l-es").addEventListener("click", function () { lang = "es"; paint(); });
+  document.getElementById("l-en").addEventListener("click", function () { lang = "en"; paint(); });
+
+  /* ---------- guía ---------- */
+  var UI = { es: { step: "Paso", of: "de", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", voz: "Narrar", gh: "Ficha técnica" }, en: { step: "Step", of: "of", prev: "Back", next: "Next", fin: "Finish", close: "Close", voz: "Narrate", gh: "Technical sheet" } };
+  var G = [
+    { tab: "p1", sel: "#g-ttl", es: ["Colecciones Con Sentido", "Es un informe abierto de Looker Studio, de dos páginas, para consultar qué hay en las colecciones de la biblioteca por título y por asignatura. En esta réplica los datos son ficticios; la estructura es la del informe."], en: ["Collections With Meaning", "It is an open Looker Studio report, with two pages, to look up what is in the library’s collections by title and by subject. In this replica the data are fictitious; the structure is the report’s."] },
+    { tab: "p1", sel: "#g-ft", set: function () { F.t = "Ma"; }, es: ["Filtro por título", "Se escribe el comienzo de un título, con la opción «Empieza por», o se cambia a «Contiene». Aquí está escrito «Ma» y todas las tablas de abajo se reducen a los títulos que empiezan así."], en: ["Filter by title", "You type the beginning of a title, with the “Starts with” option, or switch to “Contains”. Here “Ma” is typed and all the tables below shrink to the titles that start that way."] },
+    { tab: "p1", sel: "#g-fa", set: function () { F.s = "Mec"; }, es: ["Filtro por asignatura", "Es lo que hace diferente al informe: cruza el título con la asignatura que lo usa. Con «Mec» se ven solo los materiales de Mecánica de suelos, y también su programa, facultad, semestre y campus."], en: ["Filter by subject", "This is what makes the report different: it crosses the title with the subject that uses it. With “Mec” you see only the materials for Soil mechanics, and also their program, faculty, semester and campus."] },
+    { tab: "p1", sel: "#g-p1", es: ["Ocho tablas de valores", "Título, autor, asignatura, ubicación, programa, facultad, semestre y campus. La ubicación es el número de clasificación del estante o un recurso electrónico. Cada tabla pagina sus valores con las flechas de abajo."], en: ["Eight value tables", "Title, author, subject, location, program, faculty, semester and campus. The location is the shelf classification number or an electronic resource. Each table pages its values with the arrows below."] },
+    { tab: "p1", sel: "#g-tc", set: function () { D.c = "Sede 2"; }, es: ["Un clic filtra todo", "Al pulsar un valor, por ejemplo una sede, se atenúan los demás y todas las tablas se limitan a esa selección. Se quita con la equis de la etiqueta rosa o volviendo a pulsar el valor."], en: ["One click filters everything", "When you click a value, for example a campus, the others fade and all the tables narrow to that selection. Remove it with the cross on the pink tag or by clicking the value again."] },
+    { tab: "p2", sel: "#g-ttl2", es: ["Página 2: Contenidos Con Sentido", "La segunda página baja de la asignatura a sus contenidos: los temas y unidades que se enseñan, para ver si la colección los cubre."], en: ["Page 2: Contents With Meaning", "The second page goes down from the subject to its contents: the topics and units that are taught, to see whether the collection covers them."] },
+    { tab: "p2", sel: "#g-tm", set: function () { F.s = "Procesal"; }, es: ["Temas, unidades y contenidos", "Con la asignatura filtrada, por ejemplo Procesal penal, cinco tablas muestran sus temas, uno por columna. Es la lista que un docente revisa para saber qué debería tener la colección."], en: ["Topics, units and contents", "With the subject filtered, for example Criminal procedure, five tables show its topics, one per column. It is the list a teacher reviews to know what the collection should hold."] },
+    { tab: "p2", sel: "#g-tx", set: function () { F.s = "Procesal"; }, es: ["Textos recomendados", "La última tabla lista los textos recomendados con título, autor y editorial. Cierra el recorrido: de la asignatura a sus temas y de los temas a los libros que la biblioteca ofrece."], en: ["Recommended texts", "The last table lists the recommended texts with title, author and publisher. It closes the path: from the subject to its topics and from the topics to the books the library offers."] },
+    { tab: "p2", sel: null, es: ["Qué falta documentar", "Según la ficha, aún hay que confirmar de dónde salen los datos y hasta cuándo están vigentes, cómo se relaciona con el catálogo interactivo anterior, y medir el uso del informe. La ficha técnica lo declara abiertamente."], en: ["What is still to document", "According to the sheet, it is still to be confirmed where the data come from and how current they are, how it relates to the earlier interactive catalog, and to measure the report’s use. The technical sheet states it openly."] }
+  ];
+  var panel = document.getElementById("guia"), paso = 0, marked = null;
+  function show(i) {
+    paso = Math.max(0, Math.min(G.length - 1, i)); var g = G[paso], U = UI[lang];
+    if (marked) marked.classList.remove("gon");
+    F.t = ""; F.s = ""; F.to = "sw"; F.so = "sw"; D = {}; PG = {}; if (g.set) g.set();
+    setTab(g.tab); syncInputs(); redo();
+    var el = g.sel ? document.querySelector(g.sel) : null; marked = el;
+    if (el) { el.classList.add("gon"); el.scrollIntoView({ behavior: "instant", block: "center" }); }
+    panel.querySelector(".gk").textContent = U.step + " " + (paso + 1) + " " + U.of + " " + G.length;
+    panel.querySelector(".gt").textContent = g[lang][0]; panel.querySelector(".gx").textContent = g[lang][1];
+    panel.querySelector(".gp i").style.width = ((paso + 1) / G.length * 100) + "%";
+    var a = document.getElementById("ga"), s = document.getElementById("gn");
+    a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === G.length - 1 ? U.fin : U.next; document.getElementById("gs").textContent = U.close;
+    document.getElementById("gvt").textContent = U.voz; panel.querySelector("#gh span").textContent = U.gh;
+    say();
+  }
+  function syncInputs() {
+    document.getElementById("f-t").value = F.t; document.getElementById("f-s").value = F.s; document.getElementById("f-s2").value = F.s;
+    document.getElementById("o-t").value = F.to; document.getElementById("o-s").value = F.so; document.getElementById("o-s2").value = F.so;
+  }
+  var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voz = false, tm = null, gv = document.getElementById("gv");
+  if (!synth) gv.hidden = true;
+  function stopVoz() { if (synth) synth.cancel(); clearTimeout(tm); }
+  function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
+  var sayId = 0;
+  function say() {
+    stopVoz(); var my = ++sayId; if (!voz || !synth || panel.hidden) return;
+    var g = G[paso], u = new SpeechSynthesisUtterance((g[lang][0] + ". " + g[lang][1]).replace(/[←→✕✓✦]/g, "")), done = false; u.lang = lang === "es" ? "es-ES" : "en-US";
+    function nx() { if (done || my !== sayId) return; done = true; if (!voz || panel.hidden) return; if (paso >= G.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
+    u.onend = nx; u.onerror = nx; synth.speak(u);
+  }
+  gv.addEventListener("click", function () { voz = !voz; gv.setAttribute("aria-pressed", voz ? "true" : "false"); if (voz) say(); else stopVoz(); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) offVoz(); });
+  window.addEventListener("pagehide", offVoz);
+  function open() { panel.hidden = false; document.getElementById("bg").setAttribute("aria-pressed", "true"); show(0); document.getElementById("gn").focus({ preventScroll: true }); }
+  function close() { offVoz(); panel.hidden = true; document.getElementById("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); F.t = ""; F.s = ""; D = {}; syncInputs(); redo(); }
+  document.getElementById("bg").addEventListener("click", function () { panel.hidden ? open() : close(); });
+  document.getElementById("ga").addEventListener("click", function () { show(paso - 1); });
+  document.getElementById("gn").addEventListener("click", function () { paso >= G.length - 1 ? close() : show(paso + 1); });
+  document.getElementById("gs").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+
+  if (/[?&]lang=en/.test(location.search)) lang = "en";
+  paint();
+})();
+</script>
+</body>
+</html>
