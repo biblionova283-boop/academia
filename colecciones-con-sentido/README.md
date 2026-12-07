@@ -2,11 +2,13 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 12 · Colecciones con Sentido
+# No. 08 · Colecciones con Sentido
 
 **Status:** ● In operation · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (review)
 
 > Colecciones con Sentido lets people search the library collection by title and by subject from an open report.
+
+> **Also gathers:** *Selecciones con Sentido*, a related item that now belongs to this initiative under the single name Colecciones con Sentido. Its details are pending documentation.
 
 **Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1Vg6ZRHJYpOdvmFikcLXv-hi6vbOSxyaF2pPLeUyFhKc/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/academia/colecciones-con-sentido/demo/?lang=en)
 

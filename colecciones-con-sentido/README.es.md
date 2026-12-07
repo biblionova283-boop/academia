@@ -2,11 +2,13 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 12 · Colecciones con Sentido
+# N.º 08 · Colecciones con Sentido
 
 **Estado:** ● En operación · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
 > Colecciones con Sentido permite consultar la colección de la biblioteca por título y por asignatura desde un informe abierto.
+
+> **También reúne:** *Selecciones con Sentido*, un elemento afín que ahora pertenece a esta iniciativa bajo el único nombre Colecciones con Sentido. Sus detalles están pendientes de documentar.
 
 **Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1Vg6ZRHJYpOdvmFikcLXv-hi6vbOSxyaF2pPLeUyFhKc/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/academia/colecciones-con-sentido/demo/?lang=es)
 
