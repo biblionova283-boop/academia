@@ -2,98 +2,137 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 14 · CINAR
+# No. 13 · CINAR
 
-**Registered state:** ◐ In development · **Pillar:** Academia
+**Status:** ◐ In development · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (service page re-read)
 
-> Information centre for research: one page where a researcher finds how to publish, how to measure impact and how to give visibility to their work.
+> CINAR gathers on a single page how to publish, measure impact and give visibility to research, with tools, metrics, an institutional system and advisors.
 
-## For whom
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview)
 
-Researchers, teachers and research groups. The page speaks directly to “the researcher”.
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Why it was created (per the registry)
+## 1. Identification of the initiative
 
-To guide the research community on where to publish, open science and impact metrics, and to bring it closer to the tools and the advisors it needs at each stage of a research process.
-
-## What it is
-
-CINAR is the library's research-support service, delivered as a single page organised around three verbs: **publish, measure and give visibility**. From the top, six quick-access areas lead to the rest: publish, data, metrics, the institutional repository, advisors and news.
-
-| Block | What the page offers |
+| Field | Information |
 | --- | --- |
-| Tools | A research information system (CRIS) that gathers output, projects, researchers, groups, publications and indicators; an operating guide to run a research project; a learning experience with specialised services; transformative agreements to publish in open access at no cost through a national consortium |
-| Open science | 8 open-access repositories and platforms: DOAJ, Redalyc, SciELO, OpenAlex, Zenodo, Unpaywall, the institutional repository and OpenAIRE |
-| Where to publish | 7 publishing alternatives marked as subscribed (the institution's journals portal, SAGE Journal Recommender, JAMA Network, The BMJ, Emerald Publishing, a science portal and Papyrus) and an AI “where to publish” assistant labelled as Gemini-based |
-| Research tools | 34 tools in 7 categories: search 6, AI 7, software 4, apps 6, tools 6, browser extensions 3, reference managers 2 |
-| Metrics | 5 impact-metrics platforms: SAGE Policy Profiles, a citation and abstracts database, SCI Journal, SCImago Journal and OpenCitations |
-| People | A team of 3 research advisors, one per location, with contact on request |
-| News | An optional newsletter with a consent notice, about new databases, acquisitions and training |
+| Name | CINAR: information centre for research. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | Academia. |
+| Status | In development according to the panel (9 October 2026); the public page already shows an active hub, re-read on 4 December 2026. |
+| Audience | Researchers, teachers and research groups. |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
+
+## 2. Problem and opportunity
+
+Researchers need to know where to publish, how to measure the impact of their work and how to give it visibility, and that information is scattered across platforms, policies and people.
+
+The opportunity is to gather it on a single page, with the support of library advisors at each stage of the process.
+
+The prior scope and the user base are not documented; they are listed in section 9.
+
+## 3. Solution and innovation
+
+CINAR is the library's research support service, offered on a page organised around three verbs: publish, measure and give visibility. Six quick links lead to publishing, data, metrics, the institutional repository, advisors and news.
+
+**What makes it different**
+
+- A specialised portal within the library, which accompanies the researcher throughout the whole cycle.
+- A research information system (CRIS) that gathers output, projects, researchers, groups, publications and indicators.
+- A "where to publish?" assistant and transformative agreements to publish in open access at no cost.
+- Three research advisors, one per campus, and an optional news bulletin.
+
+**In one sentence:** CINAR gathers on a single page how to publish, measure impact and give visibility to research, with tools, metrics, an institutional system and advisors.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 4. How it works and technology support
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+The person enters the page, chooses a quick link and goes through the sections: tools, open science, where to publish, research tools, metrics and advisors.
 
-- In development (“research cycle”), no published link.
-- The public service page already shows an active hub (see “What it is”); the panel state is the one used on the board.
-
-## Figures read
-
-- **8** open-access platforms listed
-- **7** subscribed alternatives
-- **34** research tools listed
-
-- Counts of items listed on the page, read on 4 December 2026: 8 open-access repositories and platforms, 7 subscribed publishing alternatives, 5 impact-metrics platforms, 6 quick-access areas and 34 research tools in 7 categories.
-- A “where to publish” assistant is offered, labelled as AI-based; it was not run.
-- These are counts of listed items, not usage. No usage figures or periods were seen.
-
-## Documentation route
-
-| Step | State | Detail |
+| Block | What the page offers | Number listed |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Earlier scope and users |
-| 2 · What exists today | ● Seen | Service page re-read on 4 Dec 2026: 6 quick-access areas, tools, open science, metrics, newsletter and advisors; 8 open-access platforms, 7 subscribed alternatives, 34 research tools and 5 metrics platforms listed; a “where to publish” assistant offered, labelled as AI-based |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| Tools | Research information system, operational guide, learning experience and transformative agreements. | 4 tools |
+| Open science | Open-access repositories and platforms (DOAJ, Redalyc, SciELO, OpenAlex, Zenodo, Unpaywall, institutional repository, OpenAIRE). | 8 |
+| Where to publish | Subscribed alternatives and an AI assistant "where to publish?". | 7 |
+| Research tools | Search engines, AI, software, applications, tools, extensions and reference managers. | 34 in 7 categories |
+| Metrics | Impact metrics platforms. | 5 |
+| People | Research advisors, one per campus. | 3 |
+| News | Optional bulletin with a consent notice. | 1 |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Open-access platforms | 8 | 4 December 2026. Service page. | Items listed, not use. |
+| Subscribed alternatives to publish | 7 | 4 December 2026. | Items listed. |
+| Research tools | 34 | 4 December 2026. | In 7 categories. |
+| Metrics platforms | 5 | 4 December 2026. | Items listed. |
+| Quick links | 6 | 4 December 2026. | Top navigation. |
+| Status on the panel | In development | 9 October 2026. Library tracking panel. | No link published. |
+
+These are counts of items listed on the page, not of use. No usage figures or periods were seen.
+
+## 6. Impact on students, teachers and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Guidance on publishing and open access for degree projects and research seedbeds. | Page published; no measurement. |
+| Teachers and researchers | A guide to publish at no cost, measure impact and give visibility, with advice. | Page published; no measurement. |
+| Management | A single point for research support and an input for output indicators. | No measurement. |
+
+The impacts are design expectations; there is not yet any measurement of use or of associated output.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking panel | 9 October 2026 | In development. |
+| Re-reading of the service page | 4 December 2026 | Active hub with links, tools, metrics and advisors. |
 
-- ● The service has its own published page that works as a hub: it lists the open-access platforms, the subscribed alternatives, the research tools by category and the metrics platforms, and links to the institutional repository.
-- ◐ The page describes a research information system (CRIS) that gathers output, projects, researchers, groups, publications and indicators; it was not opened.
-- ◐ A “where to publish” assistant is offered, labelled as AI-based (Gemini); it was not run.
-- ◐ The public hub repository lists “CINAR · indicators” as the project's route.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- The panel status ("in development") differs from the public page, which already shows an active hub.
+- The "where to publish" assistant was not run and the research information system was not opened.
+- No usage figures or periods.
 
-- ◌ How the “where to publish” assistant works and what it is trained on
-- ◌ How the hub, its tool lists and its quick-access areas are built and kept up to date
-- ◌ Who uses it, how often, and which metrics will be tracked and over what period
+**Continuity**
+
+- Next steps: define usage metrics with a period, document how the hub is built and updated and how the assistant works.
+- Sustainability: assign people responsible for updating lists, links and news.
+- Expansion: connect with the research information system and with the institutional repository.
+- Replication: the publish, measure and make-visible structure can be reproduced in other libraries.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Public service page, re-read on 4 December 2026. | Structure, links and listed counts. | Public. |
+|  | Tracking panel entry, 9 October 2026. | Status of the initiative. | Internal. |
+| E03 | Original CINAR technical sheet prepared by the team. | Description, scope and blocks. | Internal. |
+
+## 9. Data pending validation
+
+- Scope and users before the service existed.
+- How the "where to publish" assistant works and what information feeds it.
+- How the hub, its lists and its links are built and updated.
+- Use, frequency and metrics with period and definition.
+- Current status: "in development" (panel) or in operation (public page).
+- Sheet code, start date, people in charge, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+Researchers must decide where to publish, how to measure their impact and how to become visible, and almost always they work it out alone. CINAR gathers it on one page with tools, metrics, open science and advisors.
 
-- Service page re-read on 4 Dec 2026: quick-access areas, tools, open science, metrics, newsletter and advisors
-- 8 open-access platforms, 7 subscribed alternatives, 34 research tools in 7 categories and 5 metrics platforms listed
-- A “where to publish” assistant is offered, labelled as AI-based
+The innovation lies in treating research support as a journey rather than a list of links: three verbs (publish, measure, make visible), a research information system, agreements to publish at no cost and people who accompany.
 
-**◐ Declared**
-
-- A research information system (CRIS) that gathers output, projects, researchers, groups and indicators
-
-**◌ To validate**
-
-- Usage, and metrics with period and definition
-- Scope and users before the service existed
+Today the hub is published and lists 34 tools, 8 open-access platforms and 5 metrics platforms. What remains to be shown is how much it is used and what output accompanies it; that measurement is the next step.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.

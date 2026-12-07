@@ -2,98 +2,137 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 14 · CINAR
+# N.º 13 · CINAR
 
-**Estado registrado:** ◐ En desarrollo · **Pilar:** Academia
+**Estado:** ◐ En desarrollo · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (página del servicio releída)
 
-> Centro de información para la investigación: una página donde la persona investigadora encuentra cómo publicar, cómo medir el impacto y cómo dar visibilidad a su trabajo.
+> CINAR reúne en una sola página cómo publicar, medir el impacto y dar visibilidad a la investigación, con herramientas, métricas, un sistema institucional y asesores.
 
-## Para quién
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview)
 
-Investigadores, docentes y grupos de investigación. La página le habla directamente a «el investigador».
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Por qué se creó (según el registro)
+## 1. Identificación de la iniciativa
 
-Orientar a la comunidad investigadora sobre dónde publicar, ciencia abierta y métricas de impacto, y acercarla a las herramientas y a los asesores que necesita en cada etapa de un proceso de investigación.
-
-## Qué es
-
-CINAR es el servicio de apoyo a la investigación de la biblioteca, ofrecido en una sola página organizada en torno a tres verbos: **publicar, medir y dar visibilidad**. Desde la parte superior, seis accesos rápidos llevan al resto: publicar, datos, métricas, el repositorio institucional, asesores y novedades.
-
-| Bloque | Qué ofrece la página |
+| Campo | Información |
 | --- | --- |
-| Herramientas | Un sistema de información de investigación (CRIS) que reúne producción, proyectos, investigadores, grupos, publicaciones e indicadores; una guía operativa para llevar un proyecto de investigación; una experiencia de aprendizaje con servicios especializados; acuerdos transformativos para publicar en acceso abierto sin costo mediante un consorcio nacional |
-| Ciencia abierta | 8 repositorios y plataformas de acceso abierto: DOAJ, Redalyc, SciELO, OpenAlex, Zenodo, Unpaywall, el repositorio institucional y OpenAIRE |
-| Dónde publicar | 7 alternativas de publicación marcadas como suscritas (el portal de revistas de la institución, SAGE Journal Recommender, JAMA Network, The BMJ, Emerald Publishing, un portal de ciencia y Papyrus) y un asistente de IA «¿dónde publicar?» etiquetado como basado en Gemini |
-| Herramientas de investigación | 34 herramientas en 7 categorías: buscadores 6, IA 7, software 4, aplicaciones 6, herramientas 6, extensiones de navegador 3, gestores bibliográficos 2 |
-| Métricas | 5 plataformas de métricas de impacto: SAGE Policy Profiles, una base de resúmenes y citas, SCI Journal, SCImago Journal y OpenCitations |
-| Personas | Un equipo de 3 asesores de investigación, uno por sede, con contacto a solicitud |
-| Novedades | Un boletín opcional con aviso de consentimiento, sobre bases de datos nuevas, adquisiciones y capacitaciones |
+| Nombre | CINAR: centro de información para la investigación. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Academia. |
+| Estado | En desarrollo según el panel (9 de octubre de 2026); la página pública ya muestra un hub activo, releída el 4 de diciembre de 2026. |
+| Público | Investigadores, docentes y grupos de investigación. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
+
+## 2. Problema y oportunidad
+
+Quien investiga necesita saber dónde publicar, cómo medir el impacto de su trabajo y cómo darle visibilidad, y esa información está repartida entre plataformas, políticas y personas.
+
+La oportunidad es reunirla en una sola página, con el acompañamiento de asesores de la biblioteca en cada etapa del proceso.
+
+El alcance previo y la base de usuarios no están documentados; figuran en la sección 9.
+
+## 3. Solución e innovación
+
+CINAR es el servicio de apoyo a la investigación de la biblioteca, ofrecido en una página organizada en torno a tres verbos: publicar, medir y dar visibilidad. Seis accesos rápidos llevan a publicar, datos, métricas, el repositorio institucional, asesores y novedades.
+
+**Qué lo diferencia**
+
+- Un portal especializado dentro de la biblioteca, que acompaña a la persona investigadora en todo el ciclo.
+- Un sistema de información de investigación (CRIS) que reúne producción, proyectos, investigadores, grupos, publicaciones e indicadores.
+- Un asistente «¿dónde publicar?» y acuerdos transformativos para publicar en acceso abierto sin costo.
+- Tres asesores de investigación, uno por sede, y un boletín de novedades opcional.
+
+**En una frase:** CINAR reúne en una sola página cómo publicar, medir el impacto y dar visibilidad a la investigación, con herramientas, métricas, un sistema institucional y asesores.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 4. Funcionamiento y soporte tecnológico
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+La persona entra a la página, elige un acceso rápido y recorre las secciones: herramientas, ciencia abierta, dónde publicar, herramientas de investigación, métricas y asesores.
 
-- En desarrollo («ciclo de investigación»), sin enlace publicado.
-- La página pública del servicio ya muestra un hub activo (ver «Qué es»); el estado del panel es el que se usa en el tablero.
-
-## Datos leídos
-
-- **8** plataformas de acceso abierto listadas
-- **7** alternativas suscritas
-- **34** herramientas de investigación listadas
-
-- Conteos de elementos listados en la página, leídos el 4 de diciembre de 2026: 8 repositorios y plataformas de acceso abierto, 7 alternativas de publicación suscritas, 5 plataformas de métricas de impacto, 6 accesos rápidos y 34 herramientas de investigación en 7 categorías.
-- Se ofrece un asistente «dónde publicar», etiquetado como basado en IA; no se ejecutó.
-- Son conteos de elementos listados, no de uso. No se vieron cifras de uso ni periodos.
-
-## Ruta de documentación
-
-| Paso | Estado | Detalle |
+| Bloque | Qué ofrece la página | Cantidad listada |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Alcance previo y usuarios |
-| 2 · Lo que existe hoy | ● Visto | Página del servicio releída el 4 dic 2026: 6 accesos rápidos, herramientas, ciencia abierta, métricas, boletín y asesores; 8 plataformas de acceso abierto, 7 alternativas suscritas, 34 herramientas de investigación y 5 plataformas de métricas listadas; asistente «dónde publicar» etiquetado como basado en IA |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ● Visto | Acceso: abierta |
+| Herramientas | Sistema de información de investigación, guía operativa, experiencia de aprendizaje y acuerdos transformativos. | 4 herramientas |
+| Ciencia abierta | Repositorios y plataformas de acceso abierto (DOAJ, Redalyc, SciELO, OpenAlex, Zenodo, Unpaywall, repositorio institucional, OpenAIRE). | 8 |
+| Dónde publicar | Alternativas suscritas y un asistente de IA «¿dónde publicar?». | 7 |
+| Herramientas de investigación | Buscadores, IA, software, aplicaciones, herramientas, extensiones y gestores bibliográficos. | 34 en 7 categorías |
+| Métricas | Plataformas de métricas de impacto. | 5 |
+| Personas | Asesores de investigación, uno por sede. | 3 |
+| Novedades | Boletín opcional con aviso de consentimiento. | 1 |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Plataformas de acceso abierto | 8 | 4 de diciembre de 2026. Página del servicio. | Elementos listados, no uso. |
+| Alternativas suscritas para publicar | 7 | 4 de diciembre de 2026. | Elementos listados. |
+| Herramientas de investigación | 34 | 4 de diciembre de 2026. | En 7 categorías. |
+| Plataformas de métricas | 5 | 4 de diciembre de 2026. | Elementos listados. |
+| Accesos rápidos | 6 | 4 de diciembre de 2026. | Navegación superior. |
+| Estado en el panel | En desarrollo | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Sin enlace publicado. |
+
+Son conteos de elementos listados en la página, no de uso. No se vieron cifras de uso ni periodos.
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Orientación sobre publicar y acceso abierto para trabajos de grado y semilleros. | Página publicada; sin medición. |
+| Docentes e investigadores | Una guía para publicar sin costo, medir impacto y dar visibilidad, con asesoría. | Página publicada; sin medición. |
+| Gestión | Un punto único para el apoyo a la investigación y un insumo para indicadores de producción. | Sin medición. |
+
+Los impactos son expectativas de diseño; aún no hay medición de uso ni de producción asociada.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Cómo se construyó (técnico)
+## 7. Implementación, dificultades y continuidad
 
-Solo lo que registran las fuentes; no se infiere nada.
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | En desarrollo. |
+| Relectura de la página del servicio | 4 de diciembre de 2026 | Hub activo con accesos, herramientas, métricas y asesores. |
 
-- ● El servicio tiene su propia página publicada que funciona como hub: lista las plataformas de acceso abierto, las alternativas suscritas, las herramientas de investigación por categoría y las plataformas de métricas, y enlaza al repositorio institucional.
-- ◐ La página describe un sistema de información de investigación (CRIS) que reúne producción, proyectos, investigadores, grupos, publicaciones e indicadores; no se abrió.
-- ◐ Se ofrece un asistente «dónde publicar», etiquetado como basado en IA (Gemini); no se ejecutó.
-- ◐ El repositorio público del hub lista «CINAR · indicadores» como la ruta del proyecto.
+**Dificultades**
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+- El estado del panel («en desarrollo») difiere de la página pública, que ya muestra un hub activo.
+- No se ejecutó el asistente «dónde publicar» ni se abrió el sistema de información de investigación.
+- Sin cifras de uso ni periodos.
 
-- ◌ Cómo funciona el asistente «dónde publicar» y con qué información se alimenta
-- ◌ Cómo se construyen y actualizan el hub, sus listas de herramientas y sus accesos rápidos
-- ◌ Quién lo usa, con qué frecuencia, y qué métricas se seguirán y en qué periodo
+**Continuidad**
+
+- Próximos pasos: definir métricas de uso con periodo, documentar cómo se construye y actualiza el hub y cómo funciona el asistente.
+- Sostenibilidad: asignar responsables de actualizar listas, accesos y novedades.
+- Ampliación: conectar con el sistema de información de investigación y con el repositorio institucional.
+- Réplica: la estructura publicar, medir y visibilizar es reproducible en otras bibliotecas.
+
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Página pública del servicio, releída el 4 de diciembre de 2026. | Estructura, accesos y conteos listados. | Público. |
+|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+| E03 | Ficha técnica original de CINAR preparada por el equipo. | Descripción, alcance y bloques. | Interno. |
+
+## 9. Datos pendientes de validación
+
+- Alcance y usuarios antes de que existiera el servicio.
+- Cómo funciona el asistente «dónde publicar» y con qué información se alimenta.
+- Cómo se construyen y actualizan el hub, sus listas y sus accesos.
+- Uso, frecuencia y métricas con periodo y definición.
+- Estado vigente: «en desarrollo» (panel) o en operación (página pública).
+- Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 10. Narrativa de innovación para WURI
 
-**● Visto**
+Quien investiga debe decidir dónde publicar, cómo medir su impacto y cómo hacerse visible, y casi siempre lo resuelve solo. CINAR lo reúne en una página con herramientas, métricas, ciencia abierta y asesores.
 
-- Página del servicio releída el 4 dic 2026: accesos rápidos, herramientas, ciencia abierta, métricas, boletín y asesores
-- 8 plataformas de acceso abierto, 7 alternativas suscritas, 34 herramientas de investigación en 7 categorías y 5 plataformas de métricas listadas
-- Se ofrece un asistente «dónde publicar», etiquetado como basado en IA
+La innovación está en tratar el apoyo a la investigación como un recorrido y no como una lista de enlaces: tres verbos (publicar, medir, visibilizar), un sistema de información de investigación, acuerdos para publicar sin costo y personas que acompañan.
 
-**◐ Declarado**
-
-- Un sistema de información de investigación (CRIS) que reúne producción, proyectos, investigadores, grupos e indicadores
-
-**◌ Por validar**
-
-- Uso, y métricas con periodo y definición
-- Alcance y usuarios antes de que existiera el servicio
+Hoy el hub está publicado y lista 34 herramientas, 8 plataformas de acceso abierto y 5 de métricas. Lo que falta demostrar es cuánto se usa y qué producción acompaña; esa medición es el siguiente paso.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
