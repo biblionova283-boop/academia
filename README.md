@@ -15,7 +15,7 @@ This repository gathers the sheets of 2 initiatives from a set of 9 digital serv
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
 | 08 | [Colecciones con Sentido](colecciones-con-sentido/README.md) | ● In operation | open |
-| 09 | [CINAR](cinar/README.md) | ◐ In development | open |
+| 09 | [CINAR](cinar/README.md) | ● In operation | open |
 
 ## How to read the sheets
 

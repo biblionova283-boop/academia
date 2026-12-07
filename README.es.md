@@ -15,7 +15,7 @@ Este repositorio reúne las fichas de 2 iniciativas de un conjunto de 9 servicio
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
 | 08 | [Colecciones con Sentido](colecciones-con-sentido/README.es.md) | ● En operación | abierta |
-| 09 | [CINAR](cinar/README.es.md) | ◐ En desarrollo | abierta |
+| 09 | [CINAR](cinar/README.es.md) | ● En operación | abierta |
 
 ## Cómo leer las fichas
 
