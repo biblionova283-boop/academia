@@ -279,7 +279,7 @@ main{max-width:70rem}
     var p = ""; CATS.forEach(function (c, i) { if (cat < 0 || cat === i) c[2].forEach(function (n) { p += "<li>" + esc(n) + "</li>"; }); }); $("g-pills").innerHTML = p;
     $("g-met").innerHTML = MET.map(function (x) { return "<div>" + x[0] + "<span>" + (lang === "es" ? x[1] : x[2]) + "</span></div>"; }).join("");
     $("g-adv").innerHTML = ADV.map(function (x) { return "<div class='card'><div class='av' aria-hidden='true'>" + x[0] + "</div><div><h3>" + L(x, 1) + "</h3><p>" + x[3] + "</p></div></div>"; }).join("");
-    $("ne").placeholder = t("ph");
+    $("ne").placeholder = t("ph"); $("g-quick").setAttribute("aria-label", lang === "es" ? "Accesos rápidos" : "Quick access");
     $("brand").title = lang === "es" ? "Volver al tablero" : "Back to the board";
     $("brand").href = "https://biblionova283-boop.github.io/ecosystem-dashboard/" + (lang === "es" ? "es.html" : "index.html") + "#inicio";
     $("l-es").setAttribute("aria-pressed", lang === "es"); $("l-en").setAttribute("aria-pressed", lang === "en");
