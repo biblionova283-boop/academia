@@ -2,76 +2,129 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 13 · Colecciones con Sentido
+# No. 12 · Colecciones con Sentido
 
-**Registered state:** ● In operation · **Pillar:** Academia
+**Status:** ● In operation · **Pillar:** Academia · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking panel) and 4 December 2026 (review)
 
-> Searchable report of collections, with filters by title and by subject.
+> Colecciones con Sentido lets people search the library collection by title and by subject from an open report.
 
-## For whom
-
-Students and teachers.
-
-## Why it was created (per the registry)
-
-To support building and consulting collections with care.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1Vg6ZRHJYpOdvmFikcLXv-hi6vbOSxyaF2pPLeUyFhKc/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/academia/colecciones-con-sentido/demo/?lang=en)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Colecciones con Sentido: searchable report of collections, with filters by title and subject. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | Academia. |
+| Status | In operation according to the tracking panel (9 October 2026). Public report opened on 3 December 2026. |
+| Audience | Students and teachers. |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-In operation (“interactive catalogue”), with a published link.
+## 2. Problem and opportunity
 
-## Figures read
+Finding out what the library collections hold for a specific subject requires going through the general catalogue, which is not organised by teaching subject.
 
-- **2** pages
-- **2** filters
-- **2** tables
+The opportunity is a search that crosses title with subject and supports building collections with judgement.
 
-- 2 pages, 2 text filters (title and subject, with a “Starts with” mode) and 2 tables.
-- Both tables were empty in the observed view; no search was tested.
+There is no documentation of how the collections were searched before; it is listed in section 9.
 
-## Documentation route
+## 3. Solution and innovation
 
-| Step | State | Detail |
+A Looker Studio report with two pages, two text filters (title and subject, with the "Starts with" option) and two tables, to search the collections and support their building.
+
+**What makes it different**
+
+- Search by subject, not only by title.
+- Open report, no need to sign in.
+- Designed to build collections with judgement.
+
+**In one sentence:** Colecciones con Sentido lets people search the library collection by title and by subject from an open report.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. How it works and technology support
+
+The person opens the report, types a title or a subject in the filters and consults the results table. In the view observed the tables were empty and no search was tested.
+
+| Component | Function | Support |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: How collections were consulted |
-| 2 · What exists today | ● Seen | Filters by title and by subject; Two empty tables in the observed view |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| Title filter | Search with the "Starts with" option. | Looker Studio report. |
+| Subject filter | Search with the "Starts with" option. | Looker Studio report. |
+| Two tables | Show the collections found. | Looker Studio report. |
+| Data source | Feeds the report. | To be documented. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Pages | 2 | 3 December 2026. | Public report. |
+| Filters | 2 | 3 December 2026. | Title and subject. |
+| Tables | 2 | 3 December 2026. | Empty in the view observed. |
+| Status on the panel | In operation | 9 October 2026. Library tracking panel. | With a published link. |
+
+These are counts of report elements, not of use. The tables were seen with no rows: it is not known whether data is missing, whether loading was pending or whether a prior filter is required.
+
+## 6. Impact on students, teachers and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Find material for their subject in the collection. | No measurement; empty tables in the view observed. |
+| Teachers | See what the collection covers for their subjects and detect gaps. | No measurement. |
+| Management | Support purchase and weeding decisions with a view by subject. | No measurement. |
+
+The impact cannot be declared until a search returns results and its use is measured.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry in the tracking panel | 9 October 2026 | In operation, with a published link. |
+| Reading of the public report | 3 December 2026 | Done; tables empty in the view observed. |
 
-- ◐ The hub menu links this initiative to a Looker Studio report.
-- ● The report opened publicly without signing in on 3 Dec 2026: two pages, two text filters (title and subject, with a “Starts with” option) and two tables.
-- ◌ Both tables were empty in the observed view and no search was tested, so it is unknown whether data is missing, still loading or needs a filter first.
-- ◐ In the earlier board the related row is an interactive collections catalogue in operation, with a version 2 in testing; the exact match with this initiative is not confirmed.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- Both tables were seen empty and no search was tested.
+- The relationship with the earlier interactive catalogue is not confirmed.
+- Currency of the data is undocumented.
 
-- ◌ The data source feeding the report and how current it is
-- ◌ Its relation to the interactive catalogue
+**Continuity**
+
+- Next steps: confirm the source and currency of the data, test a search that returns a result and measure its use.
+- Sustainability: define who is responsible for updating the source.
+- Expansion: add programme, author and availability.
+- Replication: search by subject can be reproduced with any catalogue.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Public Looker Studio report, opened on 3 December 2026. | Filters and tables. | Public. |
+|  | Tracking panel entry, 9 October 2026. | Status of the initiative. | Internal. |
+
+## 9. Data pending validation
+
+- A search that returns a result.
+- Data source, currency and relationship with the earlier interactive catalogue.
+- Baseline of how the collections were searched.
+- Use of the report.
+- Sheet code, start date, people in charge, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+A library's collections are organised by bibliographic subject, but they are taught by course subject. Colecciones con Sentido proposes searching them by subject.
 
-- Filters by title and by subject
-- Two empty tables in the observed view
+The innovation lies in that crossing of title and subject, open to the community and designed to build collections with judgement.
 
-**◌ To validate**
-
-- A search that returns a result
-- Currency of the data and relation to the interactive catalogue
+Today the report is published, but its tables were seen empty and no search was tested; that check is the first step, and the sheet declares it.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.

@@ -2,76 +2,129 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 13 · Colecciones con Sentido
+# N.º 12 · Colecciones con Sentido
 
-**Estado registrado:** ● En operación · **Pilar:** Academia
+**Estado:** ● En operación · **Pilar:** Academia · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-> Informe consultable de colecciones, con filtros por título y por asignatura.
+> Colecciones con Sentido permite consultar la colección de la biblioteca por título y por asignatura desde un informe abierto.
 
-## Para quién
-
-Estudiantes y docentes.
-
-## Por qué se creó (según el registro)
-
-Apoyar la construcción y la consulta de colecciones con criterio.
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1Vg6ZRHJYpOdvmFikcLXv-hi6vbOSxyaF2pPLeUyFhKc/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/academia/colecciones-con-sentido/demo/?lang=es)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 1. Identificación de la iniciativa
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+| Campo | Información |
+| --- | --- |
+| Nombre | Colecciones con Sentido: informe consultable de colecciones, con filtros por título y asignatura. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Academia. |
+| Estado | En operación según el panel de seguimiento (9 de octubre de 2026). Informe público abierto el 3 de diciembre de 2026. |
+| Público | Estudiantes y docentes. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
 
-En operación («catálogo interactivo»), con enlace publicado.
+## 2. Problema y oportunidad
 
-## Datos leídos
+Saber qué hay en las colecciones de la biblioteca para una asignatura concreta exige recorrer el catálogo general, que no está organizado por materia de enseñanza.
 
-- **2** páginas
-- **2** filtros
-- **2** tablas
+La oportunidad es una consulta que cruce el título con la asignatura y apoye la construcción de colecciones con criterio.
 
-- 2 páginas, 2 filtros de texto (título y asignatura, con el modo «Empieza por») y 2 tablas.
-- Las dos tablas se vieron vacías en la vista observada; no se probó ninguna búsqueda.
+No hay documentación de cómo se consultaban antes las colecciones; figura en la sección 9.
 
-## Ruta de documentación
+## 3. Solución e innovación
 
-| Paso | Estado | Detalle |
+Informe de Looker Studio con dos páginas, dos filtros de texto (título y asignatura, con la opción «Empieza por») y dos tablas, para consultar las colecciones y apoyar su construcción.
+
+**Qué lo diferencia**
+
+- Consulta por asignatura, no solo por título.
+- Informe abierto, sin necesidad de iniciar sesión.
+- Pensado para construir colecciones con criterio.
+
+**En una frase:** Colecciones con Sentido permite consultar la colección de la biblioteca por título y por asignatura desde un informe abierto.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Funcionamiento y soporte tecnológico
+
+La persona abre el informe, escribe un título o una asignatura en los filtros y consulta la tabla de resultados. En la vista observada las tablas estaban vacías y no se probó ninguna búsqueda.
+
+| Componente | Función | Soporte |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se consultaban las colecciones |
-| 2 · Lo que existe hoy | ● Visto | Filtros por título y por asignatura; Dos tablas vacías en la vista observada |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ● Visto | Acceso: abierta |
+| Filtro por título | Buscar con la opción «Empieza por». | Informe de Looker Studio. |
+| Filtro por asignatura | Buscar con la opción «Empieza por». | Informe de Looker Studio. |
+| Dos tablas | Mostrar las colecciones encontradas. | Informe de Looker Studio. |
+| Fuente de datos | Alimenta el informe. | Por documentar. |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Páginas | 2 | 3 de diciembre de 2026. | Informe público. |
+| Filtros | 2 | 3 de diciembre de 2026. | Título y asignatura. |
+| Tablas | 2 | 3 de diciembre de 2026. | Vacías en la vista observada. |
+| Estado en el panel | En operación | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Con enlace publicado. |
+
+Son conteos de elementos del informe, no de uso. Las tablas se vieron sin filas: no se sabe si faltan datos, si la carga estaba pendiente o si se exige un filtro previo.
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Encontrar material de su asignatura en la colección. | Ninguna medición; tablas vacías en la vista observada. |
+| Docentes | Ver qué cubre la colección para sus asignaturas y detectar vacíos. | Ninguna medición. |
+| Gestión | Apoyar decisiones de compra y descarte con una vista por asignatura. | Ninguna medición. |
+
+El impacto no puede declararse hasta que una búsqueda devuelva resultados y se mida su uso.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Cómo se construyó (técnico)
+## 7. Implementación, dificultades y continuidad
 
-Solo lo que registran las fuentes; no se infiere nada.
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | En operación, con enlace publicado. |
+| Lectura del informe público | 3 de diciembre de 2026 | Realizada; tablas vacías en la vista observada. |
 
-- ◐ El menú del hub enlaza esta iniciativa a un informe de Looker Studio.
-- ● El informe abrió público, sin iniciar sesión, el 3 de diciembre de 2026: dos páginas, dos filtros de texto (título y asignatura, con la opción «Empieza por») y dos tablas.
-- ◌ Las dos tablas se vieron sin filas en la vista observada y no se probó ninguna búsqueda; no se sabe si faltan datos, si la carga estaba pendiente o si exige un filtro previo.
-- ◐ En el tablero anterior, la fila afín es un catálogo interactivo de colecciones en operación, con una versión 2 en pruebas; la correspondencia exacta con esta iniciativa no está confirmada.
+**Dificultades**
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+- Las dos tablas se vieron vacías y no se probó una búsqueda.
+- La relación con el catálogo interactivo anterior no está confirmada.
+- Vigencia de los datos sin documentar.
 
-- ◌ La fuente de datos que alimenta el informe y su vigencia
-- ◌ Su relación con el catálogo interactivo
+**Continuidad**
+
+- Próximos pasos: confirmar la fuente y la vigencia de los datos, probar una búsqueda con resultado y medir su uso.
+- Sostenibilidad: definir responsable de actualizar la fuente.
+- Ampliación: sumar programa, autor y disponibilidad.
+- Réplica: la consulta por asignatura es reproducible con cualquier catálogo.
+
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Informe público de Looker Studio, abierto el 3 de diciembre de 2026. | Filtros y tablas. | Público. |
+|  | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado de la iniciativa. | Interno. |
+
+## 9. Datos pendientes de validación
+
+- Una búsqueda que devuelva un resultado.
+- Fuente de datos, vigencia y relación con el catálogo interactivo anterior.
+- Línea base de cómo se consultaban las colecciones.
+- Uso del informe.
+- Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 10. Narrativa de innovación para WURI
 
-**● Visto**
+Las colecciones de una biblioteca se organizan por materia bibliográfica, pero se enseñan por asignatura. Colecciones con Sentido propone consultarlas por asignatura.
 
-- Filtros por título y por asignatura
-- Dos tablas vacías en la vista observada
+La innovación está en ese cruce entre título y asignatura, abierto a la comunidad y pensado para construir colecciones con criterio.
 
-**◌ Por validar**
-
-- Una búsqueda que devuelva un resultado
-- Vigencia de los datos y relación con el catálogo interactivo
+Hoy el informe está publicado, pero sus tablas se vieron vacías y no se probó una búsqueda; esa verificación es el primer paso, y la ficha lo declara.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
