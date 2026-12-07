@@ -8,7 +8,7 @@
 
 > CINAR reúne en una sola página cómo publicar, medir el impacto y dar visibilidad a la investigación, con herramientas, métricas, un sistema institucional y asesores.
 
-**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview)
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/127EIBuMiFjXG6zzuJB-gDZlZc9njJQE5twMpHKfrrqg/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/academia/cinar/demo/?lang=es)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
